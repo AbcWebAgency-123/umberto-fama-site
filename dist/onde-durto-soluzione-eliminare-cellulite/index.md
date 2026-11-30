@@ -19,7 +19,7 @@ di **Dott. Umberto Fama** 24 aprile 2024
 
 ![Onde d’urto e cellulite: come agiscono, indicazioni e limiti](https://www.dottorfamaumberto.it/wp-content/uploads/2024/04/onde-urto.jpeg)
 
-La cellulite è un inestetismo molto diffuso, soprattutto nelle donne. È legata a modificazioni del tessuto sottocutaneo, che coinvolgono il tessuto adiposo, il microcircolo e i setti fibrosi che lo attraversano, e si manifesta con l’aspetto irregolare «a buccia d’arancia» della pelle. Vi concorrono fattori ormonali, genetici, alimentari e la sedentarietà. Dieta ed esercizio fisico sono importanti, ma spesso non sufficienti a modificarne l’aspetto.
+La [cellulite](https://www.dottorfamaumberto.it/specialista-trattamento-cellulite-roma-aprilia/) è un inestetismo molto diffuso, soprattutto nelle donne. È legata a modificazioni del tessuto sottocutaneo, che coinvolgono il tessuto adiposo, il microcircolo e i setti fibrosi che lo attraversano, e si manifesta con l’aspetto irregolare «a buccia d’arancia» della pelle. Vi concorrono fattori ormonali, genetici, alimentari e la sedentarietà. Dieta ed esercizio fisico sono importanti, ma spesso non sufficienti a modificarne l’aspetto.
 
 ## Che cosa sono le onde d’urto
 
@@ -39,11 +39,11 @@ Gli studi disponibili indicano un miglioramento dell’aspetto della cellulite i
 
 Le onde d’urto non sono indicate in gravidanza e allattamento, in presenza di disturbi della coagulazione o trombosi, di alcune malattie cardiovascolari, di infezioni o lesioni cutanee nella zona da trattare e in altre condizioni valutate durante la visita.
 
-In alcuni casi possono essere associate ad altri trattamenti, come l’intralipoterapia per gli accumuli di grasso localizzato. La scelta del percorso spetta al medico, dopo una valutazione del tipo di cellulite e delle caratteristiche del paziente.
+In alcuni casi possono essere associate ad altri trattamenti, come l’[intralipoterapia](https://www.dottorfamaumberto.it/liposcultura-non-chirurgica-roma-aprilia/) per gli accumuli di grasso localizzato. La scelta del percorso spetta al medico, dopo una valutazione del tipo di cellulite e delle caratteristiche del paziente.
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, valuta la cellulite e le adiposità localizzate nelle sedi di Roma e Aprilia e propone, quando indicato, il trattamento più appropriato.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 24 aprile 2024
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 24 aprile 2024 · aggiornato il 30 novembre 2026
 
 Il trattamento di cui si parla
 

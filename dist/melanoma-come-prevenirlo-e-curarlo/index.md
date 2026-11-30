@@ -26,7 +26,7 @@ Il melanoma è un tumore maligno che origina dai melanociti, le cellule della pe
 Il principale fattore di rischio modificabile è l’esposizione ai raggi ultravioletti (UV), del sole o delle lampade abbronzanti, che danneggiano il DNA dei melanociti. Il rischio è maggiore in caso di esposizioni intense e intermittenti e di scottature, soprattutto nell’infanzia e nell’adolescenza. Altri fattori di rischio sono:
 
 - **il fototipo**: pelle, occhi e capelli chiari o rossi;
-- **i nei**: un numero elevato di nei o la presenza di nei atipici;
+- **i nei**: un numero elevato di nei o la presenza di [nei atipici](https://www.dottorfamaumberto.it/asportazione-nevi-roma-aprilia/);
 - **la storia personale o familiare**: un precedente melanoma o casi tra i parenti di primo grado, anche per possibili predisposizioni genetiche;
 - **l’immunodepressione**, dovuta a malattie o a farmaci.
 
@@ -36,14 +36,14 @@ Il principale fattore di rischio modificabile è l’esposizione ai raggi ultrav
 - Usare una protezione solare adeguata al proprio fototipo, applicarla prima dell’esposizione e rinnovarla ogni due ore e dopo il bagno.
 - Indossare abiti, cappello e occhiali da sole.
 - Evitare lampade e lettini abbronzanti.
-- Controllare periodicamente la propria pelle e i nei, con attenzione ai cambiamenti di forma, colore e dimensioni, e rivolgersi al medico in caso di dubbi.
+- Controllare periodicamente la propria pelle e i nei, con attenzione ai [cambiamenti di forma, colore e dimensioni](https://www.dottorfamaumberto.it/melanoma-riconoscerlo-curarlo-in-tempo/), e rivolgersi al medico in caso di dubbi.
 - Eseguire controlli specialistici con la frequenza indicata dal medico, in base al proprio profilo di rischio.
 
 ## Le opzioni di cura
 
 Il trattamento dipende dallo stadio, definito in base allo spessore del melanoma, alla presenza di ulcerazione, al coinvolgimento dei linfonodi e all’eventuale presenza di metastasi.
 
-- **Chirurgia**: è il trattamento principale. Si asporta il melanoma con un margine di tessuto sano, la cui ampiezza dipende dallo spessore. Quando indicato si esegue la biopsia del linfonodo sentinella; in caso di positività, oggi si preferisce di norma il monitoraggio con ecografia e la terapia medica rispetto all’asportazione sistematica di tutti i linfonodi della regione, secondo le linee guida e la valutazione del gruppo multidisciplinare.
+- **Chirurgia**: è il trattamento principale. Si [asporta il melanoma](https://www.dottorfamaumberto.it/chirurgia-del-melanoma/) con un margine di tessuto sano, la cui ampiezza dipende dallo spessore. Quando indicato si esegue la biopsia del linfonodo sentinella; in caso di positività, oggi si preferisce di norma il monitoraggio con ecografia e la terapia medica rispetto all’asportazione sistematica di tutti i linfonodi della regione, secondo le linee guida e la valutazione del gruppo multidisciplinare.
 - **Terapia adiuvante**: dopo la chirurgia, negli stadi a più alto rischio, può essere indicata una terapia per ridurre il rischio di recidiva, con immunoterapia o, nei melanomi con mutazione di BRAF, con farmaci a bersaglio molecolare.
 - **Terapia della malattia avanzata**: quando il melanoma si è diffuso e non è operabile si utilizzano immunoterapia e terapie mirate, che negli ultimi anni hanno migliorato sensibilmente la prognosi; la chemioterapia ha un ruolo più limitato.
 - **Radioterapia**: viene utilizzata in casi selezionati, ad esempio per alcune metastasi o per controllare i sintomi.
@@ -54,7 +54,7 @@ Il melanoma richiede la collaborazione di diversi specialisti, tra cui dermatolo
 
 Per orientarsi è utile rivolgersi al proprio medico di famiglia o al dermatologo e, nei casi che lo richiedono, ai centri di riferimento per la diagnosi e la cura dei tumori cutanei.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 27 marzo 2024
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 27 marzo 2024 · aggiornato il 30 novembre 2026
 
 Il trattamento di cui si parla
 

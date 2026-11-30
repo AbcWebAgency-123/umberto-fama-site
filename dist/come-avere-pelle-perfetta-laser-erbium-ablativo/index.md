@@ -19,19 +19,19 @@ di **Dott. Umberto Fama** 6 novembre 2024
 
 ![Il laser Erbium ablativo: come agisce, indicazioni e decorso](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_329793350-scaled.jpeg)
 
-Con il passare del tempo, l’esposizione al sole e gli esiti di cicatrici o macchie, la superficie della pelle può diventare irregolare. Tra i trattamenti disponibili per migliorarne la qualità c’è il laser Erbium ablativo, che rimuove in modo controllato gli strati superficiali e intermedi della pelle e ne stimola il rinnovamento, con la produzione di nuovo collagene.
+Con il passare del tempo, l’esposizione al sole e gli esiti di [cicatrici](https://www.dottorfamaumberto.it/cicatrici-cheloidi-esiti-acne-roma-aprilia/) o macchie, la superficie della pelle può diventare irregolare. Tra i trattamenti disponibili per migliorarne la qualità c’è il laser Erbium ablativo, che rimuove in modo controllato gli strati superficiali e intermedi della pelle e ne stimola il rinnovamento, con la produzione di nuovo collagene.
 
 ## Come agisce
 
 Il laser Erbium ablativo emette una luce con lunghezza d’onda di 2940 nm, assorbita in modo molto intenso dall’acqua contenuta nei tessuti. L’energia vaporizza strati sottili di pelle con un danno termico limitato alle zone circostanti, e consente di regolare con precisione la profondità del trattamento.
 
-Rispetto al laser CO₂ produce in genere meno calore residuo e, di conseguenza, un decorso più breve. Il rischio di alterazioni della pigmentazione è ridotto ma non assente, soprattutto nei fototipi più scuri e in caso di esposizione al sole nelle settimane successive.
+Rispetto al [laser CO₂](https://www.dottorfamaumberto.it/come-eliminare-cicatrici-acne-laser-ultrapulse-lumenis/) produce in genere meno calore residuo e, di conseguenza, un decorso più breve. Il rischio di alterazioni della pigmentazione è ridotto ma non assente, soprattutto nei fototipi più scuri e in caso di esposizione al sole nelle settimane successive.
 
 ## Indicazioni
 
 Il laser Erbium ablativo può essere indicato, dopo valutazione medica, per:
 
-- rughe sottili e medie e linee di espressione;
+- [rughe](https://www.dottorfamaumberto.it/rughe-ringiovanimento-cutaneo-laser-skin-resurfacing-roma-aprilia/) sottili e medie e linee di espressione;
 - segni del fotoinvecchiamento e lieve rilassamento cutaneo;
 - cicatrici da acne, chirurgiche o traumatiche;
 - smagliature;
@@ -51,7 +51,7 @@ Tra i vantaggi vi sono il controllo preciso della profondità di ablazione, la p
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, utilizza il laser Erbium ablativo BURANE®, dotato di raffreddamento integrato e scansione automatica, nelle sedi di Roma e Aprilia, dopo una visita per valutare indicazioni, aspettative e possibili alternative.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 6 novembre 2024
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 6 novembre 2024 · aggiornato il 30 novembre 2026
 
 Il trattamento di cui si parla
 

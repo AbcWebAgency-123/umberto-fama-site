@@ -19,7 +19,7 @@ di **Dott. Umberto Fama** 22 giugno 2024
 
 ![PRP nella calvizie androgenetica: come funziona e quali requisiti verificare](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/bbbbbb.jpg)
 
-Il PRP (Plasma Ricco di Piastrine) è un trattamento utilizzato, tra l’altro, come supporto nella calvizie androgenetica. Trattandosi di una procedura medica basata sul sangue del paziente, richiede un medico formato, materiali dedicati e una struttura sanitaria in possesso dei requisiti previsti dalla normativa. Di seguito sono riassunti il funzionamento del trattamento e gli elementi utili da verificare.
+Il PRP (Plasma Ricco di Piastrine) è un trattamento utilizzato, tra l’altro, come supporto nella [calvizie androgenetica](https://www.dottorfamaumberto.it/trattamento-prp-roma-cuoio-capelluto-terapia-alopecia/). Trattandosi di una procedura medica basata sul sangue del paziente, richiede un medico formato, materiali dedicati e una struttura sanitaria in possesso dei requisiti previsti dalla normativa. Di seguito sono riassunti il funzionamento del trattamento e gli elementi utili da verificare.
 
 ## Come funziona il PRP
 
@@ -38,9 +38,9 @@ La seduta si svolge in ambulatorio e dura circa un’ora. Si preleva una piccola
 - **La normativa**: in Italia l’uso degli emocomponenti autologhi a scopo non trasfusionale, come il PRP, è disciplinato da una normativa specifica, che prevede requisiti per la struttura e la tracciabilità della procedura.
 - **L’informazione**: il paziente deve ricevere informazioni chiare su indicazioni, numero di sedute, costi, possibili effetti indesiderati e risultati realisticamente attesi.
 
-Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, esegue il trattamento con PRP a Roma, dopo una visita per inquadrare il tipo di alopecia e valutare l’indicazione.
+Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, esegue il trattamento con PRP a Roma, dopo una visita per inquadrare il [tipo di alopecia](https://www.dottorfamaumberto.it/trattamento-prp-roma-soluzione-alopecia/) e valutare l’indicazione.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 22 giugno 2024
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 22 giugno 2024 · aggiornato il 30 novembre 2026
 
 Il trattamento di cui si parla
 

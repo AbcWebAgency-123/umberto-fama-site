@@ -146,6 +146,12 @@ Trattamenti laser 5 giugno 2024
 
 di **Dott. Umberto Fama**
 
+Trattamenti laser 24 luglio 2024
+
+### [Fraxel e fototermolisi frazionata: come funziona, indicazioni e limiti](https://www.dottorfamaumberto.it/fraxel-laser-cura-pelle/)
+
+di **Dott. Umberto Fama**
+
 Prenota
 
 ## Chieda una visita

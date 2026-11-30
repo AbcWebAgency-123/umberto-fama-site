@@ -19,7 +19,7 @@ di **Dott. Umberto Fama** 26 gennaio 2024
 
 ![Rosacea e luce pulsata ad alta intensità: quando può essere indicata](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_324556945-scaled.jpeg)
 
-La rosacea è una malattia infiammatoria cronica della pelle, più frequente negli adulti con carnagione chiara. Si manifesta con arrossamento persistente di guance, naso, mento e fronte, spesso accompagnato da capillari dilatati visibili (teleangectasie), papule e pustole; nelle forme più avanzate possono comparire ispessimento della pelle del naso e disturbi oculari. Può avere un impatto importante sul benessere e sulla vita di relazione.
+La [rosacea](https://www.dottorfamaumberto.it/couperose-rosacea-roma-aprilia/) è una malattia infiammatoria cronica della pelle, più frequente negli adulti con carnagione chiara. Si manifesta con arrossamento persistente di guance, naso, mento e fronte, spesso accompagnato da [capillari dilatati visibili](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/) (teleangectasie), papule e pustole; nelle forme più avanzate possono comparire ispessimento della pelle del naso e disturbi oculari. Può avere un impatto importante sul benessere e sulla vita di relazione.
 
 Le cause non sono del tutto chiarite: vi concorrono predisposizione genetica, alterazioni della risposta immunitaria e vascolare e fattori ambientali. Tra i fattori scatenanti più comuni vi sono il sole, il caldo, il freddo, lo stress, l’alcol e i cibi piccanti.
 
@@ -45,7 +45,7 @@ La luce pulsata non agisce in modo significativo sulle papule e sulle pustole, c
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, valuta i pazienti con rosacea nelle sedi di Roma e Aprilia e indica, quando appropriato, il trattamento con luce pulsata o laser vascolare, in coordinamento con le terapie mediche in corso.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggiornato il 2 febbraio 2024
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggiornato il 30 novembre 2026
 
 Il trattamento di cui si parla
 

@@ -88,4 +88,10 @@ Segreteria · tutte le sedi
 [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 [WhatsApp (si apre in una nuova scheda)](https://wa.me/393205676353)
 
-Riceve a Roma (Flaminio/Parioli, Centocelle, EUR) e ad Aprilia. Comunicazione informativa ai sensi della Legge 145/2018: nessuna promessa di risultato.
+Riceve a Roma (Flaminio/Parioli, Centocelle, EUR) e ad Aprilia. Comunicazione informativa ai sensi della Legge 145/2018: nessuna promessa di risultato.Chirurgia dermatologica ricostruttiva 12 novembre 2026
+
+### [Carcinoma basocellulare metatipico: una revisione clinica su 240 pazienti](https://www.dottorfamaumberto.it/carcinoma-basocellulare-metatipico-revisione-clinica/)
+
+di **Dott. Umberto Fama**
+
+

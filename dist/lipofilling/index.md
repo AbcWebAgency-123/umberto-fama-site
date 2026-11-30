@@ -137,6 +137,18 @@ No; tecnica, materiale, indicazioni e profilo di rischio sono differenti.
 
 No. La sicurezza e l’appropriatezza vanno valutate per ogni sede anatomica.
 
+Dal blog
+
+## Per approfondire
+
+Gli articoli del Dottore collegati a questo trattamento.
+
+Medicina rigenerativa 27 febbraio 2024
+
+### [Medicina rigenerativa in estetica: PRP, tessuto adiposo e cellule staminali](https://www.dottorfamaumberto.it/medicina-rigenerativa-prp-cellule-staminali-ringiovanire-corpo/)
+
+di **Dott. Umberto Fama**
+
 Prenota
 
 ## Chieda una visita

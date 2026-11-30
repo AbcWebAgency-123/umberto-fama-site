@@ -35,6 +35,12 @@ Non serve nessuna build: `dist/` va caricata così com'è tramite il workflow `.
   `python3 tools/applica-blog.py [slug ...]` aggiorna pagina HTML e .md, title, meta, Open Graph, JSON-LD,
   anteprime del blog e della home, link interni, `llms.txt`, `ai-catalog.json` e `sitemap.xml`; poi rigenerare
   l'indice di ricerca. Lo script si può rilanciare: se non c'è nulla da cambiare non modifica niente.
+  La data di revisione (JSON-LD `dateModified`, «aggiornato il …» sotto l'articolo, `lastmod` della sitemap) cambia
+  solo se cambia il testo dell'articolo: link e formattazione non contano.
+- **Collegamenti interni del blog**: `tools/collega-blog.py` inserisce nei testi di `tools/blog-revisione/` i link
+  contestuali verso le pagine trattamento e gli articoli affini (prima occorrenza della frase indicata);
+  `tools/correlati-trattamenti.py` aggiunge le schede degli articoli nella sezione «Per approfondire» delle pagine
+  trattamento. Entrambi si possono rilanciare.
 - **Visita gratuita** (novembre 2026, `tools/prenota-gratuita.py`, rilanciabile): i pulsanti dicono «Prenota una visita
   gratuita» tranne nella pagina Dietologia (la visita nutrizionale non è gratuita); Contatti è la pagina di arrivo
   («Prenoti una visita gratuita», blocco «Come desidera contattarmi?» con agenda, WhatsApp e telefono); lo stesso blocco

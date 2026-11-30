@@ -191,4 +191,16 @@ Segreteria · tutte le sedi
 [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 [WhatsApp (si apre in una nuova scheda)](https://wa.me/393205676353)
 
-Riceve a Roma (Flaminio/Parioli, Centocelle, EUR) e ad Aprilia. Comunicazione informativa ai sensi della Legge 145/2018: nessuna promessa di risultato.
+Riceve a Roma (Flaminio/Parioli, Centocelle, EUR) e ad Aprilia. Comunicazione informativa ai sensi della Legge 145/2018: nessuna promessa di risultato.Chirurgia estetica 10 luglio 2024
+
+### [Equilibrio e armonia: i principi della chirurgia e della medicina estetica](https://www.dottorfamaumberto.it/equilibrio-armonia-principi-chirurgia-medicina-estetica/)
+
+di **Dott. Umberto Fama**
+
+Chirurgia estetica 7 agosto 2024
+
+### [Dismorfofobia: quando la preoccupazione per il proprio aspetto diventa un disturbo](https://www.dottorfamaumberto.it/dismorfofobia-corpo-ossessione/)
+
+di **Dott. Umberto Fama**
+
+

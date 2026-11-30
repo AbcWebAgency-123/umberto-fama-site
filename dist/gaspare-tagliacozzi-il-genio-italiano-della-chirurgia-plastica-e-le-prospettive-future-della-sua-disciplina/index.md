@@ -19,13 +19,13 @@ di **Dott. Umberto Fama** 22 maggio 2024
 
 ![Gaspare Tagliacozzi e la chirurgia plastica: dalle origini alle tecnologie di oggi](https://www.dottorfamaumberto.it/wp-content/uploads/2024/03/gaspare-tagliacozzi.jpg)
 
-La chirurgia plastica si occupa di ricostruire o modificare la forma e la funzione di parti del corpo, per motivi ricostruttivi o estetici. Tra i suoi pionieri c’è Gaspare Tagliacozzi, chirurgo e anatomista bolognese vissuto nel Cinquecento, considerato uno dei padri della disciplina e della rinoplastica ricostruttiva.
+La chirurgia plastica si occupa di ricostruire o modificare la forma e la funzione di parti del corpo, per motivi ricostruttivi o estetici. Tra i suoi pionieri c’è Gaspare Tagliacozzi, chirurgo e anatomista bolognese vissuto nel Cinquecento, considerato uno dei padri della disciplina e della [rinoplastica ricostruttiva](https://www.dottorfamaumberto.it/rinoplastica-aprilia-roma/).
 
 ## La vita e l’opera
 
 Gaspare Tagliacozzi nacque a Bologna nel 1545. Studiò medicina all’Università di Bologna, dove ebbe tra i maestri Gerolamo Cardano, Ulisse Aldrovandi e Giulio Cesare Aranzi, e si laureò in filosofia e medicina nel 1570. Divenne poi professore di chirurgia e di anatomia nello stesso ateneo.
 
-Si dedicò in particolare alla ricostruzione del naso, delle orecchie e delle labbra, spesso perduti per traumi, malattie o mutilazioni. Perfezionò il cosiddetto «metodo italiano» di rinoplastica, che utilizzava un lembo di pelle del braccio: il lembo veniva suturato al naso mantenendo il braccio immobilizzato vicino al volto e veniva separato dalla sede di origine solo dopo che aveva attecchito. La tecnica era stata sviluppata nel Quattrocento dai Branca, chirurghi siciliani, e praticata nel Cinquecento dai Vianeo di Tropea, in Calabria.
+Si dedicò in particolare alla ricostruzione del naso, delle [orecchie](https://www.dottorfamaumberto.it/specialista-otoplastica-roma-aprilia/) e delle labbra, spesso perduti per traumi, malattie o mutilazioni. Perfezionò il cosiddetto «metodo italiano» di rinoplastica, che utilizzava un lembo di pelle del braccio: il lembo veniva suturato al naso mantenendo il braccio immobilizzato vicino al volto e veniva separato dalla sede di origine solo dopo che aveva attecchito. La tecnica era stata sviluppata nel Quattrocento dai Branca, chirurghi siciliani, e praticata nel Cinquecento dai Vianeo di Tropea, in Calabria.
 
 Tagliacozzi la descrisse in dettaglio nel trattato De curtorum chirurgia per insitionem, pubblicato a Venezia nel 1597 e considerato il primo testo interamente dedicato alla chirurgia plastica, ricco di illustrazioni e di riflessioni sul significato della ricostruzione. Vi si legge che il chirurgo ripara e restituisce ciò che la natura aveva dato e la sorte aveva tolto, non tanto per compiacere l’occhio quanto per sollevare lo spirito di chi ha subito la perdita.
 
@@ -43,7 +43,7 @@ L’imaging tridimensionale, con scanner e software di simulazione, consente di 
 
 Le nuove tecnologie possono contribuire alla qualità e alla sicurezza degli interventi, ma non sostituiscono i principi che hanno guidato i pionieri della disciplina: la conoscenza dell’anatomia, il rispetto della persona e l’attenzione alla funzione, oltre che all’aspetto.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 22 maggio 2024
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 22 maggio 2024 · aggiornato il 30 novembre 2026
 
 Il trattamento di cui si parla
 

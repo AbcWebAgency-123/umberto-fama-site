@@ -23,9 +23,9 @@ Con il passare degli anni la pelle della palpebra inferiore, molto sottile, tend
 
 ## Due problemi diversi, due trattamenti diversi
 
-La blefaroplastica inferiore è l’intervento chirurgico indicato quando sono presenti borse adipose o un eccesso cutaneo significativo: consente di rimuovere o riposizionare il grasso e, se necessario, la pelle in eccesso.
+La [blefaroplastica inferiore](https://www.dottorfamaumberto.it/blefaroplastica-roma-aprilia/) è l’intervento chirurgico indicato quando sono presenti borse adipose o un eccesso cutaneo significativo: consente di rimuovere o riposizionare il grasso e, se necessario, la pelle in eccesso.
 
-Il laser resurfacing agisce invece sulla qualità della pelle. Il laser ablativo, in genere CO₂ frazionato, vaporizza in modo controllato colonne microscopiche di tessuto e stimola il rimodellamento del collagene. Può attenuare le rughe sottili, migliorare la grana e il tono della pelle e determinare un lieve effetto di compattamento. Non elimina le borse e non corregge un eccesso di pelle marcato. Le due procedure possono anche essere associate, nella stessa seduta o in tempi diversi.
+Il laser resurfacing agisce invece sulla qualità della pelle. Il laser ablativo, in genere [CO₂ frazionato](https://www.dottorfamaumberto.it/rughe-ringiovanimento-cutaneo-laser-skin-resurfacing-roma-aprilia/), vaporizza in modo controllato colonne microscopiche di tessuto e stimola il rimodellamento del collagene. Può attenuare le rughe sottili, migliorare la grana e il tono della pelle e determinare un lieve effetto di compattamento. Non elimina le borse e non corregge un eccesso di pelle marcato. Le due procedure possono anche essere associate, nella stessa seduta o in tempi diversi.
 
 ## Come si svolge
 
@@ -46,7 +46,7 @@ La scelta tra laser, chirurgia o associazione delle due tecniche richiede una vi
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, esegue la blefaroplastica e il laser resurfacing presso l’ambulatorio chirurgico Skin Laser di Roma e nelle altre sedi in cui riceve.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 5 giugno 2024
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 5 giugno 2024 · aggiornato il 30 novembre 2026
 
 Il trattamento di cui si parla
 

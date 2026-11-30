@@ -131,6 +131,12 @@ Medicina estetica 26 gennaio 2024
 
 di **Dott. Umberto Fama**
 
+Medicina estetica 24 aprile 2024
+
+### [Onde d’urto e cellulite: come agiscono, indicazioni e limiti](https://www.dottorfamaumberto.it/onde-durto-soluzione-eliminare-cellulite/)
+
+di **Dott. Umberto Fama**
+
 Prenota
 
 ## Chieda una visita

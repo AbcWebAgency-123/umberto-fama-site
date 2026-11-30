@@ -23,11 +23,11 @@ Tra le tecnologie utilizzate in dermatologia e medicina estetica, la luce pulsat
 
 ## Che cos’è la luce pulsata (IPL)
 
-La luce pulsata emette impulsi di luce policromatica, cioè composta da più lunghezze d’onda, in genere nell’intervallo tra il visibile e il vicino infrarosso. Appositi filtri selezionano le lunghezze d’onda più adatte al bersaglio. La luce viene assorbita dai cromofori della pelle, come la melanina e l’emoglobina, e trasformata in calore. È utilizzata, tra l’altro, per la riduzione dei peli, per alcune macchie pigmentate, per i capillari superficiali e per i segni del fotoinvecchiamento.
+La luce pulsata emette impulsi di luce policromatica, cioè composta da più lunghezze d’onda, in genere nell’intervallo tra il visibile e il vicino infrarosso. Appositi filtri selezionano le lunghezze d’onda più adatte al bersaglio. La luce viene assorbita dai cromofori della pelle, come la melanina e l’emoglobina, e trasformata in calore. È utilizzata, tra l’altro, per la [riduzione dei peli](https://www.dottorfamaumberto.it/depilazione-laser-roma-aprilia/), per alcune macchie pigmentate, per i [capillari superficiali](https://www.dottorfamaumberto.it/couperose-rosacea-roma-aprilia/) e per i segni del [fotoinvecchiamento](https://www.dottorfamaumberto.it/fotoringiovanimento-roma-aprilia/).
 
 ## Che cos’è il laser
 
-Il laser emette una luce monocromatica, cioè con una sola lunghezza d’onda, concentrata in un fascio coerente. Ogni tipo di laser è assorbito in modo selettivo da un bersaglio specifico: l’emoglobina per i laser vascolari, la melanina o i pigmenti per i laser pigmentari e per i tatuaggi, l’acqua per i laser ablativi e frazionati usati su rughe e cicatrici.
+Il laser emette una luce monocromatica, cioè con una sola lunghezza d’onda, concentrata in un fascio coerente. Ogni tipo di laser è assorbito in modo selettivo da un bersaglio specifico: l’emoglobina per i laser vascolari, la melanina o i pigmenti per i laser pigmentari e per i [tatuaggi](https://www.dottorfamaumberto.it/rimozione-laser-tatuaggi-roma-aprilia/), l’acqua per i [laser ablativi e frazionati](https://www.dottorfamaumberto.it/laser-frazionato-roma-aprilia/) usati su rughe e cicatrici.
 
 ## Che cosa hanno in comune
 
@@ -46,7 +46,7 @@ La scelta dipende dal problema da trattare, dal fototipo e dalle caratteristiche
 
 Le due tecnologie sono spesso complementari. La scelta spetta al medico, dopo la visita, in base al singolo caso.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 14 marzo 2024
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 14 marzo 2024 · aggiornato il 30 novembre 2026
 
 Il trattamento di cui si parla
 

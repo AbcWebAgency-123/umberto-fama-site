@@ -23,9 +23,9 @@ Nel 2008 il *Journal of Experimental & Clinical Cancer Research* ha pubblicato l
 
 ## Che cos’è il carcinoma metatipico
 
-Secondo gli autori, il carcinoma metatipico può essere considerato una nuova entità tra i tumori della pelle: una forma intermedia tra il carcinoma basocellulare e il carcinoma spinocellulare, con un comportamento che si colloca tra queste due varietà.
+Secondo gli autori, il carcinoma metatipico può essere considerato una nuova entità tra i tumori della pelle: una forma intermedia tra il [carcinoma basocellulare](https://www.dottorfamaumberto.it/asportazione-tumori-cutanei-roma-aprilia/) e il carcinoma spinocellulare, con un comportamento che si colloca tra queste due varietà.
 
-Distinguerlo sulla base delle sole caratteristiche morfologiche e cliniche è difficile: la diagnosi differenziale è possibile solo con un accurato esame istologico.
+Distinguerlo sulla base delle sole caratteristiche morfologiche e cliniche è difficile: la diagnosi differenziale è possibile solo con un accurato [esame istologico](https://www.dottorfamaumberto.it/chirurgia-micrografica-di-mohs/).
 
 ## Lo studio
 

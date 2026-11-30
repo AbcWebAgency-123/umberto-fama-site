@@ -131,6 +131,18 @@ Chirurgia dermatologica ricostruttiva 26 gennaio 2024
 
 di **Dott. Umberto Fama**
 
+Chirurgia dermatologica ricostruttiva 12 novembre 2026
+
+### [Carcinoma basocellulare metatipico: una revisione clinica su 240 pazienti](https://www.dottorfamaumberto.it/carcinoma-basocellulare-metatipico-revisione-clinica/)
+
+di **Dott. Umberto Fama**
+
+Chirurgia dermatologica ricostruttiva 14 febbraio 2024
+
+### [Melanoma: riconoscere i segni sospetti e il ruolo della chirurgia](https://www.dottorfamaumberto.it/melanoma-riconoscerlo-curarlo-in-tempo/)
+
+di **Dott. Umberto Fama**
+
 Prenota
 
 ## Chieda una visita

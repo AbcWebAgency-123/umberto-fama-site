@@ -19,7 +19,7 @@ di **Dott. Umberto Fama** 4 settembre 2024
 
 ![Contrattura capsulare dopo mastoplastica additiva: sintomi, prevenzione e trattamento](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_241559956-scaled.jpeg)
 
-La mastoplastica additiva è uno degli interventi di chirurgia estetica più eseguiti. Come ogni intervento chirurgico comporta rischi e possibili complicanze, a breve e a lungo termine. Tra le più frequenti vi è la contrattura capsulare, che può modificare la forma e la consistenza del seno e, nei gradi più avanzati, causare dolore.
+La [mastoplastica additiva](https://www.dottorfamaumberto.it/mastoplastica-additiva-roma-parioli-aprilia/) è uno degli interventi di chirurgia estetica più eseguiti. Come ogni intervento chirurgico comporta rischi e possibili complicanze, a breve e a lungo termine. Tra le più frequenti vi è la contrattura capsulare, che può modificare la forma e la consistenza del seno e, nei gradi più avanzati, causare dolore.
 
 ## Che cos’è la contrattura capsulare
 
@@ -59,11 +59,11 @@ Le cause non sono del tutto chiarite. Tra i fattori associati a un rischio maggi
 - l’ematoma o il sieroma dopo l’intervento;
 - la posizione della protesi: il posizionamento sotto il muscolo pettorale è associato a un rischio più basso rispetto a quello sotto la ghiandola;
 - la radioterapia al seno;
-- le caratteristiche della protesi, la cui scelta tiene conto di numerosi fattori, tra cui la superficie e i dati di sicurezza disponibili.
+- le caratteristiche della protesi, la cui scelta tiene conto di numerosi fattori, tra cui la superficie e i [dati di sicurezza](https://www.dottorfamaumberto.it/come-proteggere-seno-dalle-protesi-bia-alcl/) disponibili.
 
 ## Prevenzione
 
-La prevenzione comincia con la visita preoperatoria, in cui il chirurgo spiega rischi e alternative e sceglie con la paziente la protesi e la tecnica più adatte. Durante l’intervento contano la tecnica chirurgica, l’accurata emostasi e le precauzioni per ridurre il rischio di contaminazione. Dopo l’intervento è importante seguire le indicazioni su medicazioni, reggiseno e ripresa delle attività e sottoporsi ai controlli periodici, segnalando ogni cambiamento.
+La prevenzione comincia con la visita preoperatoria, in cui il chirurgo spiega rischi e alternative e sceglie con la paziente la protesi e la tecnica più adatte. Durante l’intervento contano la tecnica chirurgica, l’accurata emostasi e le precauzioni per ridurre il rischio di contaminazione. Dopo l’intervento è importante seguire le [indicazioni su medicazioni, reggiseno e ripresa delle attività](https://www.dottorfamaumberto.it/come-prendersi-cura-del-seno-dopo-mastoplastica-additiva/) e sottoporsi ai controlli periodici, segnalando ogni cambiamento.
 
 ## Trattamento
 
@@ -73,7 +73,7 @@ Nei gradi III e IV, o quando la contrattura causa dolore o una deformità signif
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, esegue interventi di mastoplastica additiva e di revisione protesica e valuta le pazienti con contrattura capsulare nelle sedi di Roma e Aprilia.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 4 settembre 2024
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 4 settembre 2024 · aggiornato il 30 novembre 2026
 
 Il trattamento di cui si parla
 

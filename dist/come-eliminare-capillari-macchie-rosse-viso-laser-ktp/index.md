@@ -19,7 +19,7 @@ di **Dott. Umberto Fama** 5 febbraio 2025
 
 ![Capillari, couperose e macchie rosse del viso: come funziona il trattamento con laser KTP](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_245117209-scaled.jpeg)
 
-Capillari dilatati (teleangectasie), couperose, piccoli angiomi e alcune manifestazioni vascolari della rosacea sono condizioni frequenti del volto. Vi concorrono fattori genetici, ormonali e ambientali, come l’esposizione al sole, il fumo e gli sbalzi di temperatura.
+Capillari dilatati (teleangectasie), [couperose](https://www.dottorfamaumberto.it/couperose-rosacea-roma-aprilia/), piccoli [angiomi](https://www.dottorfamaumberto.it/angiomi-capillari-roma-aprilia/) e alcune manifestazioni vascolari della [rosacea](https://www.dottorfamaumberto.it/luce-pulsata-alta-intensita-soluzione-per-acne-rosacea/) sono condizioni frequenti del volto. Vi concorrono fattori genetici, ormonali e ambientali, come l’esposizione al sole, il fumo e gli sbalzi di temperatura.
 
 Il laser KTP è una delle opzioni disponibili per trattare queste lesioni in modo mirato. Emette una luce verde con lunghezza d’onda di 532 nm, assorbita in modo selettivo dall’emoglobina: l’energia si concentra così nei vasi da trattare, limitando il coinvolgimento della pelle circostante (principio della fototermolisi selettiva). È indicato soprattutto per le lesioni vascolari superficiali e di piccolo calibro.
 
@@ -41,7 +41,7 @@ Prima del trattamento è necessaria una visita, per inquadrare correttamente la 
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, esegue il trattamento con laser KTP nelle sedi di Roma e Aprilia, dopo una valutazione del singolo caso.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 5 febbraio 2025
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 5 febbraio 2025 · aggiornato il 30 novembre 2026
 
 Il trattamento di cui si parla
 

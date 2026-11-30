@@ -25,7 +25,7 @@ Le cicatrici sono il risultato del processo con cui la pelle ripara una lesione,
 
 - **Cicatrici cheloidee**: crescono oltre i margini della lesione originaria. Sono spesse, lucide, di colore rosso scuro o violaceo e possono dare prurito e dolore. Derivano da un’eccessiva produzione di collagene da parte dei fibroblasti, per cause non del tutto chiarite in cui intervengono fattori genetici, ormonali, infiammatori e meccanici. Sono più frequenti nei fototipi scuri, nei giovani e in sedi come torace, spalle, lobi delle orecchie e mandibola.
 - **Cicatrici ipertrofiche**: sono rilevate, rosse e dure, ma restano entro i limiti della lesione originaria e spesso migliorano spontaneamente nei mesi. Sono favorite da infiammazione, infezione e tensione sulla ferita e sono più comuni in prossimità delle articolazioni.
-- **Cicatrici atrofiche**: sono depresse rispetto alla pelle circostante, per una produzione insufficiente di collagene. Sono tipiche degli esiti di acne e varicella.
+- **Cicatrici atrofiche**: sono depresse rispetto alla pelle circostante, per una produzione insufficiente di collagene. Sono tipiche degli [esiti di acne](https://www.dottorfamaumberto.it/come-eliminare-cicatrici-acne-laser-ultrapulse-lumenis/) e varicella.
 - **Cicatrici retraenti**: si contraggono e tirano i tessuti vicini, fino a limitare il movimento. Sono frequenti dopo ustioni o ferite profonde, soprattutto in zone sottoposte a flessione ed estensione come collo, ascelle, mani e articolazioni.
 
 Le cicatrici patologiche possono rappresentare un problema estetico, ma anche funzionale e psicologico. Per questo è importante una valutazione specialistica, che definisca il tipo di cicatrice e il trattamento più adatto.
@@ -34,14 +34,14 @@ Le cicatrici patologiche possono rappresentare un problema estetico, ma anche fu
 
 - **Trattamenti medici**: gel e lamine al silicone, terapia compressiva e, in casi selezionati, infiltrazioni di corticosteroidi, soprattutto per cicatrici ipertrofiche e cheloidi.
 - **Trattamenti fisioterapici**: massaggi, mobilizzazioni ed esercizi, utili soprattutto nelle cicatrici retraenti per migliorare l’elasticità dei tessuti e prevenire le aderenze.
-- **Trattamenti strumentali**: laser e altre tecnologie possono attenuare colore, spessore o irregolarità della superficie, in particolare nelle cicatrici ipertrofiche e atrofiche.
+- **Trattamenti strumentali**: [laser e altre tecnologie](https://www.dottorfamaumberto.it/cicatrici-cheloidi-esiti-acne-roma-aprilia/) possono attenuare colore, spessore o irregolarità della superficie, in particolare nelle cicatrici ipertrofiche e atrofiche.
 - **Trattamenti chirurgici**: revisione della cicatrice, plastiche cutanee, innesti o lembi, indicati soprattutto nelle cicatrici retraenti o quando gli altri trattamenti non sono sufficienti. Nei cheloidi la sola asportazione espone a un rischio elevato di recidiva e va associata ad altre terapie.
 
 Spesso si ottiene il risultato migliore combinando più trattamenti. Una cicatrice non può essere cancellata: l’obiettivo è renderla meno evidente e migliorarne i sintomi e la funzione.
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, si occupa della valutazione e del trattamento delle cicatrici patologiche nelle sedi di Roma e Aprilia.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 20 novembre 2024
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 20 novembre 2024 · aggiornato il 30 novembre 2026
 
 Il trattamento di cui si parla
 

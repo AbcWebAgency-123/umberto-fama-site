@@ -19,17 +19,17 @@ di **Dott. Umberto Fama** 10 luglio 2024
 
 ![Equilibrio e armonia: i principi della chirurgia e della medicina estetica](https://www.dottorfamaumberto.it/wp-content/uploads/2021/03/rinofiller-roma-aprilia.jpg)
 
-La chirurgia e la medicina estetica intervengono sull’aspetto fisico per correggere inestetismi o migliorare l’armonia di volto e corpo. Quali criteri orientano la scelta del trattamento più adatto? E come si ottiene un risultato equilibrato e naturale, senza eccessi?
+La [chirurgia](https://www.dottorfamaumberto.it/chirurgia-estetica-roma-aprilia/) e la [medicina estetica](https://www.dottorfamaumberto.it/medicina-estetica-roma-aprilia/) intervengono sull’aspetto fisico per correggere inestetismi o migliorare l’armonia di volto e corpo. Quali criteri orientano la scelta del trattamento più adatto? E come si ottiene un risultato equilibrato e naturale, senza eccessi?
 
 Un riferimento importante sono i concetti di equilibrio e armonia, che derivano dalla cultura classica greca e romana, dove la bellezza ideale del corpo umano era descritta attraverso proporzioni e simmetrie. Questi modelli sono stati ripresi più volte nella storia dell’arte, in particolare nel Rinascimento e nel Neoclassicismo.
 
 ## Che cosa significano equilibrio e armonia
 
-Equilibrio e armonia indicano la coerenza tra le diverse parti del volto e del corpo, in modo che nessuna risulti sproporzionata rispetto alle altre. È un equilibrio dinamico, che tiene conto anche dei movimenti e delle espressioni. Riguarda inoltre la persona: le sue caratteristiche, le sue aspettative e la sua identità, che il medico deve ascoltare e rispettare.
+Equilibrio e armonia indicano la coerenza tra le diverse parti del volto e del corpo, in modo che nessuna risulti sproporzionata rispetto alle altre. È un equilibrio dinamico, che tiene conto anche dei movimenti e delle espressioni. Riguarda inoltre la persona: le sue caratteristiche, le sue [aspettative](https://www.dottorfamaumberto.it/dismorfofobia-corpo-ossessione/) e la sua identità, che il medico deve ascoltare e rispettare.
 
 ## Alcuni riferimenti di proporzione
 
-Tra gli strumenti di analisi del volto vi è il sistema dei terzi orizzontali, che divide il viso in tre parti, dall’attaccatura dei capelli alle sopracciglia, dalle sopracciglia alla base del naso e dalla base del naso al mento, per valutarne le proporzioni. Un altro riferimento storico è il rapporto aureo (circa 1,618), a lungo considerato un canone di proporzione nell’arte e nell’architettura.
+Tra gli strumenti di analisi del volto vi è il sistema dei terzi orizzontali, che divide il viso in tre parti, dall’attaccatura dei capelli alle sopracciglia, dalle sopracciglia alla base del naso e dalla base del [naso](https://www.dottorfamaumberto.it/rinoplastica-aprilia-roma/) al mento, per valutarne le proporzioni. Un altro riferimento storico è il rapporto aureo (circa 1,618), a lungo considerato un canone di proporzione nell’arte e nell’architettura.
 
 Questi strumenti hanno valore orientativo, non normativo: i volti percepiti come armoniosi presentano variazioni individuali ed etniche, e una lieve asimmetria è normale. L’analisi delle proporzioni serve a guidare il progetto, non a imporre un modello unico.
 
@@ -37,7 +37,7 @@ Questi strumenti hanno valore orientativo, non normativo: i volti percepiti come
 
 L’obiettivo della chirurgia e della medicina estetica è migliorare l’armonia di volto e corpo senza alterare l’identità della persona. Richiede competenza tecnica, ma anche etica e sensibilità: il medico deve informare con chiarezza su possibilità e limiti di ciascun trattamento, sconsigliare gli interventi non indicati e privilegiare risultati proporzionati e coerenti con le caratteristiche del paziente.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 10 luglio 2024
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 10 luglio 2024 · aggiornato il 30 novembre 2026
 
 Il trattamento di cui si parla
 

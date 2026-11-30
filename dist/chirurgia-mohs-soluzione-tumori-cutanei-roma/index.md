@@ -19,9 +19,9 @@ di **Dott. Umberto Fama** 26 gennaio 2024
 
 ![Chirurgia di Mohs: il controllo dei margini nei tumori cutanei del volto](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_204050667-scaled.jpeg)
 
-I tumori cutanei possono essere benigni o maligni. Tra quelli maligni, i più frequenti sono il carcinoma basocellulare, il carcinoma spinocellulare e il melanoma. Possono comparire in qualsiasi zona del corpo, ma sono più frequenti sul volto, l’area più esposta al sole.
+I tumori cutanei possono essere benigni o maligni. Tra quelli maligni, i più frequenti sono il carcinoma basocellulare, il carcinoma spinocellulare e il [melanoma](https://www.dottorfamaumberto.it/melanoma-riconoscerlo-curarlo-in-tempo/). Possono comparire in qualsiasi zona del corpo, ma sono più frequenti sul volto, l’area più esposta al sole.
 
-Il trattamento dei tumori cutanei del volto tiene conto del tipo di lesione, delle dimensioni, della sede e dell’aggressività, oltre che delle condizioni generali del paziente. La chirurgia è il trattamento di riferimento nella maggior parte dei casi. Con la tecnica tradizionale si asporta il tumore insieme a un margine di tessuto sano, stabilito in base alle caratteristiche della lesione; il controllo istologico dei margini avviene dopo l’intervento.
+Il trattamento dei [tumori cutanei del volto](https://www.dottorfamaumberto.it/asportazione-tumori-cutanei-roma-aprilia/) tiene conto del tipo di lesione, delle dimensioni, della sede e dell’aggressività, oltre che delle condizioni generali del paziente. La chirurgia è il trattamento di riferimento nella maggior parte dei casi. Con la tecnica tradizionale si asporta il tumore insieme a un margine di tessuto sano, stabilito in base alle caratteristiche della lesione; il controllo istologico dei margini avviene dopo l’intervento.
 
 Questo approccio presenta alcuni limiti:
 
@@ -37,11 +37,11 @@ La tecnica è indicata soprattutto per alcuni carcinomi del volto, come quelli r
 
 ## Indicazioni e limiti
 
-La chirurgia di Mohs non è indicata per tutti i tumori cutanei: la scelta dipende dal tipo istologico, dalla sede e dalle dimensioni della lesione e viene fatta caso per caso. Richiede tempi operatori più lunghi rispetto all’asportazione tradizionale e un’organizzazione dedicata per l’esame dei margini.
+La [chirurgia di Mohs](https://www.dottorfamaumberto.it/chirurgia-micrografica-di-mohs/) non è indicata per tutti i tumori cutanei: la scelta dipende dal tipo istologico, dalla sede e dalle dimensioni della lesione e viene fatta caso per caso. Richiede tempi operatori più lunghi rispetto all’asportazione tradizionale e un’organizzazione dedicata per l’esame dei margini.
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica con esperienza in chirurgia dermatologica, valuta le lesioni cutanee del volto e indica il trattamento più appropriato, compresa, quando indicata, la chirurgia micrografica di Mohs e la successiva ricostruzione.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggiornato il 2 febbraio 2024
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggiornato il 30 novembre 2026
 
 Il trattamento di cui si parla
 

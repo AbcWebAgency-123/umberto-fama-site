@@ -133,6 +133,18 @@ Chirurgia dermatologica ricostruttiva 27 marzo 2024
 
 di **Dott. Umberto Fama**
 
+Chirurgia dermatologica ricostruttiva 14 febbraio 2024
+
+### [Melanoma: riconoscere i segni sospetti e il ruolo della chirurgia](https://www.dottorfamaumberto.it/melanoma-riconoscerlo-curarlo-in-tempo/)
+
+di **Dott. Umberto Fama**
+
+Trattamenti laser 8 gennaio 2025
+
+### [Neoformazioni cutanee benigne: rimozione mirata con i laser chirurgici](https://www.dottorfamaumberto.it/come-eliminare-imperfezioni-pelle-laser-chirurgici/)
+
+di **Dott. Umberto Fama**
+
 Prenota
 
 ## Chieda una visita

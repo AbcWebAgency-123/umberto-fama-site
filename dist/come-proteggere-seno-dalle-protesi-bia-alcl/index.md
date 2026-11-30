@@ -19,7 +19,7 @@ di **Dott. Umberto Fama** 26 gennaio 2024
 
 ![BIA-ALCL e protesi mammarie: che cosa sapere e quali controlli eseguire](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/BIA-ALCL.png)
 
-Chi porta o sta valutando protesi mammarie, per motivi estetici o ricostruttivi, dovrebbe conoscere il BIA-ALCL (Breast Implant-Associated Anaplastic Large Cell Lymphoma), una forma rara di linfoma non-Hodgkin associata alle protesi. Si sviluppa nei tessuti e nel liquido che circondano la protesi e si manifesta più spesso con un gonfiore del seno dovuto a una raccolta di liquido tardiva (sieroma), comparsa anni dopo l’intervento; più raramente con una massa o una deformità. In una minoranza di casi può diffondersi ad altre sedi.
+Chi porta o sta valutando [protesi mammarie](https://www.dottorfamaumberto.it/mastoplastica-additiva-roma-parioli-aprilia/), per motivi estetici o ricostruttivi, dovrebbe conoscere il BIA-ALCL (Breast Implant-Associated Anaplastic Large Cell Lymphoma), una forma rara di linfoma non-Hodgkin associata alle protesi. Si sviluppa nei tessuti e nel liquido che circondano la protesi e si manifesta più spesso con un gonfiore del seno dovuto a una raccolta di liquido tardiva (sieroma), comparsa anni dopo l’intervento; più raramente con una massa o una deformità. In una minoranza di casi può diffondersi ad altre sedi.
 
 ## Quanto è frequente
 
@@ -27,7 +27,7 @@ Il BIA-ALCL è una patologia rara. Secondo i dati diffusi dal Ministero della Sa
 
 ## Il ruolo del tipo di protesi
 
-Le cause non sono del tutto chiarite: si ipotizza l’interazione tra infiammazione cronica, predisposizione genetica e fattori batterici. Le evidenze disponibili indicano che la grande maggioranza dei casi riguarda protesi a superficie testurizzata, cioè ruvida, introdotta per favorire l’adesione ai tessuti e ridurre il rischio di contrattura capsulare. Per questo alcuni Paesi, tra cui la Francia, hanno ritirato in via precauzionale alcune tipologie di protesi testurizzate.
+Le cause non sono del tutto chiarite: si ipotizza l’interazione tra infiammazione cronica, predisposizione genetica e fattori batterici. Le evidenze disponibili indicano che la grande maggioranza dei casi riguarda protesi a superficie testurizzata, cioè ruvida, introdotta per favorire l’adesione ai tessuti e ridurre il rischio di [contrattura capsulare](https://www.dottorfamaumberto.it/prevenire-curare-contrattura-capsulare-dopo-mastoplastica-additiva/). Per questo alcuni Paesi, tra cui la Francia, hanno ritirato in via precauzionale alcune tipologie di protesi testurizzate.
 
 In Italia il Ministero della Salute ha chiesto il parere del Consiglio Superiore di Sanità, che non ha ritenuto vi fossero motivazioni sufficienti per raccomandare il ritiro delle protesi testurizzate né la loro rimozione preventiva in assenza di sintomi. Ha invece raccomandato misure di sorveglianza per tutte le pazienti con protesi, testurizzate o lisce:
 
@@ -42,7 +42,7 @@ Il Ministero ha inoltre previsto l’obbligo di segnalare ogni caso di BIA-ALCL 
 
 Il BIA-ALCL è raro e, se diagnosticato precocemente, ha in genere una prognosi favorevole. Non è indicata la rimozione preventiva delle protesi in assenza di sintomi, ma è importante eseguire i controlli raccomandati e rivolgersi al proprio chirurgo in caso di gonfiore, dolore o modifiche del seno, soprattutto se compaiono a distanza di tempo dall’intervento. Informazioni aggiornate sono disponibili sul sito del Ministero della Salute.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggiornato il 2 febbraio 2024
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggiornato il 30 novembre 2026
 
 Il trattamento di cui si parla
 

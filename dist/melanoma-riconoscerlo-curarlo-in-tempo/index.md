@@ -23,7 +23,7 @@ Il melanoma è un tumore maligno che origina dai melanociti, le cellule che prod
 
 Tra i tumori della pelle è quello con la maggiore tendenza a dare metastasi, cioè a diffondersi ad altri organi. Quando viene individuato e asportato nelle fasi iniziali, però, la prognosi è in genere favorevole, con una sopravvivenza a cinque anni superiore al 90% nelle forme sottili.
 
-Per questo sono importanti l’autocontrollo della pelle e le visite periodiche, soprattutto in presenza di fattori di rischio: pelle chiara e sensibile al sole, storia personale o familiare di melanoma, numerosi nei o nei atipici, esposizione intensa al sole o alle lampade abbronzanti.
+Per questo sono importanti l’autocontrollo della pelle e le visite periodiche, soprattutto in presenza di [fattori di rischio](https://www.dottorfamaumberto.it/melanoma-come-prevenirlo-e-curarlo/): pelle chiara e sensibile al sole, storia personale o familiare di melanoma, numerosi nei o nei atipici, esposizione intensa al sole o alle lampade abbronzanti.
 
 ## Come riconoscere un neo sospetto: la regola ABCDE
 
@@ -35,11 +35,11 @@ La regola ABCDE riassume le caratteristiche da osservare in un neo o in una macc
 - **D, Diametro**: il diametro supera i 6 millimetri o aumenta nel tempo.
 - **E, Evoluzione**: il neo cambia nel tempo per forma, colore, dimensioni, superficie o sintomi.
 
-Anche un neo «diverso dagli altri» merita attenzione. In presenza di uno o più di questi segni è opportuno rivolgersi al medico, che valuterà la lesione con la dermatoscopia e, se necessario, ne disporrà l’asportazione per l’esame istologico, l’unico in grado di confermare o escludere la diagnosi.
+Anche un neo «diverso dagli altri» merita attenzione. In presenza di uno o più di questi segni è opportuno rivolgersi al medico, che valuterà la lesione con la dermatoscopia e, se necessario, ne disporrà l’[asportazione per l’esame istologico](https://www.dottorfamaumberto.it/asportazione-nevi-roma-aprilia/), l’unico in grado di confermare o escludere la diagnosi.
 
 ## Il trattamento chirurgico
 
-La chirurgia è il trattamento principale del melanoma. Dopo l’asportazione della lesione sospetta e la conferma istologica, si esegue un allargamento dei margini, cioè la rimozione di un ulteriore margine di tessuto sano intorno alla cicatrice, la cui ampiezza (in genere da 0,5 a 2 centimetri) dipende dallo spessore del tumore secondo le linee guida.
+La chirurgia è il trattamento principale del melanoma. Dopo l’asportazione della lesione sospetta e la conferma istologica, si esegue un [allargamento dei margini](https://www.dottorfamaumberto.it/chirurgia-del-melanoma/), cioè la rimozione di un ulteriore margine di tessuto sano intorno alla cicatrice, la cui ampiezza (in genere da 0,5 a 2 centimetri) dipende dallo spessore del tumore secondo le linee guida.
 
 L’esame istologico definisce le caratteristiche del melanoma, in particolare lo spessore secondo Breslow, misurato in millimetri, e la presenza di ulcerazione: sono i parametri principali per stabilire lo stadio e il percorso successivo. In base allo stadio può essere indicata la biopsia del linfonodo sentinella, cioè del primo linfonodo che drena la zona del tumore, per verificare se la malattia si è diffusa al sistema linfatico.
 
@@ -51,11 +51,11 @@ Negli stadi più avanzati la chirurgia può essere affiancata da terapie mediche
 
 ## Il percorso del Dott. Umberto Fama
 
-Il Dott. Umberto Fama è specialista in Chirurgia Plastica, Ricostruttiva ed Estetica presso l’Università di Roma «La Sapienza» e ha svolto un internato formativo presso l’U.O.C. di Chirurgia Plastica dell’IFO-San Gallicano di Roma, con attività di chirurgia oncologica e ricostruttiva. Si occupa dell’asportazione chirurgica dei tumori cutanei e della ricostruzione dopo l’asportazione, nelle sedi di Roma e Aprilia.
+Il Dott. Umberto Fama è specialista in Chirurgia Plastica, Ricostruttiva ed Estetica presso l’Università di Roma «La Sapienza» e ha svolto un internato formativo presso l’U.O.C. di Chirurgia Plastica dell’IFO-San Gallicano di Roma, con attività di chirurgia oncologica e ricostruttiva. Si occupa dell’[asportazione chirurgica dei tumori cutanei](https://www.dottorfamaumberto.it/asportazione-tumori-cutanei-roma-aprilia/) e della ricostruzione dopo l’asportazione, nelle sedi di Roma e Aprilia.
 
 La prevenzione e la diagnosi precoce restano gli strumenti più efficaci: proteggere la pelle dal sole, controllare periodicamente i nei e rivolgersi al medico in caso di dubbi o cambiamenti.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 14 febbraio 2024
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 14 febbraio 2024 · aggiornato il 30 novembre 2026
 
 Il trattamento di cui si parla
 

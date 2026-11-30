@@ -22,7 +22,13 @@ RADICE = pathlib.Path(__file__).resolve().parent.parent
 DIST = RADICE / "dist"
 REV = RADICE / "tools/blog-revisione"
 SITO = "https://www.dottorfamaumberto.it"
-OGGI = "2026-11-30"
+OGGI = __import__("datetime").date.today().isoformat()
+MESI = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
+def data_it(iso):
+    a, m, g = iso.split("-"); return f"{int(g)} {MESI[int(m)-1]} {a}"
+def solo_testo(x):
+    """Testo dell'articolo senza tag né link: serve a capire se la modifica è sostanziale."""
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x))).strip()
 FIRMA = " | Dott. Umberto Fama"
 
 def leggi(p): return p.read_text(encoding="utf-8")
@@ -105,8 +111,12 @@ def applica(slug):
     # 1) corpo dell'articolo
     a = h.index('<article class="prose post-text">') + len('<article class="prose post-text">')
     z = h.index('    <p class="firma">', a)
-    h = h[:a] + "\n" + corpo_html(d["corpo"]) + "\n" + h[z:]
-    h = re.sub(r'"dateModified": "[0-9-]+"', f'"dateModified": "{OGGI}"', h)
+    nuovo_corpo = corpo_html(d["corpo"])
+    # La data di revisione cambia solo se cambia il testo (non per link o formattazione)
+    sostanziale = solo_testo(h[a:z]) != solo_testo(nuovo_corpo)
+    h = h[:a] + "\n" + nuovo_corpo + "\n" + h[z:]
+    if sostanziale:
+        h = re.sub(r'"dateModified": "[0-9-]+"', f'"dateModified": "{OGGI}"', h)
     scrivi(ph, h)
     md = leggi(pm)
     i = md.index("\n", md.index("\n![")+1) + 1          # riga dopo l'immagine
@@ -130,9 +140,24 @@ def applica(slug):
     n_me = sostituisci_ovunque(vecchia_meta, d["meta"], tutti)
     n_es = sostituisci_ovunque(vecchio_estratto, d["estratto"], tutti) if vecchio_estratto else 0
     # sitemap: data di ultima modifica
-    p = DIST / "sitemap.xml"; s = leggi(p)
-    s = re.sub(r"(<loc>" + re.escape(url) + r"</loc>\s*<lastmod>)[0-9-]+", r"\g<1>" + OGGI, s); scrivi(p, s)
+    if sostanziale:
+        p = DIST / "sitemap.xml"; s = leggi(p)
+        s = re.sub(r"(<loc>" + re.escape(url) + r"</loc>\s*<lastmod>)[0-9-]+", r"\g<1>" + OGGI, s); scrivi(p, s)
+    aggiorna_firma(slug)
     print(f"{slug}: titolo in {n_h1} file, breve {n_br}, meta {n_me}, estratto {n_es}")
+
+def aggiorna_firma(slug):
+    """Allinea la data visibile («aggiornato il …») al dateModified del JSON-LD."""
+    ph, pm = DIST / slug / "index.html", DIST / slug / "index.md"
+    h = leggi(ph)
+    pub = re.search(r'"datePublished": "([0-9-]{10})', h).group(1)
+    mod = re.search(r'"dateModified": "([0-9-]{10})', h).group(1)
+    testo = f"Pubblicato il {data_it(pub)}" + (f" · aggiornato il {data_it(mod)}" if mod > pub else "")
+    h = re.sub(r'(<p class="firma">.*?<small>)[^<]*(</small>)', lambda m: m.group(1) + testo + m.group(2), h, count=1, flags=re.S)
+    scrivi(ph, h)
+    md = leggi(pm)
+    md = re.sub(r"(Articolo a cura del \*\*Dott\. Umberto Fama\*\* )Pubblicato il [^\n]*", lambda m: m.group(1) + testo, md, count=1)
+    scrivi(pm, md)
 
 if __name__ == "__main__":
     slugs = sys.argv[1:] or sorted(p.stem for p in REV.glob("*.txt"))

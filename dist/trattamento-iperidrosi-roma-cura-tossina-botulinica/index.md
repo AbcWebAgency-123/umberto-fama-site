@@ -19,7 +19,7 @@ di **Dott. Umberto Fama** 26 gennaio 2024
 
 ![Iperidrosi: cause, opzioni di cura e trattamento con tossina botulinica](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/trattamento-delliperidrosi.jpeg)
 
-L’iperidrosi è una condizione caratterizzata da una sudorazione superiore a quella necessaria alla regolazione della temperatura corporea. Può interessare ascelle, mani, piedi, viso e altre zone e può avere ripercussioni importanti sulla vita quotidiana, sociale e lavorativa, oltre a favorire macerazione e infezioni della pelle.
+L’[iperidrosi](https://www.dottorfamaumberto.it/trattamento-iperidrosi-roma-sudorazione-eccessiva/) è una condizione caratterizzata da una sudorazione superiore a quella necessaria alla regolazione della temperatura corporea. Può interessare ascelle, mani, piedi, viso e altre zone e può avere ripercussioni importanti sulla vita quotidiana, sociale e lavorativa, oltre a favorire macerazione e infezioni della pelle.
 
 ## Le cause
 
@@ -41,7 +41,7 @@ Il trattamento dipende dalla forma, dalla sede e dalla gravità. Le opzioni comp
 
 ## La tossina botulinica
 
-La tossina botulinica, prodotta dal batterio Clostridium botulinum e utilizzata in medicina in dosi molto piccole, blocca il rilascio di acetilcolina dalle terminazioni nervose che stimolano le ghiandole sudoripare. Iniettata nella pelle della zona interessata, riduce la sudorazione in modo temporaneo e reversibile. Il trattamento dell’iperidrosi ascellare primaria severa è un’indicazione approvata; per altre sedi l’impiego va valutato caso per caso.
+La [tossina botulinica](https://www.dottorfamaumberto.it/tossina-botulinica-roma-aprilia/), prodotta dal batterio Clostridium botulinum e utilizzata in medicina in dosi molto piccole, blocca il rilascio di acetilcolina dalle terminazioni nervose che stimolano le ghiandole sudoripare. Iniettata nella pelle della zona interessata, riduce la sudorazione in modo temporaneo e reversibile. Il trattamento dell’iperidrosi ascellare primaria severa è un’indicazione approvata; per altre sedi l’impiego va valutato caso per caso.
 
 Prima del trattamento è necessaria una visita, per confermare la diagnosi ed escludere controindicazioni. La procedura consiste in una serie di piccole iniezioni con un ago sottile, distribuite secondo uno schema nella zona da trattare; per mani e piedi, più sensibili, si possono utilizzare tecniche per ridurre il fastidio.
 
@@ -51,7 +51,7 @@ Il trattamento non è indicato in gravidanza e allattamento, in presenza di alcu
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, valuta i pazienti con iperidrosi ed esegue il trattamento con tossina botulinica nelle sedi di Roma e Aprilia.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggiornato il 14 febbraio 2024
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggiornato il 30 novembre 2026
 
 Il trattamento di cui si parla
 

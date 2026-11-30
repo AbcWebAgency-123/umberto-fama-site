@@ -31,17 +31,17 @@ I primi laser dermatologici erano ablativi: rimuovevano l’epidermide e parte d
 
 ## La fototermolisi frazionata
 
-A metà degli anni Duemila è stata introdotta la fototermolisi frazionata, di cui Fraxel è stato il primo sistema commerciale. Il laser crea nella pelle colonne microscopiche di danno termico controllato, separate da aree di tessuto integro. Trattando solo una frazione della superficie per seduta, favorisce una guarigione più rapida rispetto ai laser ablativi tradizionali e stimola il rimodellamento del collagene. Nella versione non ablativa l’epidermide resta integra.
+A metà degli anni Duemila è stata introdotta la [fototermolisi frazionata](https://www.dottorfamaumberto.it/laser-frazionato-roma-aprilia/), di cui Fraxel è stato il primo sistema commerciale. Il laser crea nella pelle colonne microscopiche di danno termico controllato, separate da aree di tessuto integro. Trattando solo una frazione della superficie per seduta, favorisce una guarigione più rapida rispetto ai [laser ablativi tradizionali](https://www.dottorfamaumberto.it/come-avere-pelle-perfetta-laser-erbium-ablativo/) e stimola il rimodellamento del collagene. Nella versione non ablativa l’epidermide resta integra.
 
 ## Indicazioni
 
 Dopo valutazione medica, il laser frazionato non ablativo può essere indicato per:
 
 - rughe sottili e irregolarità della grana della pelle;
-- macchie solari e alcune iperpigmentazioni;
+- [macchie solari](https://www.dottorfamaumberto.it/trattamento-laser-iperpigmentazioni-macchie-pelle-roma-aprilia/) e alcune iperpigmentazioni;
 - melasma, con cautela e in casi selezionati, per il rischio di peggioramento;
 - cicatrici da acne, da varicella o chirurgiche;
-- smagliature;
+- [smagliature](https://www.dottorfamaumberto.it/trattamento-laser-smagliature-roma-aprilia/);
 - segni del fotoinvecchiamento di viso, collo, décolleté e mani;
 - pori dilatati.
 
@@ -57,7 +57,7 @@ La scelta del laser e dei parametri richiede la conoscenza della fisica dei lase
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, utilizza il laser frazionato nelle sedi di Roma e Aprilia, dopo una valutazione del singolo caso.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 24 luglio 2024
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 24 luglio 2024 · aggiornato il 30 novembre 2026
 
 Il trattamento di cui si parla
 

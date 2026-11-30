@@ -19,7 +19,7 @@ di **Dott. Umberto Fama** 7 agosto 2024
 
 La dismorfofobia, o disturbo da dismorfismo corporeo, è una condizione psichiatrica caratterizzata da una preoccupazione eccessiva per un presunto difetto fisico, spesso lieve o non percepibile dagli altri. Chi ne soffre è profondamente insoddisfatto del proprio aspetto e cerca in ogni modo di nascondere o correggere il difetto, con conseguenze sulla qualità della vita, sulle relazioni e sulla salute mentale.
 
-L’importanza crescente attribuita all’immagine, alimentata da media e social network, può contribuire a diffondere modelli di bellezza irrealistici. In questo contesto la chirurgia e la medicina estetica possono sembrare una soluzione, ma nella dismorfofobia rischiano di aggravare il problema.
+L’importanza crescente attribuita all’immagine, alimentata da media e social network, può contribuire a diffondere modelli di bellezza irrealistici. In questo contesto la [chirurgia](https://www.dottorfamaumberto.it/chirurgia-estetica-roma-aprilia/) e la [medicina estetica](https://www.dottorfamaumberto.it/medicina-estetica-roma-aprilia/) possono sembrare una soluzione, ma nella dismorfofobia rischiano di aggravare il problema.
 
 ## Come si riconosce
 
@@ -45,7 +45,7 @@ La diagnosi si basa su una valutazione clinica specialistica, secondo i criteri 
 
 ## Il ruolo della chirurgia e della medicina estetica
 
-Chirurgia e medicina estetica non sono una cura per la dismorfofobia e possono peggiorarla, alimentando aspettative irrealistiche, insoddisfazione e richieste di ulteriori interventi. Per questo il chirurgo plastico ha il compito di riconoscere i segnali del disturbo durante la visita, di non proporre trattamenti quando le aspettative non sono coerenti con il problema e di orientare la persona verso uno specialista della salute mentale.
+Chirurgia e medicina estetica non sono una cura per la dismorfofobia e possono peggiorarla, alimentando [aspettative irrealistiche](https://www.dottorfamaumberto.it/equilibrio-armonia-principi-chirurgia-medicina-estetica/), insoddisfazione e richieste di ulteriori interventi. Per questo il chirurgo plastico ha il compito di riconoscere i segnali del disturbo durante la visita, di non proporre trattamenti quando le aspettative non sono coerenti con il problema e di orientare la persona verso uno specialista della salute mentale.
 
 ## Prevenzione e sostegno
 
@@ -53,7 +53,7 @@ Riconoscere precocemente i segnali e chiedere aiuto a un professionista qualific
 
 La dismorfofobia può avere ripercussioni importanti, ma può essere affrontata con un percorso di cura adeguato.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 7 agosto 2024
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 7 agosto 2024 · aggiornato il 30 novembre 2026
 
 Prenota
 

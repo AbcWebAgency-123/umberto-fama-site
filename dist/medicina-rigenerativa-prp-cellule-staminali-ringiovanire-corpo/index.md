@@ -19,7 +19,7 @@ di **Dott. Umberto Fama** 27 febbraio 2024
 
 ![Medicina rigenerativa in estetica: PRP, tessuto adiposo e cellule staminali](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/rinofiller.jpeg)
 
-La medicina rigenerativa è la branca della medicina che studia come riparare o sostituire tessuti danneggiati da malattie, traumi o invecchiamento, sfruttando le capacità di riparazione dell’organismo. In medicina estetica le applicazioni più diffuse sono il plasma ricco di piastrine (PRP) e l’innesto di tessuto adiposo autologo. Di seguito sono riassunti che cosa sono, per quali indicazioni vengono utilizzati e quali sono i limiti e le regole che ne disciplinano l’impiego.
+La medicina rigenerativa è la branca della medicina che studia come riparare o sostituire tessuti danneggiati da malattie, traumi o invecchiamento, sfruttando le capacità di riparazione dell’organismo. In medicina estetica le applicazioni più diffuse sono il [plasma ricco di piastrine (PRP)](https://www.dottorfamaumberto.it/medicina-rigenerativa/) e l’innesto di tessuto adiposo autologo. Di seguito sono riassunti che cosa sono, per quali indicazioni vengono utilizzati e quali sono i limiti e le regole che ne disciplinano l’impiego.
 
 ## Il PRP
 
@@ -27,8 +27,8 @@ Il PRP (plasma ricco di piastrine) è un concentrato di piastrine ottenuto da un
 
 L’impiego terapeutico dei concentrati piastrinici si è sviluppato a partire dagli anni Ottanta e Novanta, in chirurgia maxillo-facciale, odontoiatria, ortopedia e nel trattamento delle ferite difficili. In medicina estetica è utilizzato dagli anni Duemila. Le applicazioni con maggiori evidenze sono:
 
-- il trattamento dell’alopecia androgenetica, in associazione o in alternativa alle terapie farmacologiche;
-- il miglioramento della qualità della pelle nel fotoinvecchiamento di viso, collo e décolleté;
+- il trattamento dell’[alopecia androgenetica](https://www.dottorfamaumberto.it/trattamento-prp-roma-soluzione-alopecia/), in associazione o in alternativa alle terapie farmacologiche;
+- il miglioramento della qualità della pelle nel [fotoinvecchiamento](https://www.dottorfamaumberto.it/prp-per-la-prevenzione-e-il-trattamento-del-crono-e-fotoaging/) di viso, collo e décolleté;
 - l’associazione con altre procedure, come laser e microneedling, ad esempio per le cicatrici da acne.
 
 I risultati sono variabili e in genere graduali; per molte altre indicazioni proposte le evidenze scientifiche sono ancora limitate.
@@ -37,7 +37,7 @@ I risultati sono variabili e in genere graduali; per molte altre indicazioni pro
 
 Le cellule staminali sono cellule non specializzate in grado di rinnovarsi e di dare origine a cellule specializzate. Le cellule staminali adulte si trovano in diversi tessuti, tra cui il midollo osseo e il tessuto adiposo, e partecipano al mantenimento e alla riparazione dei tessuti. Le cellule staminali embrionali sono invece pluripotenti, ma il loro impiego pone importanti questioni etiche e normative ed è limitato alla ricerca.
 
-In chirurgia plastica l’applicazione consolidata è il lipofilling, cioè l’innesto di tessuto adiposo prelevato dallo stesso paziente, che contiene anche una quota di cellule con caratteristiche staminali. Il lipofilling è utilizzato per ripristinare volumi, ad esempio al viso o al seno, e per migliorare la qualità dei tessuti in alcune cicatrici ed esiti di radioterapia.
+In chirurgia plastica l’applicazione consolidata è il [lipofilling](https://www.dottorfamaumberto.it/lipofilling/), cioè l’innesto di tessuto adiposo prelevato dallo stesso paziente, che contiene anche una quota di cellule con caratteristiche staminali. Il lipofilling è utilizzato per ripristinare volumi, ad esempio al viso o al seno, e per migliorare la qualità dei tessuti in alcune cicatrici ed esiti di radioterapia.
 
 Le terapie basate su cellule staminali isolate, espanse o modificate in laboratorio sono invece, in gran parte, ancora oggetto di studi clinici. Diffidare di proposte che presentano queste terapie come trattamenti consolidati o risolutivi è una precauzione importante.
 
@@ -57,7 +57,7 @@ Le procedure di medicina rigenerativa richiedono una valutazione clinica accurat
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, utilizza il PRP e il lipofilling nelle sedi di Roma e Aprilia, dopo una valutazione del singolo caso.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 27 febbraio 2024
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 27 febbraio 2024 · aggiornato il 30 novembre 2026
 
 Il trattamento di cui si parla
 

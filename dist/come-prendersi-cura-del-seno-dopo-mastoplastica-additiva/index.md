@@ -19,13 +19,13 @@ di **Dott. Umberto Fama** 18 dicembre 2024
 
 ![Dopo la mastoplastica additiva: indicazioni per il decorso post-operatorio](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_182184467-scaled.jpeg)
 
-La mastoplastica additiva è uno degli interventi di chirurgia estetica più richiesti per aumentare il volume e modificare la forma del seno. Come ogni intervento chirurgico, comporta rischi e richiede alcune attenzioni durante il decorso post-operatorio, per favorire la guarigione e ridurre le complicanze. Di seguito sono riassunte le principali indicazioni, che variano in base alla tecnica utilizzata e al tipo di protesi.
+La [mastoplastica additiva](https://www.dottorfamaumberto.it/mastoplastica-additiva-roma-parioli-aprilia/) è uno degli interventi di chirurgia estetica più richiesti per aumentare il volume e modificare la forma del seno. Come ogni intervento chirurgico, comporta rischi e richiede alcune attenzioni durante il decorso post-operatorio, per favorire la guarigione e ridurre le complicanze. Di seguito sono riassunte le principali indicazioni, che variano in base alla tecnica utilizzata e al tipo di protesi.
 
 ## Tecnica chirurgica e tipo di protesi
 
 Le protesi mammarie in gel di silicone possono essere posizionate in modi diversi, scelti in base alla conformazione della paziente e al risultato atteso:
 
-- **Sottoghiandolare**: la protesi è collocata dietro la ghiandola, sopra il muscolo pettorale. È adatta quando lo spessore dei tessuti è sufficiente a coprirla. Il dolore post-operatorio è in genere minore e il recupero più rapido; il rischio di contrattura capsulare e di visibilità della protesi può essere maggiore.
+- **Sottoghiandolare**: la protesi è collocata dietro la ghiandola, sopra il muscolo pettorale. È adatta quando lo spessore dei tessuti è sufficiente a coprirla. Il dolore post-operatorio è in genere minore e il recupero più rapido; il rischio di [contrattura capsulare](https://www.dottorfamaumberto.it/prevenire-curare-contrattura-capsulare-dopo-mastoplastica-additiva/) e di visibilità della protesi può essere maggiore.
 - **Sottomuscolare**: la protesi è collocata sotto il muscolo grande pettorale. È indicata quando i tessuti sono sottili, perché offre una copertura maggiore. Il dolore e i tempi di recupero sono in genere maggiori e la protesi può muoversi con la contrazione del muscolo.
 - **Dual plane**: la protesi è in parte sotto il muscolo e in parte sotto la ghiandola. È spesso utilizzata perché combina alcuni vantaggi delle due tecniche precedenti; dolore e tempi di recupero sono intermedi.
 
@@ -41,11 +41,11 @@ Anche il tipo di protesi incide sul risultato e sul decorso:
 - **Attività fisica e sforzi**: nei primi giorni vanno evitati sollevamento di pesi, sport, guida e movimenti bruschi delle braccia. Le normali attività si riprendono gradualmente, secondo le indicazioni ricevute.
 - **Terapie prescritte**: analgesici ed eventuali antibiotici vanno assunti nelle dosi e nei tempi indicati. In caso di febbre, arrossamento, secrezioni, gonfiore improvviso o asimmetria è necessario contattare il chirurgo.
 - **Cura delle cicatrici**: vanno mantenute pulite e asciutte, medicate come indicato e protette dal sole. Con il tempo tendono a schiarirsi, ma la loro evoluzione varia da persona a persona.
-- **Controlli nel tempo**: oltre ai controlli post-operatori, è opportuno un controllo periodico del seno e delle protesi con gli esami di imaging indicati dal medico. Le protesi non sono dispositivi a vita e possono richiedere una sostituzione nel corso degli anni.
+- **Controlli nel tempo**: oltre ai controlli post-operatori, è opportuno un [controllo periodico del seno e delle protesi](https://www.dottorfamaumberto.it/come-proteggere-seno-dalle-protesi-bia-alcl/) con gli esami di imaging indicati dal medico. Le protesi non sono dispositivi a vita e possono richiedere una sostituzione nel corso degli anni.
 
 Seguire queste indicazioni aiuta a ridurre il rischio di complicanze e a favorire un decorso regolare. Per qualsiasi dubbio nel periodo post-operatorio il riferimento resta il chirurgo che ha eseguito l’intervento.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 18 dicembre 2024
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 18 dicembre 2024 · aggiornato il 30 novembre 2026
 
 Il trattamento di cui si parla
 
