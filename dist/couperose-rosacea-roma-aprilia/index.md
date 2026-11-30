@@ -136,13 +136,13 @@ Gli articoli del Dottore collegati a questo trattamento.
 
 Trattamenti laser 5 febbraio 2025
 
-### [Come eliminare i capillari e le macchie rosse dal viso con il laser KTP: la tecnologia rivoluzionaria che ti fa ringiovanire di 10 anni](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
+### [Capillari, couperose e macchie rosse del viso: come funziona il trattamento con laser KTP](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
 
 di **Dott. Umberto Fama**
 
 Trattamenti laser 26 gennaio 2024
 
-### [Luce pulsata ad alta intensità: una soluzione efficace per l’acne rosacea](https://www.dottorfamaumberto.it/luce-pulsata-alta-intensita-soluzione-per-acne-rosacea/)
+### [Rosacea e luce pulsata ad alta intensità: quando può essere indicata](https://www.dottorfamaumberto.it/luce-pulsata-alta-intensita-soluzione-per-acne-rosacea/)
 
 di **Dott. Umberto Fama**
 

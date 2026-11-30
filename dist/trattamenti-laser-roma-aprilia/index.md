@@ -112,19 +112,19 @@ Dal blog
 
 Trattamenti laser 5 febbraio 2025
 
-### [Come eliminare i capillari e le macchie rosse dal viso con il laser KTP: la tecnologia rivoluzionaria che ti fa ringiovanire di 10 anni](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
+### [Capillari, couperose e macchie rosse del viso: come funziona il trattamento con laser KTP](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
 
 di **Dott. Umberto Fama**
 
 Trattamenti laser 22 gennaio 2025
 
-### [Come eliminare le cicatrici dell’acne con il laser Ultrapulse Lumenis®](https://www.dottorfamaumberto.it/come-eliminare-cicatrici-acne-laser-ultrapulse-lumenis/)
+### [Cicatrici da acne: indicazioni e trattamento con il laser CO₂ Ultrapulse Lumenis®](https://www.dottorfamaumberto.it/come-eliminare-cicatrici-acne-laser-ultrapulse-lumenis/)
 
 di **Dott. Umberto Fama**
 
 Trattamenti laser 8 gennaio 2025
 
-### [Come eliminare le imperfezioni della pelle con i laser chirurgici](https://www.dottorfamaumberto.it/come-eliminare-imperfezioni-pelle-laser-chirurgici/)
+### [Neoformazioni cutanee benigne: rimozione mirata con i laser chirurgici](https://www.dottorfamaumberto.it/come-eliminare-imperfezioni-pelle-laser-chirurgici/)
 
 di **Dott. Umberto Fama**
 

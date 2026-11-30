@@ -138,7 +138,7 @@ Gli articoli del Dottore collegati a questo trattamento.
 
 Chirurgia estetica 10 luglio 2024
 
-### [Equilibrio e armonia: i principi fondamentali della chirurgia e della medicina estetica](https://www.dottorfamaumberto.it/equilibrio-armonia-principi-chirurgia-medicina-estetica/)
+### [Equilibrio e armonia: i principi della chirurgia e della medicina estetica](https://www.dottorfamaumberto.it/equilibrio-armonia-principi-chirurgia-medicina-estetica/)
 
 di **Dott. Umberto Fama**
 

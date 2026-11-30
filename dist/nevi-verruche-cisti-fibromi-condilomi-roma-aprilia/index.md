@@ -140,7 +140,7 @@ Gli articoli del Dottore collegati a questo trattamento.
 
 Trattamenti laser 8 gennaio 2025
 
-### [Come eliminare le imperfezioni della pelle con i laser chirurgici](https://www.dottorfamaumberto.it/come-eliminare-imperfezioni-pelle-laser-chirurgici/)
+### [Neoformazioni cutanee benigne: rimozione mirata con i laser chirurgici](https://www.dottorfamaumberto.it/come-eliminare-imperfezioni-pelle-laser-chirurgici/)
 
 di **Dott. Umberto Fama**
 

@@ -1,78 +1,49 @@
 ---
-title: "Alopecia e trattamento PRP a Roma"
-description: "Il plasma arricchito di piastrine viene poi iniettato nelle zone interessate dall’alopecia, mediante delle sottili e indolori microcannule."
+title: "PRP e alopecia"
+description: "Il plasma ricco di piastrine (PRP) nella caduta dei capelli: per quali forme di alopecia può essere indicato, protocollo, risultati attesi, controindicazioni e limiti."
 url: "https://www.dottorfamaumberto.it/trattamento-prp-roma-soluzione-alopecia/"
 canonical: "https://www.dottorfamaumberto.it/trattamento-prp-roma-soluzione-alopecia/"
 ---
 
 - [Home](https://www.dottorfamaumberto.it/)
 - [Blog](https://www.dottorfamaumberto.it/blog/)
-- Trattamento PRP: una soluzione innovativa per l’alopecia
+- PRP e alopecia: per quali forme può essere indicato, risultati e limiti
 
 [Medicina rigenerativa](https://www.dottorfamaumberto.it/blog/#medicina-rigenerativa)
 
-# Trattamento PRP: una soluzione innovativa per l’alopecia
+# PRP e alopecia: per quali forme può essere indicato, risultati e limiti
 
 di **Dott. Umberto Fama** 26 gennaio 2024
 
 [Trattamento di cui si parla: PRP cuoio capelluto (alopecia)](https://www.dottorfamaumberto.it/trattamento-prp-roma-cuoio-capelluto-terapia-alopecia/)
 
-![Trattamento PRP: una soluzione innovativa per l’alopecia](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/prp-cuoio-capelluto.jpeg)
+![PRP e alopecia: per quali forme può essere indicato, risultati e limiti](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/prp-cuoio-capelluto.jpeg)
 
-L’**alopecia** è una condizione che colpisce milioni di persone in tutto il mondo, causando la **perdita dei capelli** in modo parziale o totale. Si tratta di una malattia autoimmune, che può avere diverse cause: genetiche, ambientali, ormonali o legate allo stress. L’**alopecia** può avere un forte impatto psicologico e sociale, compromettendo l’autostima e la qualità della vita di chi ne soffre.
-Esistono diversi tipi di alopecia, a seconda della zona interessata e del grado di severità. Tra i più comuni, possiamo citare:
+Con il termine alopecia si indica la perdita, parziale o totale, dei capelli o dei peli. Non si tratta di una singola malattia: esistono forme diverse per cause, andamento e trattamento, e può avere un impatto significativo sul benessere psicologico e sulla vita di relazione. Le più comuni sono:
 
-- L’**alopecia androgenetica**, che è la forma più diffusa e colpisce soprattutto gli uomini, ma anche le donne. Si manifesta con un progressivo diradamento dei capelli nella zona fronto-temporale e vertex, dovuto all’azione degli ormoni androgeni sui follicoli piliferi.
-- L’**alopecia areata**, che si caratterizza per la comparsa di chiazze rotondeggianti prive di capelli, di dimensioni variabili, in qualsiasi parte del cuoio capelluto o del corpo. Può essere limitata ad alcune aree o estendersi a tutto il capo (alopecia totalis) o a tutto il corpo (alopecia universalis).
+- **l’alopecia androgenetica**, la forma più diffusa negli uomini e nelle donne, caratterizzata da un progressivo diradamento legato alla predisposizione genetica e alla sensibilità dei follicoli agli ormoni androgeni; nell’uomo interessa soprattutto la regione fronto-temporale e il vertice, nella donna in genere la sommità del capo;
+- **l’alopecia areata**, una malattia autoimmune che si manifesta con chiazze prive di capelli e che, nelle forme più estese, può interessare l’intero cuoio capelluto o il corpo;
+- **le alopecie cicatriziali**, in cui i follicoli vengono distrutti e sostituiti da tessuto cicatriziale, con una perdita definitiva dei capelli nell’area colpita.
 
-- L’**alopecia cicatriziale**, che è una forma irreversibile di perdita dei capelli, causata da un danno permanente ai follicoli piliferi, che vengono sostituiti da tessuto cicatriziale. Può essere dovuta a traumi, infezioni, malattie infiammatorie o neoplastiche.
+La diagnosi della forma di alopecia, con la visita e, se necessario, la tricoscopia e gli esami del sangue, è il primo passo per scegliere il trattamento. Le opzioni comprendono terapie farmacologiche, locali o per bocca, il PRP e, in casi selezionati, il trapianto di capelli.
 
-Per affrontare il **problema dell’alopecia**, esistono diverse opzioni terapeutiche, che vanno dalla somministrazione di farmaci, alla chirurgia, alla fototerapia. Tuttavia, non sempre queste soluzioni sono efficaci, sicure o accessibili. Per questo motivo, negli ultimi anni si è sviluppata una nuova tecnica, basata sull’impiego del PRP, ovvero il plasma ricco di piastrine.
+## Che cos’è il PRP e come si esegue
 
-### Cos’è il trattamento PRP e come funziona
+Il PRP (plasma ricco di piastrine) si ottiene da un piccolo prelievo di sangue del paziente, sottoposto a centrifugazione per concentrare le piastrine. Le piastrine rilasciano fattori di crescita che possono stimolare i follicoli piliferi ancora attivi. Il PRP viene iniettato nel cuoio capelluto con aghi sottili, in ambulatorio.
 
-Il **PRP è un concentrato di plasma sanguigno**, che contiene un **numero elevato di piastrine**, le cellule responsabili della coagulazione e della guarigione delle ferite. Le piastrine, infatti, rilasciano dei fattori di crescita, ovvero delle **molecole in grado di stimolare la rigenerazione dei tessuti danneggiati**, favorendo la proliferazione, la differenziazione e la migrazione delle **cellule staminali**.
-Il **PRP** si ottiene tramite un semplice prelievo di sangue dal paziente stesso, che viene poi sottoposto a un processo di centrifugazione, per separare le diverse componenti. **Il plasma arricchito di piastrine viene poi iniettato nelle zone interessate dall’alopecia, mediante delle sottili e indolori microcannule.**
-Il **trattamento con il PRP** ha lo scopo di riattivare il metabolismo dei follicoli piliferi, che sono le strutture deputate alla produzione dei capelli. In questo modo, si ottiene un arresto della caduta dei capelli, una ricrescita di nuovi capelli e un ispessimento di quelli esistenti. Il risultato è una maggiore densità e qualità della chioma, che appare più folta, forte e lucente.
+Il protocollo più utilizzato prevede tre o quattro sedute a distanza di circa un mese, seguite da sedute di mantenimento a intervalli stabiliti dal medico. Dopo la seduta si possono riprendere subito le normali attività; sono possibili fastidio, lieve gonfiore o arrossamento transitori nella zona trattata.
 
-### Quali sono le indicazioni e le controindicazioni del PRP
+## Indicazioni e risultati attesi
 
-Il **PRP** è una **terapia biologica, autologa e minimamente invasiva**, che presenta numerosi vantaggi rispetto ad altre opzioni. Tra questi, possiamo elencare:
+Il PRP è utilizzato soprattutto nell’alopecia androgenetica, maschile e femminile, nelle fasi iniziali o intermedie, in associazione o in alternativa alle terapie farmacologiche. Gli studi disponibili indicano, in una parte dei pazienti, una riduzione della caduta e un aumento della densità e dello spessore dei capelli; i risultati sono variabili e i protocolli non sono ancora standardizzati. Nell’alopecia areata le evidenze sono più limitate.
 
-- La naturalezza del prodotto, che deriva dal sangue del paziente stesso, evitando il rischio di reazioni allergiche o infettive.
-- La semplicità della procedura, che richiede solo un prelievo di sangue e una serie di iniezioni, senza bisogno di anestesia o di ricovero.
+Il PRP non è utile nelle alopecie cicatriziali né nelle aree in cui i follicoli non sono più attivi. Gli effetti si apprezzano gradualmente nell’arco di alcuni mesi e richiedono un mantenimento nel tempo: il trattamento non è risolutivo e non arresta in modo definitivo l’evoluzione dell’alopecia androgenetica.
 
-- L’assenza di effetti collaterali importanti, se non un lieve gonfiore o arrossamento transitorio nella zona trattata.
-- Il costo contenuto, rispetto ad altre soluzioni come il trapianto di capelli.
+## Controindicazioni
 
-Il **PRP** è indicato per il **trattamento dell’alopecia non cicatriziale**, ovvero quella in cui i follicoli piliferi sono ancora vitali e suscettibili di essere stimolati. In particolare, si rivela efficace nei casi di:
+Il trattamento non è indicato, o richiede una valutazione specifica, in caso di malattie del sangue o della coagulazione, piastrine basse, terapie anticoagulanti, infezioni in atto, tumori in corso di trattamento, gravidanza e allattamento e in altre condizioni valutate durante la visita.
 
-- Alopecia androgenetica, sia maschile che femminile, in fase iniziale o moderata.
-- Alopecia areata, in assenza di altre patologie autoimmuni associate.
-
-Il **PRP** non è invece utile nei casi di alopecia cicatriziale, in cui i follicoli piliferi sono irreversibilmente distrutti, o di alopecia avanzata, in cui la superficie calva è troppo estesa. Inoltre, il PRP è controindicato in presenza di:
-
-- Malattie ematologiche, come anemia, leucemia, trombocitopenia, coagulopatie.
-- Malattie infettive, come epatite, HIV, tubercolosi, sifilide.
-
-- Malattie neoplastiche, come tumori, leucemie, linfomi.
-- Malattie autoimmuni, come lupus, artrite reumatoide, sclerodermia.
-
-- Terapie anticoagulanti o immunosoppressive.
-- Gravidanza o allattamento.
-
-### Quali sono i risultati attesi e il protocollo da seguire
-
-Il **trattamento con il PRP** richiede una valutazione preliminare da parte di un medico specialista, che deve accertare la diagnosi di alopecia, il tipo, il grado e le cause. Inoltre, il medico deve escludere eventuali controindicazioni e informare il paziente sui benefici e i limiti della terapia.
-Il protocollo standard prevede una serie di 3-4 sedute, a distanza di un mese l’una dall’altra, seguite da una seduta di mantenimento ogni 6-12 mesi. Ogni seduta dura circa 30-60 minuti e non richiede particolari precauzioni prima o dopo il trattamento. Il paziente può riprendere le normali attività subito dopo le iniezioni, evitando solo di lavare i capelli per 24 ore.
-I risultati del PRP non sono immediati, ma si manifestano gradualmente nel corso dei mesi. Il primo effetto è l’arresto della caduta dei capelli, che si verifica dopo circa 2-3 mesi. Successivamente, si osserva una ricrescita di nuovi capelli e un miglioramento della qualità di quelli esistenti, che diventano più spessi, forti e lucenti. Il risultato finale si apprezza dopo circa 6-12 mesi e dipende anche dalle caratteristiche individuali del paziente e dal grado di alopecia.
-
-Il **PRP è una terapia sicura ed efficace**, che permette di ottenere un miglioramento significativo dell’aspetto dei capelli, con un impatto positivo sull’autostima e sul benessere psicologico. Tuttavia, non si tratta di una soluzione definitiva, ma di un supporto alla rigenerazione dei follicoli piliferi, che va mantenuto nel tempo con delle sedute periodiche. Inoltre, il PRP non è in grado di ripristinare la situazione precedente all’alopecia, ma di rallentare il processo di perdita dei capelli e di aumentare la densità capillare.
-Per questo motivo, il **PRP va considerato come una terapia complementare**, che può essere associata ad altre opzioni, come i farmaci, la fototerapia o il trapianto di capelli, a seconda dei casi. L’importante è affidarsi sempre a un medico esperto e qualificato, che possa consigliare la soluzione più adatta e personalizzata per ogni paziente.
-
-#### Vuoi sottoporti ad un trattamento PRP a Roma?
-
-[Contatta il Dott. Umberto Fama, chirurgo plastico e medico estetico a Roma](https://www.dottorfamaumberto.it/contatti/)
+Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, esegue il trattamento con PRP nelle sedi di Roma e Aprilia, dopo una valutazione della forma di alopecia e delle possibili alternative.
 
 Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggiornato il 14 febbraio 2024
 
@@ -104,18 +75,18 @@ Articoli correlati
 
 Medicina rigenerativa 22 giugno 2024
 
-### [Come scegliere il centro giusto per il trattamento PRP per la calvizie](https://www.dottorfamaumberto.it/come-scegliere-centro-giusto-trattamento-prp-calvizie/)
+### [PRP nella calvizie androgenetica: come funziona e quali requisiti verificare](https://www.dottorfamaumberto.it/come-scegliere-centro-giusto-trattamento-prp-calvizie/)
 
 di **Dott. Umberto Fama**
 
 Medicina rigenerativa 27 febbraio 2024
 
-### [La medicina rigenerativa: come il PRP e le cellule staminali possono ringiovanire il nostro corpo](https://www.dottorfamaumberto.it/medicina-rigenerativa-prp-cellule-staminali-ringiovanire-corpo/)
+### [Medicina rigenerativa in estetica: PRP, tessuto adiposo e cellule staminali](https://www.dottorfamaumberto.it/medicina-rigenerativa-prp-cellule-staminali-ringiovanire-corpo/)
 
 di **Dott. Umberto Fama**
 
 Trattamenti laser 5 febbraio 2025
 
-### [Come eliminare i capillari e le macchie rosse dal viso con il laser KTP: la tecnologia rivoluzionaria che ti fa ringiovanire di 10 anni](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
+### [Capillari, couperose e macchie rosse del viso: come funziona il trattamento con laser KTP](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
 
 di **Dott. Umberto Fama**

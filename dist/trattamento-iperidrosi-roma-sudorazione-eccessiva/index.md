@@ -132,7 +132,7 @@ Gli articoli del Dottore collegati a questo trattamento.
 
 Medicina estetica 26 gennaio 2024
 
-### [Trattamento contro l’iperidrosi: cos’è e come si cura con la tossina botulinica](https://www.dottorfamaumberto.it/trattamento-iperidrosi-roma-cura-tossina-botulinica/)
+### [Iperidrosi: cause, opzioni di cura e trattamento con tossina botulinica](https://www.dottorfamaumberto.it/trattamento-iperidrosi-roma-cura-tossina-botulinica/)
 
 di **Dott. Umberto Fama**
 

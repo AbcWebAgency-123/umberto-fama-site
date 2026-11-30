@@ -266,27 +266,27 @@ Dal blog
 
 ## Capire bene, prima di decidere
 
-Indicazioni, tempi e limiti dei trattamenti, spiegati dal Dottore con parole chiare.
+Approfondimenti su indicazioni, tempi e limiti dei trattamenti, spiegati con chiarezza.
 
 Il blog del Dott. Umberto Fama Chirurgia plastica · Medicina estetica · Laser 27 articoli
 
 Trattamenti laser 5 febbraio 2025
 
-### [Come eliminare i capillari e le macchie rosse dal viso con il laser KTP: la tecnologia rivoluzionaria che ti fa ringiovanire di 10 anni](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
+### [Capillari, couperose e macchie rosse del viso: come funziona il trattamento con laser KTP](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
 
-Se hai il viso segnato da capillari, couperose, angiomi o rosacea, sai bene quanto questi disturbi vascolari possano rovinare la tua bellezza e la tua autostima. Spesso sono causati da fattori genetici, ormonali, ambientali o comportamentali, come l’esposizione al sole, il fumo, lo stress e l’alimentazione. Per fortuna, esiste una soluzione efficace e sicura per…
+Capillari evidenti, couperose, angiomi e alcune manifestazioni vascolari della rosacea possono essere trattati in modo mirato con il laser KTP, previa valutazione specialistica.
 
 di **Dott. Umberto Fama**
 
 Trattamenti laser 22 gennaio 2025
 
-### [Come eliminare le cicatrici dell’acne con il laser Ultrapulse Lumenis®](https://www.dottorfamaumberto.it/come-eliminare-cicatrici-acne-laser-ultrapulse-lumenis/)
+### [Cicatrici da acne: indicazioni e trattamento con il laser CO₂ Ultrapulse Lumenis®](https://www.dottorfamaumberto.it/come-eliminare-cicatrici-acne-laser-ultrapulse-lumenis/)
 
 di **Dott. Umberto Fama**
 
 Trattamenti laser 8 gennaio 2025
 
-### [Come eliminare le imperfezioni della pelle con i laser chirurgici](https://www.dottorfamaumberto.it/come-eliminare-imperfezioni-pelle-laser-chirurgici/)
+### [Neoformazioni cutanee benigne: rimozione mirata con i laser chirurgici](https://www.dottorfamaumberto.it/come-eliminare-imperfezioni-pelle-laser-chirurgici/)
 
 di **Dott. Umberto Fama**
 

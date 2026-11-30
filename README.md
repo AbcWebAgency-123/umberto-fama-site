@@ -28,6 +28,13 @@ Non serve nessuna build: `dist/` va caricata così com'è tramite il workflow `.
   dopo ogni modifica alle pagine o al dizionario dei sinonimi `tools/ricerca/dizionario.json` (espressioni dei pazienti →
   pagine in ordine di pertinenza); poi `node tools/ricerca/verifica.js` controlla i 12 esempi della home e le altre
   ricerche di prova. Riconosce plurali, piccoli refusi, inizio di parola e sinonimi.
+- **Revisione del blog** (30 novembre 2026): titoli, estratti e testi degli articoli rivisti in forma di cortesia o
+  impersonale, senza toni promozionali né promesse di risultato (Legge 145/2018, art. 1, comma 525). Gli URL non
+  cambiano. Il testo di ogni articolo è in `tools/blog-revisione/<slug>.txt` (intestazione `titolo` / `breve` per il
+  title tag / `meta` / `estratto`, poi `---` e il testo con `##`, `- `, `**grassetto**`, link e tabelle con `|`).
+  `python3 tools/applica-blog.py [slug ...]` aggiorna pagina HTML e .md, title, meta, Open Graph, JSON-LD,
+  anteprime del blog e della home, link interni, `llms.txt`, `ai-catalog.json` e `sitemap.xml`; poi rigenerare
+  l'indice di ricerca. Lo script si può rilanciare: se non c'è nulla da cambiare non modifica niente.
 - **Visita gratuita** (novembre 2026, `tools/prenota-gratuita.py`, rilanciabile): i pulsanti dicono «Prenota una visita
   gratuita» tranne nella pagina Dietologia (la visita nutrizionale non è gratuita); Contatti è la pagina di arrivo
   («Prenoti una visita gratuita», blocco «Come desidera contattarmi?» con agenda, WhatsApp e telefono); lo stesso blocco

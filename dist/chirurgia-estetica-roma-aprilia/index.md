@@ -161,19 +161,19 @@ Dal blog
 
 Chirurgia estetica 18 dicembre 2024
 
-### [Come prendersi cura del seno dopo la mastoplastica additiva: consigli e precauzioni](https://www.dottorfamaumberto.it/come-prendersi-cura-del-seno-dopo-mastoplastica-additiva/)
+### [Dopo la mastoplastica additiva: indicazioni per il decorso post-operatorio](https://www.dottorfamaumberto.it/come-prendersi-cura-del-seno-dopo-mastoplastica-additiva/)
 
 di **Dott. Umberto Fama**
 
 Chirurgia estetica 11 dicembre 2024
 
-### [Brachioplastica: come rimodellare le braccia dopo un dimagrimento importante](https://www.dottorfamaumberto.it/brachioplastica-rimodellare-braccia-dopo-dimagrimento/)
+### [Brachioplastica dopo un importante dimagrimento: indicazioni, intervento e decorso](https://www.dottorfamaumberto.it/brachioplastica-rimodellare-braccia-dopo-dimagrimento/)
 
 di **Dott. Umberto Fama**
 
 Chirurgia estetica 4 settembre 2024
 
-### [Come prevenire e curare la contrattura capsulare dopo una mastoplastica additiva](https://www.dottorfamaumberto.it/prevenire-curare-contrattura-capsulare-dopo-mastoplastica-additiva/)
+### [Contrattura capsulare dopo mastoplastica additiva: sintomi, prevenzione e trattamento](https://www.dottorfamaumberto.it/prevenire-curare-contrattura-capsulare-dopo-mastoplastica-additiva/)
 
 di **Dott. Umberto Fama**
 

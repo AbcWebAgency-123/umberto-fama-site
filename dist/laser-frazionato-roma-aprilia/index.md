@@ -135,19 +135,19 @@ Gli articoli del Dottore collegati a questo trattamento.
 
 Trattamenti laser 22 gennaio 2025
 
-### [Come eliminare le cicatrici dell’acne con il laser Ultrapulse Lumenis®](https://www.dottorfamaumberto.it/come-eliminare-cicatrici-acne-laser-ultrapulse-lumenis/)
+### [Cicatrici da acne: indicazioni e trattamento con il laser CO₂ Ultrapulse Lumenis®](https://www.dottorfamaumberto.it/come-eliminare-cicatrici-acne-laser-ultrapulse-lumenis/)
 
 di **Dott. Umberto Fama**
 
 Trattamenti laser 6 novembre 2024
 
-### [Come avere una pelle perfetta con il laser erbium ablativo](https://www.dottorfamaumberto.it/come-avere-pelle-perfetta-laser-erbium-ablativo/)
+### [Il laser Erbium ablativo: come agisce, indicazioni e decorso](https://www.dottorfamaumberto.it/come-avere-pelle-perfetta-laser-erbium-ablativo/)
 
 di **Dott. Umberto Fama**
 
 Trattamenti laser 24 luglio 2024
 
-### [Fraxel: il laser che ha rivoluzionato la cura della pelle](https://www.dottorfamaumberto.it/fraxel-laser-cura-pelle/)
+### [Fraxel e fototermolisi frazionata: come funziona, indicazioni e limiti](https://www.dottorfamaumberto.it/fraxel-laser-cura-pelle/)
 
 di **Dott. Umberto Fama**
 

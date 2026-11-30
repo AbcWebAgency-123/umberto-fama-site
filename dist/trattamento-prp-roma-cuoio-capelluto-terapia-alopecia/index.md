@@ -116,19 +116,19 @@ Gli articoli del Dottore collegati a questo trattamento.
 
 Medicina rigenerativa 22 giugno 2024
 
-### [Come scegliere il centro giusto per il trattamento PRP per la calvizie](https://www.dottorfamaumberto.it/come-scegliere-centro-giusto-trattamento-prp-calvizie/)
+### [PRP nella calvizie androgenetica: come funziona e quali requisiti verificare](https://www.dottorfamaumberto.it/come-scegliere-centro-giusto-trattamento-prp-calvizie/)
 
 di **Dott. Umberto Fama**
 
 Medicina rigenerativa 27 febbraio 2024
 
-### [La medicina rigenerativa: come il PRP e le cellule staminali possono ringiovanire il nostro corpo](https://www.dottorfamaumberto.it/medicina-rigenerativa-prp-cellule-staminali-ringiovanire-corpo/)
+### [Medicina rigenerativa in estetica: PRP, tessuto adiposo e cellule staminali](https://www.dottorfamaumberto.it/medicina-rigenerativa-prp-cellule-staminali-ringiovanire-corpo/)
 
 di **Dott. Umberto Fama**
 
 Medicina rigenerativa 26 gennaio 2024
 
-### [Trattamento PRP: una soluzione innovativa per l’alopecia](https://www.dottorfamaumberto.it/trattamento-prp-roma-soluzione-alopecia/)
+### [PRP e alopecia: per quali forme può essere indicato, risultati e limiti](https://www.dottorfamaumberto.it/trattamento-prp-roma-soluzione-alopecia/)
 
 di **Dott. Umberto Fama**
 

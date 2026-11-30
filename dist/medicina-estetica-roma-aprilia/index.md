@@ -122,19 +122,19 @@ Dal blog
 
 Medicina estetica 24 aprile 2024
 
-### [Onde d’urto: la soluzione definitiva per eliminare la cellulite](https://www.dottorfamaumberto.it/onde-durto-soluzione-eliminare-cellulite/)
+### [Onde d’urto e cellulite: come agiscono, indicazioni e limiti](https://www.dottorfamaumberto.it/onde-durto-soluzione-eliminare-cellulite/)
 
 di **Dott. Umberto Fama**
 
 Medicina estetica 10 aprile 2024
 
-### [Profhilo®: il trattamento rivoluzionario per ringiovanire il viso in modo naturale e duraturo](https://www.dottorfamaumberto.it/profhilo-ringiovanire-viso-naturale-duraturo/)
+### [Profhilo® e bioristrutturazione cutanea: come agisce, indicazioni e limiti](https://www.dottorfamaumberto.it/profhilo-ringiovanire-viso-naturale-duraturo/)
 
 di **Dott. Umberto Fama**
 
 Medicina estetica 26 gennaio 2024
 
-### [La fosfatidilcolina: un alleato naturale contro la cellulite e il grasso localizzato](https://www.dottorfamaumberto.it/fosfatidilcolina-alleato-naturale-contro-cellulite-grasso-localizzato/)
+### [Fosfatidilcolina e adiposità localizzate: come agisce, indicazioni e limiti](https://www.dottorfamaumberto.it/fosfatidilcolina-alleato-naturale-contro-cellulite-grasso-localizzato/)
 
 di **Dott. Umberto Fama**
 

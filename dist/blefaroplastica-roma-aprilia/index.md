@@ -145,7 +145,7 @@ Gli articoli del Dottore collegati a questo trattamento.
 
 Trattamenti laser 5 giugno 2024
 
-### [Come ringiovanire lo sguardo senza bisturi: il laser resurfacing della palpebra inferiore](https://www.dottorfamaumberto.it/ringiovanire-sguardo-senza-bisturi-il-laser-resurfacing-palpebra-inferiore/)
+### [Laser resurfacing della palpebra inferiore: indicazioni, limiti e differenze con la blefaroplastica](https://www.dottorfamaumberto.it/ringiovanire-sguardo-senza-bisturi-il-laser-resurfacing-palpebra-inferiore/)
 
 di **Dott. Umberto Fama**
 

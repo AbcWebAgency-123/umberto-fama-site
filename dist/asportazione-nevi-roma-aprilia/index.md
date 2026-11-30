@@ -129,7 +129,7 @@ Gli articoli del Dottore collegati a questo trattamento.
 
 Chirurgia dermatologica ricostruttiva 27 marzo 2024
 
-### [Melanoma: come prevenirlo e curarlo](https://www.dottorfamaumberto.it/melanoma-come-prevenirlo-e-curarlo/)
+### [Melanoma: fattori di rischio, prevenzione e percorso di cura](https://www.dottorfamaumberto.it/melanoma-come-prevenirlo-e-curarlo/)
 
 di **Dott. Umberto Fama**
 

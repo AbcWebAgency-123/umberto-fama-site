@@ -127,7 +127,7 @@ Gli articoli del Dottore collegati a questo trattamento.
 
 Chirurgia dermatologica ricostruttiva 26 gennaio 2024
 
-### [Chirurgia di Mohs: una soluzione efficace per i tumori cutanei del volto](https://www.dottorfamaumberto.it/chirurgia-mohs-soluzione-tumori-cutanei-roma/)
+### [Chirurgia di Mohs: il controllo dei margini nei tumori cutanei del volto](https://www.dottorfamaumberto.it/chirurgia-mohs-soluzione-tumori-cutanei-roma/)
 
 di **Dott. Umberto Fama**
 

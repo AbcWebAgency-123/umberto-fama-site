@@ -1,92 +1,77 @@
 ---
-title: "Contrattura capsulare e mastoplastica"
-description: "La contrattura capsulare può comparire in qualsiasi momento dopo l'intervento, ma di solito si manifesta entro i primi due anni."
+title: "Contrattura capsulare: prevenzione e cura"
+description: "La contrattura capsulare dopo mastoplastica additiva: come si manifesta, classificazione di Baker, fattori di rischio, esami, prevenzione e trattamento chirurgico."
 url: "https://www.dottorfamaumberto.it/prevenire-curare-contrattura-capsulare-dopo-mastoplastica-additiva/"
 canonical: "https://www.dottorfamaumberto.it/prevenire-curare-contrattura-capsulare-dopo-mastoplastica-additiva/"
 ---
 
 - [Home](https://www.dottorfamaumberto.it/)
 - [Blog](https://www.dottorfamaumberto.it/blog/)
-- Come prevenire e curare la contrattura capsulare dopo una mastoplastica additiva
+- Contrattura capsulare dopo mastoplastica additiva: sintomi, prevenzione e trattamento
 
 [Chirurgia estetica](https://www.dottorfamaumberto.it/blog/#chirurgia-estetica)
 
-# Come prevenire e curare la contrattura capsulare dopo una mastoplastica additiva
+# Contrattura capsulare dopo mastoplastica additiva: sintomi, prevenzione e trattamento
 
 di **Dott. Umberto Fama** 4 settembre 2024
 
 [Trattamento di cui si parla: Mastoplastica additiva](https://www.dottorfamaumberto.it/mastoplastica-additiva-roma-parioli-aprilia/)
 
-![Come prevenire e curare la contrattura capsulare dopo una mastoplastica additiva](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_241559956-scaled.jpeg)
+![Contrattura capsulare dopo mastoplastica additiva: sintomi, prevenzione e trattamento](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_241559956-scaled.jpeg)
 
-La mastoplastica additiva è una delle procedure chirurgiche più richieste dalle donne che vogliono aumentare il volume e la forma del seno. Si tratta di un intervento sicuro e affidabile, che può migliorare l’aspetto estetico e la fiducia in se stesse delle pazienti. Tuttavia, come ogni operazione, anche la mastoplastica additiva può comportare dei rischi e delle complicanze, sia a breve che a lungo termine. Una delle più frequenti e temute è la contrattura capsulare, che consiste nella formazione di una capsula fibrosa intorno alla protesi mammaria, che ne altera la forma e la consistenza, causando dolore e deformità. In questo articolo, vi spiegherò come riconoscere i sintomi della contrattura capsulare, quali sono gli esami da fare per diagnosticarla, quali sono le possibili cause e i fattori di rischio, e soprattutto quali sono i rimedi per prevenirla e curarla.
+La mastoplastica additiva è uno degli interventi di chirurgia estetica più eseguiti. Come ogni intervento chirurgico comporta rischi e possibili complicanze, a breve e a lungo termine. Tra le più frequenti vi è la contrattura capsulare, che può modificare la forma e la consistenza del seno e, nei gradi più avanzati, causare dolore.
 
-**Cos’è la contrattura capsulare e come si manifesta**
+## Che cos’è la contrattura capsulare
 
-La contrattura capsulare è una reazione del corpo alla presenza di un corpo estraneo, in questo caso la protesi mammaria. Si tratta di un processo normale e fisiologico, che avviene in tutte le pazienti che si sottopongono a una mastoplastica additiva. Il problema sorge quando la capsula si ispessisce e si restringe eccessivamente, comprimendo la protesi e provocando dei disturbi. I sintomi della contrattura capsulare possono essere:
+Dopo l’inserimento di una protesi, l’organismo forma intorno a essa una sottile membrana di tessuto fibroso, la capsula periprotesica. Si tratta di una reazione normale, che avviene in tutte le pazienti. Si parla di contrattura capsulare quando la capsula si ispessisce e si retrae, comprimendo la protesi.
 
-- Dolore al seno, che può essere lieve o intenso, continuo o intermittente, localizzato o diffuso
-- Indurimento del seno, che diventa più duro e meno elastico al tatto
+I segni possono comprendere:
 
-- Alterazione della forma del seno, che può apparire più alto, più basso, più spostato, più rotondo, più piatto o più asimmetrico rispetto all’altro
-- Alterazione della consistenza della protesi, che può diventare più palpabile, più visibile o più ondulata sotto la pelle
+- un aumento della consistenza del seno, che diventa più duro al tatto;
+- un’alterazione della forma, con un aspetto più rotondo, una protesi spostata verso l’alto o un’asimmetria rispetto all’altro lato;
+- una maggiore visibilità o palpabilità della protesi;
+- fastidio o dolore, nei casi più avanzati.
 
-- Alterazione della sensibilità del seno, che può aumentare o diminuire, causando prurito, bruciore, formicolio o intorpidimento
+La contrattura può comparire in qualsiasi momento, ma è più frequente nei primi anni dopo l’intervento, e può interessare uno o entrambi i lati.
 
-La contrattura capsulare può comparire in qualsiasi momento dopo l’intervento, ma di solito si manifesta entro i primi due anni. Può interessare uno o entrambi i seni, e può avere una gravità variabile. Per valutare il grado di severità della contrattura capsulare, si usa la classificazione di Baker, che distingue quattro livelli:
+## La classificazione di Baker
 
-- Grado I: la capsula è morbida e non altera la forma e la consistenza del seno, che appare naturale e simmetrico. Non ci sono sintomi.
-- Grado II: la capsula è leggermente indurita e modifica lievemente la forma e la consistenza del seno, che appare ancora naturale e simmetrico. Non ci sono sintomi o sono molto lievi.
+Per descriverne la gravità si utilizza la classificazione di Baker:
 
-- Grado III: la capsula è moderatamente indurita e modifica in modo evidente la forma e la consistenza del seno, che appare innaturale e asimmetrico. Ci sono sintomi lievi o moderati, come dolore o sensibilità alterata.
-- Grado IV: la capsula è molto indurita e modifica in modo grave la forma e la consistenza del seno, che appare deformato e asimmetrico. Ci sono sintomi severi, come dolore intenso, limitazione dei movimenti e alterazioni della postura.
+- **Grado I**: seno morbido, di aspetto naturale.
+- **Grado II**: seno lievemente più consistente, di aspetto ancora normale.
+- **Grado III**: seno consistente, con una deformità visibile.
+- **Grado IV**: seno duro, deformato, spesso dolente e freddo al tatto.
 
-**Come diagnosticare la contrattura capsulare e quali sono le cause e i fattori di rischio**
+## Diagnosi
 
-La diagnosi di contrattura capsulare si basa sull’esame clinico del seno, che valuta la presenza e la gravità dei sintomi e dei segni descritti sopra. Per confermare la diagnosi e escludere altre possibili complicanze, come l’infezione o la rottura della protesi, si possono eseguire degli esami strumentali, come:
+La diagnosi è clinica e si basa sulla visita. Gli esami strumentali servono a completare la valutazione e a escludere altre condizioni:
 
-- Ecografia mammaria: è un esame non invasivo e indolore, che usa le onde sonore per visualizzare la struttura interna del seno e della protesi. Permette di misurare lo spessore e la morfologia della capsula, di rilevare eventuali liquidi o calcificazioni intorno alla protesi, e di valutare la sua integrità e il suo posizionamento.
-- Risonanza magnetica: è un esame non invasivo e indolore, che usa i campi magnetici per ottenere delle immagini dettagliate del seno e della protesi. Permette di valutare le stesse informazioni dell’ecografia, ma con una maggiore risoluzione e precisione. È l’esame di scelta per la diagnosi di rottura della protesi.
+- l’**ecografia** valuta la capsula, l’eventuale presenza di liquido intorno alla protesi e l’integrità dell’impianto;
+- la **risonanza magnetica** è l’esame più accurato per valutare l’integrità della protesi;
+- la **mammografia**, con tecniche adeguate in presenza di protesi, resta indicata per la prevenzione del tumore della mammella secondo le indicazioni del medico.
 
-- Mammografia: è un esame radiologico che usa i raggi X per esaminare il seno e la protesi. Non è molto utile per la diagnosi di contrattura capsulare, ma può essere utile per escludere altre patologie mammarie, come il tumore. Va eseguita con cautela e con una tecnica adeguata, per evitare di danneggiare la protesi.
+## Cause e fattori di rischio
 
-Le cause della contrattura capsulare non sono ancora del tutto chiare, ma si ritiene che siano legate a una combinazione di fattori, tra cui:
+Le cause non sono del tutto chiarite. Tra i fattori associati a un rischio maggiore vi sono:
 
-- La reazione immunitaria del corpo alla protesi, che può essere influenzata dal tipo di materiale, dalla forma, dalla superficie e dal volume della protesi stessa. In generale, le protesi più morbide, anatomiche, rivestite e di dimensioni moderate sembrano avere un minor rischio di contrattura capsulare rispetto alle protesi più dure, rotonde, lisce e di dimensioni eccessive.
-- La presenza di microrganismi sulla superficie della protesi, che possono provocare una reazione infiammatoria cronica e una maggiore produzione di tessuto cicatriziale. Questi microrganismi possono derivare da una contaminazione durante l’intervento, da una infezione post-operatoria, o da una colonizzazione asintomatica della protesi. Per prevenire questo problema, è fondamentale seguire le norme di sterilità e di profilassi antibiotica durante e dopo l’operazione.
+- la contaminazione batterica della protesi, anche senza infezione evidente, con formazione di biofilm: per questo sono importanti le precauzioni di sterilità durante l’intervento e la profilassi antibiotica;
+- l’ematoma o il sieroma dopo l’intervento;
+- la posizione della protesi: il posizionamento sotto il muscolo pettorale è associato a un rischio più basso rispetto a quello sotto la ghiandola;
+- la radioterapia al seno;
+- le caratteristiche della protesi, la cui scelta tiene conto di numerosi fattori, tra cui la superficie e i dati di sicurezza disponibili.
 
-- La posizione della protesi rispetto al muscolo pettorale, che può influenzare la pressione e il movimento della protesi stessa. In generale, le protesi posizionate sotto il muscolo (retromuscolari) sembrano avere un minor rischio di contrattura capsulare rispetto alle protesi posizionate sopra il muscolo (retroghiandolari), perché sono più protette e più stabili. Tuttavia, la scelta della posizione dipende anche da altri fattori, come la forma e la consistenza del seno, le aspettative e le preferenze della paziente, e l’esperienza e l’abilità del chirurgo.
-- Il trauma o la manipolazione eccessiva della protesi, che possono causare una lesione o una rottura della protesi stessa, o una reazione infiammatoria locale. Questi eventi possono essere dovuti a incidenti, cadute, urti, massaggi, esami radiologici, interventi chirurgici o altri fattori. Per evitare questo problema, è importante seguire le indicazioni del chirurgo riguardo alle attività fisiche, ai controlli periodici e alle eventuali revisioni della protesi.
+## Prevenzione
 
-**Come prevenire e curare la contrattura capsulare**
+La prevenzione comincia con la visita preoperatoria, in cui il chirurgo spiega rischi e alternative e sceglie con la paziente la protesi e la tecnica più adatte. Durante l’intervento contano la tecnica chirurgica, l’accurata emostasi e le precauzioni per ridurre il rischio di contaminazione. Dopo l’intervento è importante seguire le indicazioni su medicazioni, reggiseno e ripresa delle attività e sottoporsi ai controlli periodici, segnalando ogni cambiamento.
 
-La prevenzione della contrattura capsulare inizia già prima dell’intervento, con una corretta informazione e un’adeguata consulenza da parte del chirurgo plastico. È importante che la paziente sia consapevole dei rischi e delle complicanze della mastoplastica additiva, e che scelga una protesi adatta alle sue caratteristiche fisiche e alle sue aspettative. Inoltre, è fondamentale che la paziente si affidi a un medico qualificato e soprattutto che abbia l’adeguata esperienza per risolvere la contrattura capsulare. Infatti, non tutti i chirurghi sono in grado di gestire questa complicanza, che richiede una specifica competenza e una particolare sensibilità.
+## Trattamento
 
-La prevenzione della contrattura capsulare prosegue anche dopo l’intervento, con una corretta cura e un’attenta osservazione del seno. È importante che la paziente segua le istruzioni del chirurgo riguardo alla medicazione, all’uso del reggiseno, alla ripresa delle attività fisiche e alla profilassi antibiotica. Inoltre, è importante che la paziente si sottoponga a dei controlli periodici, per monitorare lo stato del seno e della protesi, e che segnali tempestivamente al chirurgo qualsiasi anomalia o cambiamento.
+Nei gradi I e II, in genere, non è necessario alcun trattamento, ma è opportuno un controllo nel tempo. I trattamenti non chirurgici proposti, come alcuni farmaci, hanno evidenze limitate e non risolvono una contrattura consolidata.
 
-La cura della contrattura capsulare dipende dal grado di severità e dai sintomi della paziente. In alcuni casi, si può ricorrere a dei trattamenti non chirurgici, come:
+Nei gradi III e IV, o quando la contrattura causa dolore o una deformità significativa, il trattamento è chirurgico: si esegue la rimozione totale o parziale della capsula (capsulectomia) e, in genere, la sostituzione della protesi, valutando se modificarne la posizione o il tipo. L’intervento riduce il problema, ma non esclude che la contrattura si ripresenti e comporta i rischi propri di ogni intervento chirurgico.
 
-- Farmaci antinfiammatori: possono alleviare il dolore e ridurre l’infiammazione della capsula, ma non ne modificano lo spessore o la consistenza.
-- Farmaci antifibrotici: possono impedire o rallentare la formazione di tessuto cicatriziale, ma non ne eliminano quello già presente.
-
-- Massaggi: possono favorire il movimento e la morbidezza della protesi, ma non ne modificano la forma o la posizione.
-- Ultrasuoni: possono stimolare la circolazione e la rigenerazione dei tessuti, ma non ne dissolvono le calcificazioni o le aderenze.
-
-Questi trattamenti possono essere utili nei casi di contrattura capsulare di grado I o II, o come terapia di supporto nei casi più gravi. Tuttavia, non sono sempre efficaci e possono avere degli effetti collaterali o delle controindicazioni. Per questo motivo, è sempre necessario consultare il proprio chirurgo prima di iniziare qualsiasi terapia.
-
-Nei casi di contrattura capsulare di grado III o IV, o quando i trattamenti non chirurgici non sono sufficienti o non sono indicati, si può ricorrere a una revisione chirurgica della protesi. Si tratta di un intervento che consiste nella rimozione della capsula e della protesi, e nella sostituzione di quest’ultima con una nuova, eventualmente di diverso tipo, forma, superficie o posizione. La revisione chirurgica può risolvere il problema della contrattura capsulare, ma
-non ne garantisce la prevenzione in futuro. Inoltre, comporta dei rischi e delle complicanze analoghi a quelli dell’intervento primario, come l’emorragia, l’infezione, la rottura, la perdita di sensibilità o la recidiva della contrattura capsulare.
-
-**Perché scegliere il dott. Umberto Fama per la tua mastoplastica additiva**
-
-La mastoplastica additiva è una procedura che richiede una grande competenza, una profonda conoscenza e una elevata esperienza da parte del chirurgo plastico.
-
-Il dott. Umberto Fama è uno dei maggiori esperti in questo campo, con oltre 15 anni di attività e moltissimi di interventi eseguiti con successo. Il dott. Fama è in grado di offrire alle sue pazienti una consulenza personalizzata, una scelta accurata della protesi, una tecnica chirurgica impeccabile, una cura post-operatoria attenta e una assistenza continua nel tempo. Il dott. Fama è anche in grado di gestire e risolvere le complicanze della mastoplastica additiva, come la contrattura capsulare, grazie alla sua specifica formazione e alla sua particolare sensibilità.
-
-Il dott. Fama ha una vera e propria passione per la mastoplastica additiva, che considera una delle procedure più gratificanti e artistiche della chirurgia plastica. Il suo obiettivo è quello di creare un seno naturale, armonioso e proporzionato al corpo della paziente, che le doni bellezza, femminilità e sicurezza. Il dott. Fama garantisce un servizio completo e di qualità per tutte le sue pazienti, che possono contare su una valutazione pre-operatoria, un
-intervento in una struttura accreditata, un follow-up post-operatorio, dei controlli periodici e una eventuale revisione della protesi.
-
-Se vuoi realizzare il tuo sogno di avere un seno più bello e più grande, affidati al dott. Umberto Fama, il chirurgo plastico che ti seguirà in ogni fase del tuo percorso, con professionalità, competenza e passione.
+Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, esegue interventi di mastoplastica additiva e di revisione protesica e valuta le pazienti con contrattura capsulare nelle sedi di Roma e Aprilia.
 
 Articolo a cura del **Dott. Umberto Fama** Pubblicato il 4 settembre 2024
 
@@ -118,18 +103,18 @@ Articoli correlati
 
 Chirurgia estetica 18 dicembre 2024
 
-### [Come prendersi cura del seno dopo la mastoplastica additiva: consigli e precauzioni](https://www.dottorfamaumberto.it/come-prendersi-cura-del-seno-dopo-mastoplastica-additiva/)
+### [Dopo la mastoplastica additiva: indicazioni per il decorso post-operatorio](https://www.dottorfamaumberto.it/come-prendersi-cura-del-seno-dopo-mastoplastica-additiva/)
 
 di **Dott. Umberto Fama**
 
 Chirurgia estetica 11 dicembre 2024
 
-### [Brachioplastica: come rimodellare le braccia dopo un dimagrimento importante](https://www.dottorfamaumberto.it/brachioplastica-rimodellare-braccia-dopo-dimagrimento/)
+### [Brachioplastica dopo un importante dimagrimento: indicazioni, intervento e decorso](https://www.dottorfamaumberto.it/brachioplastica-rimodellare-braccia-dopo-dimagrimento/)
 
 di **Dott. Umberto Fama**
 
 Chirurgia estetica 7 agosto 2024
 
-### [Dismorfofobia: quando il corpo diventa un’ossessione](https://www.dottorfamaumberto.it/dismorfofobia-corpo-ossessione/)
+### [Dismorfofobia: quando la preoccupazione per il proprio aspetto diventa un disturbo](https://www.dottorfamaumberto.it/dismorfofobia-corpo-ossessione/)
 
 di **Dott. Umberto Fama**

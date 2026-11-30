@@ -1045,3 +1045,10 @@ h1,h2,h3,h4,.faq summary{hyphens:auto;-webkit-hyphens:auto}
 /* righe WhatsApp e telefono: hover bordeaux come il tasto principale */
 .sc:not(.sc-go):hover,.sc:not(.sc-go):focus-visible{background:#49111c;border-color:#49111c;color:#fff;box-shadow:0 12px 26px -14px rgba(73,17,28,.6)}
 .sc:not(.sc-go):hover small,.sc:not(.sc-go):focus-visible small{color:#f1d9de}
+
+/* Tabelle negli articoli del blog */
+.prose .tab-wrap{margin:1.4em 0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.prose table{width:100%;min-width:560px;border-collapse:collapse;font-size:.9rem;line-height:1.45}
+.prose th,.prose td{padding:10px 12px;border:1px solid var(--line);text-align:left;vertical-align:top}
+.prose thead th{background:#eef5f1;font-weight:600}
+.prose tbody th{font-weight:600}

@@ -127,7 +127,7 @@ Gli articoli del Dottore collegati a questo trattamento.
 
 Medicina estetica 26 gennaio 2024
 
-### [La fosfatidilcolina: un alleato naturale contro la cellulite e il grasso localizzato](https://www.dottorfamaumberto.it/fosfatidilcolina-alleato-naturale-contro-cellulite-grasso-localizzato/)
+### [Fosfatidilcolina e adiposità localizzate: come agisce, indicazioni e limiti](https://www.dottorfamaumberto.it/fosfatidilcolina-alleato-naturale-contro-cellulite-grasso-localizzato/)
 
 di **Dott. Umberto Fama**
 

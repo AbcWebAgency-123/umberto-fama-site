@@ -1,48 +1,45 @@
 ---
 title: "Chirurgia di Mohs e tumori del volto"
-description: "Il dottor Fama vi offrirà la sua professionalità, la sua competenza e la sua umanità, per garantirvi la migliore soluzione per il vostro caso."
+description: "La chirurgia micrografica di Mohs asporta i tumori cutanei a strati, con il controllo dei margini: indicazioni, vantaggi e limiti nei tumori del volto."
 url: "https://www.dottorfamaumberto.it/chirurgia-mohs-soluzione-tumori-cutanei-roma/"
 canonical: "https://www.dottorfamaumberto.it/chirurgia-mohs-soluzione-tumori-cutanei-roma/"
 ---
 
 - [Home](https://www.dottorfamaumberto.it/)
 - [Blog](https://www.dottorfamaumberto.it/blog/)
-- Chirurgia di Mohs: una soluzione efficace per i tumori cutanei del volto
+- Chirurgia di Mohs: il controllo dei margini nei tumori cutanei del volto
 
 [Chirurgia dermatologica ricostruttiva](https://www.dottorfamaumberto.it/blog/#chirurgia-dermatologica)
 
-# Chirurgia di Mohs: una soluzione efficace per i tumori cutanei del volto
+# Chirurgia di Mohs: il controllo dei margini nei tumori cutanei del volto
 
 di **Dott. Umberto Fama** 26 gennaio 2024
 
 [Trattamento di cui si parla: Chirurgia micrografica di Mohs](https://www.dottorfamaumberto.it/chirurgia-micrografica-di-mohs/) [Trattamento di cui si parla: Tumori cutanei](https://www.dottorfamaumberto.it/asportazione-tumori-cutanei-roma-aprilia/)
 
-![Chirurgia di Mohs: una soluzione efficace per i tumori cutanei del volto](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_204050667-scaled.jpeg)
+![Chirurgia di Mohs: il controllo dei margini nei tumori cutanei del volto](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_204050667-scaled.jpeg)
 
-I **tumori cutanei** sono alterazioni che si manifestano sulla superficie della **pelle** e possono essere di tipo benigno o maligno. Tra i **tumori cutanei maligni**, i più frequenti sono il **carcinoma basocellulare**, il **carcinoma spinocellulare** e il **melanoma**. Questi
-tumori possono interessare qualsiasi zona del corpo, ma **sono molto più frequenti sul volto**, a causa della **maggiore esposizione alla luce solare**.
-Il trattamento dei **tumori cutanei del volto** richiede un approccio multidisciplinare, che non può prescindere dal tipo di lesione, dalla sua dimensione, dalla localizzazione e dall’aggressività, oltre che dalle condizioni generali del paziente e dalle sue
-aspettative.
-Tra le varie opzioni terapeutiche, la chirurgia è il metodo più usato e più efficace per eliminare il tumore e prevenire le recidive.
-Tuttavia, la chirurgia tradizionale presenta alcune limitazioni, tra cui:
+I tumori cutanei possono essere benigni o maligni. Tra quelli maligni, i più frequenti sono il carcinoma basocellulare, il carcinoma spinocellulare e il melanoma. Possono comparire in qualsiasi zona del corpo, ma sono più frequenti sul volto, l’area più esposta al sole.
 
-- la necessità di rimuovere una quantità di tessuto sano intorno al tumore per assicurare margini di sicurezza, cioè la distanza tra il tumore e il tessuto sano, che può comportare la rimozione di troppo o troppo poco tessuto.
-- la difficoltà di valutare con precisione i margini di sicurezza, che può portare a rimuovere troppo o troppo poco tessuto.
+Il trattamento dei tumori cutanei del volto tiene conto del tipo di lesione, delle dimensioni, della sede e dell’aggressività, oltre che delle condizioni generali del paziente. La chirurgia è il trattamento di riferimento nella maggior parte dei casi. Con la tecnica tradizionale si asporta il tumore insieme a un margine di tessuto sano, stabilito in base alle caratteristiche della lesione; il controllo istologico dei margini avviene dopo l’intervento.
 
-- la necessità di ricostruire la zona operata con tecniche di chirurgia plastica, che possono comportare cicatrici, deformità o perdita di funzione.
+Questo approccio presenta alcuni limiti:
 
-Per questi motivi, in alcuni casi, si può ricorrere a una tecnica chirurgica innovativa, chiamata **chirurgia di Mohs.** Questa tecnica, ideata dal dottor Frederic Mohs nel 1936, consiste nell’**asportare il tumore a strati, esaminando al microscopio ogni**
-**strato per verificare la presenza di cellule tumorali**. In questo modo, si riesce a eliminare il tumore con la massima precisione, risparmiando il maggior quantitativo di tessuto sano e riducendo il rischio di recidive.
+- il margine di sicurezza può risultare più ampio del necessario oppure, al contrario, insufficiente;
+- in alcune sedi del volto è difficile conciliare la radicalità oncologica con il risparmio di tessuto;
+- la ricostruzione può richiedere tecniche di chirurgia plastica tanto più complesse quanto più ampio è il difetto.
 
-La **chirurgia di Mohs** è particolarmente indicata per i **tumori cutanei del volto**, in quanto permette di preservare al meglio l’aspetto e la funzionalità delle aree delicate, come le palpebre, il naso, le labbra e le orecchie. Inoltre, la chirurgia di Mohs facilita la ricostruzione della zona operata, in quanto si dispone di una maggiore superficie di tessuto sano da utilizzare per ripristinare la forma e la funzione del volto.
+## Che cos’è la chirurgia di Mohs
 
-### Tumori cutanei a Roma: contatta il dott. Umberto Fama
+In casi selezionati si può ricorrere alla chirurgia micrografica di Mohs, sviluppata dal medico statunitense Frederic Mohs negli anni Trenta. La lesione viene asportata a strati sottili e ogni strato viene esaminato al microscopio, mappando i margini: si procede con un nuovo strato solo nelle aree in cui restano cellule tumorali. In questo modo si rimuove il tumore con un elevato controllo dei margini, risparmiando il più possibile il tessuto sano e riducendo il rischio di recidiva.
 
-La chirurgia di Mohs richiede una grande esperienza e competenza da parte del chirurgo, che deve essere in grado di eseguire sia l’asportazione che l’esame microscopico dei tessuti, nonché la ricostruzione della zona operata.
-In Italia, **uno dei maggiori esperti di chirurgia di Mohs è il dottor Umberto Fama**, **chirurgo plastico e specialista in chirurgia dermatologica**, che esegue questo tipo di interventi presso la **clinica Skinlaser di Roma**.
-Il dottor Fama ha una lunga e consolidata esperienza nella chirurgia di Mohs, avendo eseguito diversi interventi di questo tipo, con risultati eccellenti sia dal punto di vista oncologico che estetico.
-Se soffrite di un tumore cutaneo del volto e volete valutare la possibilità di sottoporvi a una chirurgia di Mohs, potete contattare il dottor Fama per una consulenza personalizzata e gratuita.
-Il dottor Fama vi offrirà la sua professionalità, la sua competenza e la sua umanità, per garantirvi la migliore soluzione per il vostro caso.
+La tecnica è indicata soprattutto per alcuni carcinomi del volto, come quelli recidivi, a margini mal definiti o situati in aree delicate quali palpebre, naso, labbra e orecchie. Preservare il tessuto sano facilita inoltre la ricostruzione, sia dal punto di vista estetico sia funzionale.
+
+## Indicazioni e limiti
+
+La chirurgia di Mohs non è indicata per tutti i tumori cutanei: la scelta dipende dal tipo istologico, dalla sede e dalle dimensioni della lesione e viene fatta caso per caso. Richiede tempi operatori più lunghi rispetto all’asportazione tradizionale e un’organizzazione dedicata per l’esame dei margini.
+
+Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica con esperienza in chirurgia dermatologica, valuta le lesioni cutanee del volto e indica il trattamento più appropriato, compresa, quando indicata, la chirurgia micrografica di Mohs e la successiva ricostruzione.
 
 Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggiornato il 2 febbraio 2024
 
@@ -75,18 +72,18 @@ Articoli correlati
 
 Chirurgia dermatologica ricostruttiva 27 marzo 2024
 
-### [Melanoma: come prevenirlo e curarlo](https://www.dottorfamaumberto.it/melanoma-come-prevenirlo-e-curarlo/)
+### [Melanoma: fattori di rischio, prevenzione e percorso di cura](https://www.dottorfamaumberto.it/melanoma-come-prevenirlo-e-curarlo/)
 
 di **Dott. Umberto Fama**
 
 Chirurgia dermatologica ricostruttiva 14 febbraio 2024
 
-### [Melanoma: come riconoscerlo e curarlo in tempo](https://www.dottorfamaumberto.it/melanoma-riconoscerlo-curarlo-in-tempo/)
+### [Melanoma: riconoscere i segni sospetti e il ruolo della chirurgia](https://www.dottorfamaumberto.it/melanoma-riconoscerlo-curarlo-in-tempo/)
 
 di **Dott. Umberto Fama**
 
 Trattamenti laser 5 febbraio 2025
 
-### [Come eliminare i capillari e le macchie rosse dal viso con il laser KTP: la tecnologia rivoluzionaria che ti fa ringiovanire di 10 anni](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
+### [Capillari, couperose e macchie rosse del viso: come funziona il trattamento con laser KTP](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
 
 di **Dott. Umberto Fama**

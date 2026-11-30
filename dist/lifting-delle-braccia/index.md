@@ -145,7 +145,7 @@ Gli articoli del Dottore collegati a questo trattamento.
 
 Chirurgia estetica 11 dicembre 2024
 
-### [Brachioplastica: come rimodellare le braccia dopo un dimagrimento importante](https://www.dottorfamaumberto.it/brachioplastica-rimodellare-braccia-dopo-dimagrimento/)
+### [Brachioplastica dopo un importante dimagrimento: indicazioni, intervento e decorso](https://www.dottorfamaumberto.it/brachioplastica-rimodellare-braccia-dopo-dimagrimento/)
 
 di **Dott. Umberto Fama**
 

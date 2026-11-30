@@ -134,13 +134,13 @@ Gli articoli del Dottore collegati a questo trattamento.
 
 Trattamenti laser 22 gennaio 2025
 
-### [Come eliminare le cicatrici dell’acne con il laser Ultrapulse Lumenis®](https://www.dottorfamaumberto.it/come-eliminare-cicatrici-acne-laser-ultrapulse-lumenis/)
+### [Cicatrici da acne: indicazioni e trattamento con il laser CO₂ Ultrapulse Lumenis®](https://www.dottorfamaumberto.it/come-eliminare-cicatrici-acne-laser-ultrapulse-lumenis/)
 
 di **Dott. Umberto Fama**
 
 Trattamenti laser 20 novembre 2024
 
-### [Come curare le cicatrici patologiche: i consigli del Dott. Umberto Fama](https://www.dottorfamaumberto.it/come-curare-cicatrici-patologiche/)
+### [Cicatrici patologiche: tipi, cause e possibili trattamenti](https://www.dottorfamaumberto.it/come-curare-cicatrici-patologiche/)
 
 di **Dott. Umberto Fama**
 

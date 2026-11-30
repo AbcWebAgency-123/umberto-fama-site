@@ -134,7 +134,7 @@ Gli articoli del Dottore collegati a questo trattamento.
 
 Trattamenti laser 14 marzo 2024
 
-### [Luce pulsata o laser: quale scegliere per la tua bellezza?](https://www.dottorfamaumberto.it/luce-pulsata-laser-quale-scegliere-per-bellezza/)
+### [Luce pulsata o laser: differenze, indicazioni e criteri di scelta](https://www.dottorfamaumberto.it/luce-pulsata-laser-quale-scegliere-per-bellezza/)
 
 di **Dott. Umberto Fama**
 

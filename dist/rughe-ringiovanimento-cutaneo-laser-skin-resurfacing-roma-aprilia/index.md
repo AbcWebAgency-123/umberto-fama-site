@@ -136,13 +136,13 @@ Gli articoli del Dottore collegati a questo trattamento.
 
 Trattamenti laser 6 novembre 2024
 
-### [Come avere una pelle perfetta con il laser erbium ablativo](https://www.dottorfamaumberto.it/come-avere-pelle-perfetta-laser-erbium-ablativo/)
+### [Il laser Erbium ablativo: come agisce, indicazioni e decorso](https://www.dottorfamaumberto.it/come-avere-pelle-perfetta-laser-erbium-ablativo/)
 
 di **Dott. Umberto Fama**
 
 Trattamenti laser 5 giugno 2024
 
-### [Come ringiovanire lo sguardo senza bisturi: il laser resurfacing della palpebra inferiore](https://www.dottorfamaumberto.it/ringiovanire-sguardo-senza-bisturi-il-laser-resurfacing-palpebra-inferiore/)
+### [Laser resurfacing della palpebra inferiore: indicazioni, limiti e differenze con la blefaroplastica](https://www.dottorfamaumberto.it/ringiovanire-sguardo-senza-bisturi-il-laser-resurfacing-palpebra-inferiore/)
 
 di **Dott. Umberto Fama**
 

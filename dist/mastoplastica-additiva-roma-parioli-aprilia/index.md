@@ -148,19 +148,19 @@ Gli articoli del Dottore collegati a questo trattamento.
 
 Chirurgia estetica 18 dicembre 2024
 
-### [Come prendersi cura del seno dopo la mastoplastica additiva: consigli e precauzioni](https://www.dottorfamaumberto.it/come-prendersi-cura-del-seno-dopo-mastoplastica-additiva/)
+### [Dopo la mastoplastica additiva: indicazioni per il decorso post-operatorio](https://www.dottorfamaumberto.it/come-prendersi-cura-del-seno-dopo-mastoplastica-additiva/)
 
 di **Dott. Umberto Fama**
 
 Chirurgia estetica 4 settembre 2024
 
-### [Come prevenire e curare la contrattura capsulare dopo una mastoplastica additiva](https://www.dottorfamaumberto.it/prevenire-curare-contrattura-capsulare-dopo-mastoplastica-additiva/)
+### [Contrattura capsulare dopo mastoplastica additiva: sintomi, prevenzione e trattamento](https://www.dottorfamaumberto.it/prevenire-curare-contrattura-capsulare-dopo-mastoplastica-additiva/)
 
 di **Dott. Umberto Fama**
 
 Chirurgia estetica 26 gennaio 2024
 
-### [Come proteggere il seno dalle protesi: tutto quello che devi sapere sul BIA-ALCL](https://www.dottorfamaumberto.it/come-proteggere-seno-dalle-protesi-bia-alcl/)
+### [BIA-ALCL e protesi mammarie: che cosa sapere e quali controlli eseguire](https://www.dottorfamaumberto.it/come-proteggere-seno-dalle-protesi-bia-alcl/)
 
 di **Dott. Umberto Fama**
 

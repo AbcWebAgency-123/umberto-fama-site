@@ -1,78 +1,59 @@
 ---
 title: "Melanoma: come riconoscerlo in tempo"
-description: "Se individuato e rimosso nelle sue fasi iniziali, il melanoma ha un’ottima prognosi, con una sopravvivenza a 5 anni che supera il 90%"
+description: "Come riconoscere un neo sospetto con la regola ABCDE, quando rivolgersi al medico e come si tratta chirurgicamente il melanoma: margini, linfonodo sentinella e terapie."
 url: "https://www.dottorfamaumberto.it/melanoma-riconoscerlo-curarlo-in-tempo/"
 canonical: "https://www.dottorfamaumberto.it/melanoma-riconoscerlo-curarlo-in-tempo/"
 ---
 
 - [Home](https://www.dottorfamaumberto.it/)
 - [Blog](https://www.dottorfamaumberto.it/blog/)
-- Melanoma: come riconoscerlo e curarlo in tempo
+- Melanoma: riconoscere i segni sospetti e il ruolo della chirurgia
 
 [Chirurgia dermatologica ricostruttiva](https://www.dottorfamaumberto.it/blog/#chirurgia-dermatologica)
 
-# Melanoma: come riconoscerlo e curarlo in tempo
+# Melanoma: riconoscere i segni sospetti e il ruolo della chirurgia
 
 di **Dott. Umberto Fama** 14 febbraio 2024
 
 [Trattamento di cui si parla: Chirurgia del melanoma](https://www.dottorfamaumberto.it/chirurgia-del-melanoma/)
 
-![Melanoma: come riconoscerlo e curarlo in tempo](https://www.dottorfamaumberto.it/wp-content/uploads/2024/03/melanoma.png)
+![Melanoma: riconoscere i segni sospetti e il ruolo della chirurgia](https://www.dottorfamaumberto.it/wp-content/uploads/2024/03/melanoma.png)
 
-### L’esperienza del Dottor Umberto Fama, chirurgo plastico specializzato in tumori della pelle
+Il melanoma è un tumore maligno che origina dai melanociti, le cellule che producono il pigmento della pelle. Può comparire in qualsiasi parte del corpo, più spesso nelle zone esposte al sole, sia su pelle apparentemente sana sia su un neo preesistente che cambia aspetto.
 
-Il **melanoma** è un **tumore maligno** che origina dai melanociti, le cellule che producono il pigmento che colora la pelle, i capelli e gli occhi. Il melanoma può insorgere in qualsiasi parte del corpo, ma si manifesta più spesso nelle zone esposte al sole, come il viso, il collo, le spalle, le braccia e le gambe.
-Il melanoma può anche comparire su una pelle apparentemente sana, o su un neo preesistente che cambia aspetto.
+Tra i tumori della pelle è quello con la maggiore tendenza a dare metastasi, cioè a diffondersi ad altri organi. Quando viene individuato e asportato nelle fasi iniziali, però, la prognosi è in genere favorevole, con una sopravvivenza a cinque anni superiore al 90% nelle forme sottili.
 
-Il melanoma è il tipo di tumore della pelle più aggressivo e pericoloso, perché ha una maggiore tendenza a invadere il derma, lo strato profondo della pelle, e a formare metastasi, cioè a diffondersi ad altri organi. Se non trattato, il melanoma può essere fatale. Tuttavia, **se individuato e rimosso nelle sue fasi iniziali, il melanoma ha un’ottima prognosi, con una sopravvivenza a 5 anni che supera il 90%**.
+Per questo sono importanti l’autocontrollo della pelle e le visite periodiche, soprattutto in presenza di fattori di rischio: pelle chiara e sensibile al sole, storia personale o familiare di melanoma, numerosi nei o nei atipici, esposizione intensa al sole o alle lampade abbronzanti.
 
-Per questo motivo, è fondamentale prestare attenzione ai segni e ai sintomi del melanoma, e sottoporsi a regolari controlli dermatologici, soprattutto se si hanno fattori di rischio, come una pelle chiara e sensibile al sole, una storia familiare o personale di **tumori della pelle**, la presenza di molti nei o di nei atipici, l’esposizione frequente o intensa al sole o alle lampade abbronzanti.
+## Come riconoscere un neo sospetto: la regola ABCDE
 
-In questo articolo, voglio parlarti di come riconoscere il melanoma, di quali sono le opzioni terapeutiche disponibili, e di quale è la mia esperienza professionale come chirurgo plastico, specializzato nel trattamento dei tumori della pelle.
+La regola ABCDE riassume le caratteristiche da osservare in un neo o in una macchia della pelle:
 
-#### Come riconoscere il melanoma: la regola dell’ABCDE
+- **A, Asimmetria**: le due metà del neo non sono uguali.
+- **B, Bordi**: i bordi sono irregolari, frastagliati o sfumati.
+- **C, Colore**: il colore non è uniforme, con diverse tonalità di marrone, nero, rosso, blu o bianco.
+- **D, Diametro**: il diametro supera i 6 millimetri o aumenta nel tempo.
+- **E, Evoluzione**: il neo cambia nel tempo per forma, colore, dimensioni, superficie o sintomi.
 
-Per riconoscere il melanoma, si può seguire la **regola dell’ABCDE**, che indica le caratteristiche da osservare in un neo o in una macchia cutanea sospetta:
+Anche un neo «diverso dagli altri» merita attenzione. In presenza di uno o più di questi segni è opportuno rivolgersi al medico, che valuterà la lesione con la dermatoscopia e, se necessario, ne disporrà l’asportazione per l’esame istologico, l’unico in grado di confermare o escludere la diagnosi.
 
-- **A come Asimmetria**: il neo ha una forma irregolare, e le due metà non sono uguali tra loro.
-- **B come Bordi**: il neo ha dei bordi frastagliati, sfumati o irregolari.
+## Il trattamento chirurgico
 
-- **C come Colore**: il neo ha un colore non uniforme, con variazioni di tonalità tra il marrone, il nero, il rosso, il blu o il bianco.
-- **D come Diametro**: il neo ha un diametro superiore ai 6 millimetri, o tende a crescere nel tempo.
+La chirurgia è il trattamento principale del melanoma. Dopo l’asportazione della lesione sospetta e la conferma istologica, si esegue un allargamento dei margini, cioè la rimozione di un ulteriore margine di tessuto sano intorno alla cicatrice, la cui ampiezza (in genere da 0,5 a 2 centimetri) dipende dallo spessore del tumore secondo le linee guida.
 
-- **E come Evoluzione**: il neo cambia aspetto nel tempo, modificando la forma, il colore, le dimensioni, la superficie o la sensibilità.
+L’esame istologico definisce le caratteristiche del melanoma, in particolare lo spessore secondo Breslow, misurato in millimetri, e la presenza di ulcerazione: sono i parametri principali per stabilire lo stadio e il percorso successivo. In base allo stadio può essere indicata la biopsia del linfonodo sentinella, cioè del primo linfonodo che drena la zona del tumore, per verificare se la malattia si è diffusa al sistema linfatico.
 
-Se si nota uno o più di questi segni, è bene consultare il proprio medico o un dermatologo, che potrà valutare la necessità di effettuare una biopsia, cioè un prelievo di una piccola porzione di tessuto da analizzare al microscopio per confermare o escludere la presenza di
-cellule tumorali.
+L’intervento si esegue in genere in anestesia locale. Dopo l’asportazione la ferita viene chiusa direttamente o, nelle sedi più delicate o nei difetti più ampi, con tecniche di chirurgia plastica ricostruttiva, per preservare il più possibile funzione e aspetto.
 
-#### Come si cura il melanoma: la chirurgia e le terapie adiuvanti
+## Le terapie mediche
 
-Il **trattamento principale per il melanoma è la chirurgia**, che consiste nella rimozione del tumore e di un margine di sicurezza di tessuto sano circostante. Lo scopo della chirurgia è eliminare tutte le cellule tumorali, evitando il rischio di recidive o di diffusione ad altri organi.
+Negli stadi più avanzati la chirurgia può essere affiancata da terapie mediche, decise dall’oncologo in base allo stadio e alle caratteristiche molecolari del tumore: l’immunoterapia, che stimola il sistema immunitario contro le cellule tumorali, e la terapia a bersaglio molecolare, nei melanomi con specifiche mutazioni. La chemioterapia e la radioterapia hanno oggi un ruolo più limitato e riservato a casi selezionati. La gestione del melanoma è multidisciplinare.
 
-La **chirurgia per il melanoma** viene eseguita in anestesia locale o generale, a seconda dell’estensione e della localizzazione del tumore. Il chirurgo valuta il tipo e la profondità del tumore, e decide il margine di sicurezza da asportare, che può variare da 0,5 a 2 centimetri. Il chirurgo può anche eseguire una biopsia del linfonodo sentinella, cioè il primo linfonodo che riceve la linfa dalla zona del tumore, per verificare se il tumore si è diffuso al sistema linfatico.
+## Il percorso del Dott. Umberto Fama
 
-Dopo la **rimozione del tumore**, il chirurgo procede a chiudere o ricostruire la ferita, in base alla sua estensione e alla sua localizzazione. Il tessuto rimosso viene inviato al laboratorio per essere analizzato, e per determinare il livello di invasione del tumore, che viene espresso con il parametro Breslow, che indica lo spessore del tumore in millimetri. Il parametro Breslow è fondamentale per stabilire la prognosi e il piano terapeutico del
-paziente.
+Il Dott. Umberto Fama è specialista in Chirurgia Plastica, Ricostruttiva ed Estetica presso l’Università di Roma «La Sapienza» e ha svolto un internato formativo presso l’U.O.C. di Chirurgia Plastica dell’IFO-San Gallicano di Roma, con attività di chirurgia oncologica e ricostruttiva. Si occupa dell’asportazione chirurgica dei tumori cutanei e della ricostruzione dopo l’asportazione, nelle sedi di Roma e Aprilia.
 
-In alcuni casi, la chirurgia può essere integrata da altre terapie, dette adiuvanti, che hanno lo scopo di ridurre il rischio di recidive o di metastasi, o di trattare il tumore in caso di diffusione ad altri organi. Le terapie adiuvanti possono essere:
-
-- **La chemioterapia**, che consiste nell’uso di farmaci che uccidono le cellule tumorali, ma che possono avere anche effetti collaterali sulle cellule sane.
-- **L’immunoterapia**, che consiste nell’uso di farmaci che stimolano il sistema immunitario a riconoscere e distruggere le cellule tumorali, ma che possono causare reazioni allergiche o infiammatorie.
-
-- **La terapia mirata**, che consiste nell’uso di farmaci che agiscono su specifici bersagli molecolari presenti sulle cellule tumorali, ma che possono essere inefficaci se il tumore sviluppa resistenza.
-- **La radioterapia**, che consiste nell’uso di radiazioni ionizzanti che danneggiano il DNA delle cellule tumorali, ma che possono avere anche effetti collaterali sulla pelle e sui tessuti sani.
-
-La scelta della terapia adiuvante dipende dallo stadio del tumore, dalle caratteristiche del paziente e dalla disponibilità dei farmaci. Il medico valuta i benefici e i rischi di ogni opzione, e discute con il paziente il piano terapeutico più adatto al suo caso.
-
-#### La mia esperienza professionale come chirurgo plastico specializzato in tumori della pelle
-
-Sono il dottor Umberto Fama, chirurgo plastico con una lunga esperienza nel trattamento dei tumori della pelle, in particolare del melanoma. Mi sono formato presso l’Università di Roma, dove ho conseguito la laurea in Medicina e Chirurgia e la specializzazione in Chirurgia Plastica e Ricostruttiva. Ho approfondito le mie competenze in chirurgia oncologica presso il Centro di Riferimento Regionale per la Diagnosi e il Trattamento dei Tumori Cutanei
-dell’Ospedale Regina Elena di Roma, dove ho lavorato per diverso tempo anni come chirurgo.
-
-Attualmente esercito la mia attività presso i miei studi privati, dove offro ai miei pazienti una consulenza personalizzata e un trattamento di qualità, basato sull’utilizzo delle più moderne tecniche di chirurgia e di ricostruzione. Il mio obiettivo è garantire ai miei pazienti non solo la guarigione dal tumore, ma anche il miglior risultato possibile dal punto di vista estetico e funzionale.
-Se hai dei dubbi o delle domande sui tumori della pelle, o se vuoi prenotare una visita, non esitare a contattarmi. Sarò lieto di ascoltarti e di offrirti il mio supporto professionale.
-
-Grazie per aver letto il mio articolo, e ricorda: la prevenzione e la diagnosi precoce sono le armi più efficaci contro il melanoma e gli altri tumori della pelle. Proteggi la tua pelle dal sole, controlla regolarmente i tuoi nei e rivolgiti al tuo medico in caso di dubbi o cambiamenti. La tua salute e la tua bellezza dipendono anche da te.
+La prevenzione e la diagnosi precoce restano gli strumenti più efficaci: proteggere la pelle dal sole, controllare periodicamente i nei e rivolgersi al medico in caso di dubbi o cambiamenti.
 
 Articolo a cura del **Dott. Umberto Fama** Pubblicato il 14 febbraio 2024
 
@@ -104,18 +85,18 @@ Articoli correlati
 
 Chirurgia dermatologica ricostruttiva 27 marzo 2024
 
-### [Melanoma: come prevenirlo e curarlo](https://www.dottorfamaumberto.it/melanoma-come-prevenirlo-e-curarlo/)
+### [Melanoma: fattori di rischio, prevenzione e percorso di cura](https://www.dottorfamaumberto.it/melanoma-come-prevenirlo-e-curarlo/)
 
 di **Dott. Umberto Fama**
 
 Chirurgia dermatologica ricostruttiva 26 gennaio 2024
 
-### [Chirurgia di Mohs: una soluzione efficace per i tumori cutanei del volto](https://www.dottorfamaumberto.it/chirurgia-mohs-soluzione-tumori-cutanei-roma/)
+### [Chirurgia di Mohs: il controllo dei margini nei tumori cutanei del volto](https://www.dottorfamaumberto.it/chirurgia-mohs-soluzione-tumori-cutanei-roma/)
 
 di **Dott. Umberto Fama**
 
 Trattamenti laser 5 febbraio 2025
 
-### [Come eliminare i capillari e le macchie rosse dal viso con il laser KTP: la tecnologia rivoluzionaria che ti fa ringiovanire di 10 anni](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
+### [Capillari, couperose e macchie rosse del viso: come funziona il trattamento con laser KTP](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
 
 di **Dott. Umberto Fama**

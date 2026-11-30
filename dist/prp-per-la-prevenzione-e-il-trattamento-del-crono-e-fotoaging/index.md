@@ -132,7 +132,7 @@ Gli articoli del Dottore collegati a questo trattamento.
 
 Medicina rigenerativa 27 febbraio 2024
 
-### [La medicina rigenerativa: come il PRP e le cellule staminali possono ringiovanire il nostro corpo](https://www.dottorfamaumberto.it/medicina-rigenerativa-prp-cellule-staminali-ringiovanire-corpo/)
+### [Medicina rigenerativa in estetica: PRP, tessuto adiposo e cellule staminali](https://www.dottorfamaumberto.it/medicina-rigenerativa-prp-cellule-staminali-ringiovanire-corpo/)
 
 di **Dott. Umberto Fama**
 

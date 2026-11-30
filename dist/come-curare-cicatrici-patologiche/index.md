@@ -1,47 +1,45 @@
 ---
-title: "Come curare le cicatrici patologiche"
-description: "Il dott. Umberto Fama è un chirurgo plastico che vanta una lunga e consolidata esperienza nel trattamento delle cicatrici patologiche"
+title: "Le cicatrici patologiche e il loro trattamento"
+description: "Cicatrici cheloidee, ipertrofiche, atrofiche e retraenti: come si formano, quali disturbi possono dare e quali trattamenti medici, laser e chirurgici esistono."
 url: "https://www.dottorfamaumberto.it/come-curare-cicatrici-patologiche/"
 canonical: "https://www.dottorfamaumberto.it/come-curare-cicatrici-patologiche/"
 ---
 
 - [Home](https://www.dottorfamaumberto.it/)
 - [Blog](https://www.dottorfamaumberto.it/blog/)
-- Come curare le cicatrici patologiche: i consigli del Dott. Umberto Fama
+- Cicatrici patologiche: tipi, cause e possibili trattamenti
 
 [Trattamenti laser](https://www.dottorfamaumberto.it/blog/#laser)
 
-# Come curare le cicatrici patologiche: i consigli del Dott. Umberto Fama
+# Cicatrici patologiche: tipi, cause e possibili trattamenti
 
 di **Dott. Umberto Fama** 20 novembre 2024
 
 [Trattamento di cui si parla: Cicatrici, cheloidi, esiti acne](https://www.dottorfamaumberto.it/cicatrici-cheloidi-esiti-acne-roma-aprilia/)
 
-![Come curare le cicatrici patologiche: i consigli del Dott. Umberto Fama](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/chirurgia-del-melanoma.jpeg)
+![Cicatrici patologiche: tipi, cause e possibili trattamenti](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/chirurgia-del-melanoma.jpeg)
 
-Le cicatrici sono il risultato del processo di riparazione della pelle dopo una lesione, che può essere causata da un trauma, una ferita, un’ustione, un intervento chirurgico, un tatuaggio o un piercing. In genere, le cicatrici si formano quando il tessuto connettivo sostituisce quello danneggiato, ripristinando la continuità e la funzionalità della pelle. Tuttavia, a volte il processo di cicatrizzazione può andare incontro a delle anomalie, che portano alla formazione di cicatrici patologiche, ovvero cicatrici che presentano delle alterazioni morfologiche, estetiche o funzionali rispetto alla pelle normale.
+Le cicatrici sono il risultato del processo con cui la pelle ripara una lesione, causata ad esempio da un trauma, un’ustione, un intervento chirurgico o un piercing. In genere il tessuto connettivo sostituisce quello danneggiato e ripristina la continuità della pelle. A volte però il processo di cicatrizzazione è alterato e si formano cicatrici patologiche, che differiscono dalla pelle normale per aspetto, consistenza o funzione.
 
-Le cicatrici patologiche possono essere classificate in quattro tipi principali, in base alla loro forma, al loro colore, alla loro consistenza e alla loro estensione:
+## I principali tipi di cicatrici patologiche
 
-- **Cicatrici cheloidee:** sono cicatrici che si sviluppano in modo eccessivo e irregolare, superando i margini della lesione originaria e invadendo i tessuti circostanti. Sono spesse, lucide, di colore rosso scuro o violaceo e possono provocare prurito, dolore e limitazione dei movimenti. Si formano per una eccessiva produzione di collagene da parte dei fibroblasti, le cellule responsabili della sintesi del tessuto connettivo. Le cause di questa iperattività dei fibroblasti non sono ancora del tutto chiare, ma sembrano essere legate a fattori genetici, ormonali, infiammatori o meccanici. Le cicatrici cheloidee sono più frequenti nelle persone di colore, nei giovani e nelle zone del corpo come il torace, le spalle, le orecchie e il viso.
-- **Cicatrici ipertrofiche:** sono cicatrici che si presentano come rigonfiamenti rossi, duri e rilevati, ma che non oltrepassano i limiti della lesione originaria. Si formano per un aumento della quantità e della qualità del collagene prodotto dai fibroblasti, che non riescono a riassorbirlo in modo adeguato. Le cause di questa alterazione del metabolismo del collagene possono essere legate a fattori infiammatori, infettivi, meccanici o vascolari. Le cicatrici ipertrofiche sono più comuni nelle ferite che coinvolgono le articolazioni, come le ginocchia, i gomiti o le dita, e possono causare prurito, dolore e limitazione dei movimenti.
+- **Cicatrici cheloidee**: crescono oltre i margini della lesione originaria. Sono spesse, lucide, di colore rosso scuro o violaceo e possono dare prurito e dolore. Derivano da un’eccessiva produzione di collagene da parte dei fibroblasti, per cause non del tutto chiarite in cui intervengono fattori genetici, ormonali, infiammatori e meccanici. Sono più frequenti nei fototipi scuri, nei giovani e in sedi come torace, spalle, lobi delle orecchie e mandibola.
+- **Cicatrici ipertrofiche**: sono rilevate, rosse e dure, ma restano entro i limiti della lesione originaria e spesso migliorano spontaneamente nei mesi. Sono favorite da infiammazione, infezione e tensione sulla ferita e sono più comuni in prossimità delle articolazioni.
+- **Cicatrici atrofiche**: sono depresse rispetto alla pelle circostante, per una produzione insufficiente di collagene. Sono tipiche degli esiti di acne e varicella.
+- **Cicatrici retraenti**: si contraggono e tirano i tessuti vicini, fino a limitare il movimento. Sono frequenti dopo ustioni o ferite profonde, soprattutto in zone sottoposte a flessione ed estensione come collo, ascelle, mani e articolazioni.
 
-- **Cicatrici atrofiche:** sono cicatrici che si manifestano come depressioni o avvallamenti della pelle, dovuti a una scarsa produzione di collagene da parte dei fibroblasti, che non riescono a riempire adeguatamente lo spazio lasciato dalla lesione. Sono sottili, biancastre, flaccide e possono esporre a riaperture della ferita o a infezioni. Le cause di questa ridotta sintesi di collagene possono essere legate a fattori nutrizionali, ormonali, infettivi o farmacologici. Le cicatrici atrofiche sono tipiche delle lesioni da acne, da varicella o da herpes zoster.
-- **Cicatrici retraenti:** sono cicatrici che si caratterizzano per una contrazione e una retrazione della pelle, che determina una riduzione della superficie cutanea e una trazione sui tessuti sani circostanti. Sono dure, aderenti, di colore bianco o rosato e possono compromettere la funzionalità e la mobilità delle zone interessate. Si formano per una alterazione del rapporto tra collagene ed elastina, le due proteine che conferiscono alla pelle la sua resistenza e la sua elasticità. Le cause di questa alterazione possono essere legate a fattori meccanici, termici, infiammatori o vascolari. Le cicatrici retraenti sono frequenti nelle ustioni, nelle ferite profonde o nelle zone sottoposte a flessione o estensione, come il collo, le ascelle, le mani o le gambe.
+Le cicatrici patologiche possono rappresentare un problema estetico, ma anche funzionale e psicologico. Per questo è importante una valutazione specialistica, che definisca il tipo di cicatrice e il trattamento più adatto.
 
-Come si può intuire, le cicatrici patologiche possono rappresentare un problema non solo estetico, ma anche funzionale e psicologico, che può influire negativamente sulla qualità della vita delle persone che ne soffrono. Per questo motivo, è importante affidarsi a medici qualificati e con esperienza, che sappiano valutare il tipo e il grado di cicatrice e proporre il trattamento più adeguato e personalizzato.
+## Le possibili opzioni di trattamento
 
-Tra i vari trattamenti possibili per le cicatrici patologiche, ci sono:
+- **Trattamenti medici**: gel e lamine al silicone, terapia compressiva e, in casi selezionati, infiltrazioni di corticosteroidi, soprattutto per cicatrici ipertrofiche e cheloidi.
+- **Trattamenti fisioterapici**: massaggi, mobilizzazioni ed esercizi, utili soprattutto nelle cicatrici retraenti per migliorare l’elasticità dei tessuti e prevenire le aderenze.
+- **Trattamenti strumentali**: laser e altre tecnologie possono attenuare colore, spessore o irregolarità della superficie, in particolare nelle cicatrici ipertrofiche e atrofiche.
+- **Trattamenti chirurgici**: revisione della cicatrice, plastiche cutanee, innesti o lembi, indicati soprattutto nelle cicatrici retraenti o quando gli altri trattamenti non sono sufficienti. Nei cheloidi la sola asportazione espone a un rischio elevato di recidiva e va associata ad altre terapie.
 
-- **Il trattamento medico:** consiste nell’applicazione di creme, pomate, gel o cerotti a base di corticosteroidi, antinfiammatori, antibiotici, antistaminici o siliconi, che hanno lo scopo di ridurre l’infiammazione, il prurito, il dolore e il rigonfiamento della cicatrice, oltre a favorirne il riassorbimento e la ristrutturazione. Questo tipo di trattamento è indicato soprattutto per le cicatrici ipertrofiche o cheloidee, in fase precoce o lieve.
-- **Il trattamento fisioterapico:** consiste nell’esecuzione di esercizi, massaggi, mobilizzazioni o stretching, che hanno lo scopo di migliorare la circolazione,
+Spesso si ottiene il risultato migliore combinando più trattamenti. Una cicatrice non può essere cancellata: l’obiettivo è renderla meno evidente e migliorarne i sintomi e la funzione.
 
-l’ossigenazione, la nutrizione e la flessibilità dei tessuti cicatriziali, oltre a prevenire o correggere le aderenze, le retrazioni o le limitazioni funzionali. Questo tipo di trattamento è indicato soprattutto per le cicatrici retraenti o ipertrofiche, in fase tardiva o moderata.
-
-- **Il trattamento strumentale:** consiste nell’utilizzo di apparecchiature che emettono onde elettromagnetiche, come gli ultrasuoni, la tecarterapia, la radiofrequenza o il laser, che hanno lo scopo di stimolare il metabolismo, la rigenerazione e la rimodellazione dei tessuti cicatriziali, oltre a ridurne il volume, il colore e la consistenza. Questo tipo di trattamento è indicato soprattutto per le cicatrici ipertrofiche o atrofiche, in fase tardiva o severa.
-- **Il trattamento chirurgico:** consiste nell’asportazione della cicatrice patologica e nellasua sostituzione con una cicatrice normale, che viene ottenuta mediante suture, innesti, lembi o espansori cutanei. Questo tipo di trattamento è indicato soprattutto per le cicatrici retraenti, in fase tardiva o severa, quando gli altri trattamenti non sono efficaci o sufficienti.
-
-Il dott. Umberto Fama è un chirurgo plastico che vanta una lunga e consolidata esperienza nel trattamento delle cicatrici patologiche. Grazie alla sua competenza e alla sua professionalità, è in grado di offrire ai suoi pazienti una valutazione accurata e una soluzione personalizzata, utilizzando le tecniche più avanzate e i migliori strumenti disponibili. Il dott. Fama opera a Roma e nella città di Aprilia (LT), dove riceve su appuntamento e dove garantisce la massima qualità e sicurezza delle prestazioni. Se soffrite di cicatrici patologiche e volete migliorare il vostro aspetto e la vostra salute, non esitate a contattare il dott. Fama e a fissare una visita. Sarete seguiti con cura e professionalità.
+Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, si occupa della valutazione e del trattamento delle cicatrici patologiche nelle sedi di Roma e Aprilia.
 
 Articolo a cura del **Dott. Umberto Fama** Pubblicato il 20 novembre 2024
 
@@ -73,18 +71,18 @@ Articoli correlati
 
 Trattamenti laser 5 febbraio 2025
 
-### [Come eliminare i capillari e le macchie rosse dal viso con il laser KTP: la tecnologia rivoluzionaria che ti fa ringiovanire di 10 anni](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
+### [Capillari, couperose e macchie rosse del viso: come funziona il trattamento con laser KTP](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
 
 di **Dott. Umberto Fama**
 
 Trattamenti laser 22 gennaio 2025
 
-### [Come eliminare le cicatrici dell’acne con il laser Ultrapulse Lumenis®](https://www.dottorfamaumberto.it/come-eliminare-cicatrici-acne-laser-ultrapulse-lumenis/)
+### [Cicatrici da acne: indicazioni e trattamento con il laser CO₂ Ultrapulse Lumenis®](https://www.dottorfamaumberto.it/come-eliminare-cicatrici-acne-laser-ultrapulse-lumenis/)
 
 di **Dott. Umberto Fama**
 
 Trattamenti laser 8 gennaio 2025
 
-### [Come eliminare le imperfezioni della pelle con i laser chirurgici](https://www.dottorfamaumberto.it/come-eliminare-imperfezioni-pelle-laser-chirurgici/)
+### [Neoformazioni cutanee benigne: rimozione mirata con i laser chirurgici](https://www.dottorfamaumberto.it/come-eliminare-imperfezioni-pelle-laser-chirurgici/)
 
 di **Dott. Umberto Fama**

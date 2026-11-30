@@ -1,93 +1,61 @@
 ---
-title: "Fraxel: il laser per la pelle"
-description: "Il laser fraxel agisce sulla pelle danneggiata con microscopici raggi laser che penetrano nella pelle in profondità: contattaci ora!"
+title: "Fraxel: il laser frazionato non ablativo"
+description: "Dalla storia dei laser in dermatologia alla fototermolisi frazionata: come agisce il laser Fraxel, per quali problemi della pelle è indicato e quali sono i limiti."
 url: "https://www.dottorfamaumberto.it/fraxel-laser-cura-pelle/"
 canonical: "https://www.dottorfamaumberto.it/fraxel-laser-cura-pelle/"
 ---
 
 - [Home](https://www.dottorfamaumberto.it/)
 - [Blog](https://www.dottorfamaumberto.it/blog/)
-- Fraxel: il laser che ha rivoluzionato la cura della pelle
+- Fraxel e fototermolisi frazionata: come funziona, indicazioni e limiti
 
 [Trattamenti laser](https://www.dottorfamaumberto.it/blog/#laser)
 
-# Fraxel: il laser che ha rivoluzionato la cura della pelle
+# Fraxel e fototermolisi frazionata: come funziona, indicazioni e limiti
 
 di **Dott. Umberto Fama** 24 luglio 2024
 
 [Trattamento di cui si parla: Laser frazionato](https://www.dottorfamaumberto.it/laser-frazionato-roma-aprilia/)
 
-![Fraxel: il laser che ha rivoluzionato la cura della pelle](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_237440403-scaled.jpeg)
+![Fraxel e fototermolisi frazionata: come funziona, indicazioni e limiti](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_237440403-scaled.jpeg)
 
-La luce laser è una delle più grandi scoperte scientifiche del XX secolo, con applicazioni in vari campi della scienza, della tecnologia e della medicina. In particolare, il laser ha permesso di realizzare importanti progressi nella chirurgia dermatologica e nella medicina estetica, offrendo soluzioni efficaci e sicure per il trattamento di diverse problematiche cutanee, come le rughe, le macchie, le cicatrici, l’invecchiamento e il rilassamento cutaneo.
+Il laser è una delle innovazioni scientifiche più rilevanti del Novecento e ha trovato numerose applicazioni in medicina. In dermatologia e in medicina estetica viene utilizzato per trattare, tra l’altro, rughe, discromie, cicatrici e alcuni segni dell’invecchiamento cutaneo.
 
-In questo articolo ripercorreremo brevemente la storia dei laser chirurgici, dal loro primo utilizzo negli anni ’60 fino all’avvento della tecnologia fraxel, che ha rappresentato una vera e propria svolta nel campo del ringiovanimento e del rinnovamento cutaneo.
+## Breve storia dei laser in medicina
 
-**La storia dei laser chirurgici**
+Il termine laser è l’acronimo di Light Amplification by Stimulated Emission of Radiation. Il laser produce un fascio di luce coerente, cioè con la stessa lunghezza d’onda, fase e direzione, che consente di concentrare l’energia con grande precisione.
 
-Il termine laser è l’acronimo di Light Amplification by Stimulated Emission of Radiation, ovvero amplificazione della luce mediante emissione stimolata di radiazione. Si tratta di un dispositivo che produce un fascio di luce coerente, ovvero con le stesse caratteristiche di lunghezza d’onda, fase e direzione. La coerenza della luce laser le conferisce una grande potenza e precisione, che la rende adatta a diverse applicazioni.
+Le basi teoriche dell’emissione stimolata risalgono ad Albert Einstein (1917), mentre il primo laser funzionante, a rubino, fu realizzato da Theodore Maiman nel 1960. Nei primi anni Sessanta il laser fu impiegato in oftalmologia per la fotocoagulazione della retina e si diffuse poi in molte altre specialità, tra cui la dermatologia.
 
-Le basi teoriche del laser furono formulate da Albert Einstein nel 1917, ma il primo laser funzionante fu realizzato solo nel 1960 da Theodore Maiman, che utilizzò un cristallo di rubino come mezzo attivo. Da allora, si sono sviluppati diversi tipi di laser, sfruttando vari materiali e lunghezze d’onda, a seconda delle finalità e delle modalità di utilizzo.
+I primi laser dermatologici erano ablativi: rimuovevano l’epidermide e parte del derma sull’intera superficie trattata, con risultati apprezzabili ma tempi di guarigione lunghi e un rischio non trascurabile di complicanze. Negli anni Novanta si diffusero i laser non ablativi, meglio tollerati ma generalmente meno efficaci.
 
-Nel campo medico, il primo impiego del laser avvenne nel 1962, quando il fisico americano Charles J. Campbell lo usò per saldare la retina di un paziente affetto da retinopatia diabetica. Da quel momento, il laser si diffuse rapidamente nella chirurgia oculare, ma anche in altre specialità chirurgiche, come la neurochirurgia, la cardiochirurgia, la ginecologia, l’otorinolaringoiatria e la dermatologia.
+## La fototermolisi frazionata
 
-In dermatologia, il laser si dimostrò particolarmente utile per il trattamento di lesioni cutanee benigne o maligne, come i nevi, i cheratosi, i condilomi, i carcinomi e i melanomi. Il laser permetteva infatti di asportare il tessuto patologico con una minima invasività e una maggiore precisione, riducendo il rischio di sanguinamento, infezione e cicatrizzazione.
+A metà degli anni Duemila è stata introdotta la fototermolisi frazionata, di cui Fraxel è stato il primo sistema commerciale. Il laser crea nella pelle colonne microscopiche di danno termico controllato, separate da aree di tessuto integro. Trattando solo una frazione della superficie per seduta, favorisce una guarigione più rapida rispetto ai laser ablativi tradizionali e stimola il rimodellamento del collagene. Nella versione non ablativa l’epidermide resta integra.
 
-Tuttavia, i primi laser utilizzati in dermatologia erano laser ablativi, ovvero che rimuovevano completamente lo strato superficiale della pelle (epidermide) e parte di quello profondo (derma), causando una notevole aggressione cutanea e richiedendo tempi di guarigione e di recupero piuttosto lunghi. Inoltre, questi laser non erano in grado di agire selettivamente sulle alterazioni cutanee, ma colpivano indistintamente tutto il tessuto irradiato, con il rischio di danneggiare anche le zone sane.
+## Indicazioni
 
-**La tecnologia fraxel**
+Dopo valutazione medica, il laser frazionato non ablativo può essere indicato per:
 
-Per superare i limiti dei laser ablativi, negli anni ’90 si svilupparono i laser non ablativi, che agivano solo sul derma, stimolando la produzione di collagene ed elastina, le proteine responsabili dell’elasticità e della tonicità della pelle. Questi laser erano meno traumatici e più sicuri, ma anche meno efficaci e richiedevano più sedute per ottenere dei risultati apprezzabili.
+- rughe sottili e irregolarità della grana della pelle;
+- macchie solari e alcune iperpigmentazioni;
+- melasma, con cautela e in casi selezionati, per il rischio di peggioramento;
+- cicatrici da acne, da varicella o chirurgiche;
+- smagliature;
+- segni del fotoinvecchiamento di viso, collo, décolleté e mani;
+- pori dilatati.
 
-La vera rivoluzione arrivò all’inizio degli anni 2000, con l’introduzione della tecnologia fraxel, brevettata dalla Solta Medical. Il laser fraxel è un laser frazionale non ablativo, che combina i vantaggi dei laser ablativi e non ablativi, offrendo un trattamento efficace, sicuro e confortevole per il paziente.
+## Svolgimento, risultati e limiti
 
-Il laser fraxel agisce sulla pelle danneggiata con microscopici raggi laser che penetrano nella pelle in profondità, creando delle micro-colonne di attività termica (MTZ). Queste micro-colonne trattano solo una frazione di tessuto alla volta, lasciando intatto il tessuto circostante, in modo da favorire una rapida guarigione. In questo modo, il laser fraxel stimola il naturale processo di rigenerazione della pelle, che sostituisce le cellule vecchie e danneggiate con una pelle nuova, fresca e luminosa.
+Il trattamento si esegue in ambulatorio, dopo l’applicazione di una crema anestetica e con raffreddamento della pelle. Nei giorni successivi sono comuni arrossamento e gonfiore, in genere di breve durata. Di solito sono necessarie più sedute; il miglioramento è graduale e prosegue per alcuni mesi.
 
-**Le indicazioni e i vantaggi del laser fraxel**
+Come ogni procedura laser, può comportare effetti indesiderati, come alterazioni temporanee o, più raramente, persistenti della pigmentazione, soprattutto nei fototipi scuri e in caso di esposizione al sole. I risultati dipendono dal problema da trattare e dalla risposta individuale; il trattamento non sostituisce la chirurgia nei casi di rilassamento cutaneo marcato.
 
-Il laser fraxel è indicato per il trattamento di diverse problematiche cutanee, sia estetiche che funzionali, come:
+## La valutazione del medico
 
-- Rughe e linee di espressione
-- Macchie solari e dovute all’età
+La scelta del laser e dei parametri richiede la conoscenza della fisica dei laser e della patologia cutanea. Prima del trattamento è opportuna una visita, per valutare indicazioni, controindicazioni e aspettative.
 
-- Melasma e iperpigmentazione
-- Cicatrici da acne, da varicella o da interventi chirurgici
-
-- Smagliature
-- Porri e verruche
-
-- Lentiggini ed efelidi
-- Invecchiamento e rilassamento cutaneo
-
-- Pori dilatati e texture cutanea irregolare
-- Cheratosi attinica e seborroica
-
-Il laser fraxel offre numerosi vantaggi rispetto ad altri trattamenti laser o non laser, tra cui:
-
-- Risultati visibili e duraturi, già dopo una o poche sedute
-- Miglioramento progressivo e naturale dell’aspetto della pelle, fino a 6 mesi dopo il trattamento
-
-- Trattamento personalizzabile in base alle esigenze e alle aspettative del paziente
-- Trattamento sicuro e affidabile, autorizzato dalla FDA e supportato da studi clinici
-
-- Trattamento confortevole e poco doloroso, grazie all’uso di anestesia locale e di aria fredda
-- Trattamento poco invasivo e con una minima aggressione cutanea, grazie alla tecnologia frazionale
-
-- Trattamento adatto a tutti i tipi di pelle e a tutte le zone del corpo, anche quelle più sensibili come il collo, il décolleté e le mani
-- Trattamento compatibile con altre tecniche di medicina estetica, come il botulino, i filler, la mesoterapia e la biostimolazione
-
-- Recupero rapido e semplice, con una lieve rossore e gonfiore che scompaiono entro poche ore o giorni
-- Assenza di effetti collaterali gravi o permanenti, come ipo o iperpigmentazione, cicatrici, infezioni o ustioni
-
-**L’importanza di affidarsi a medici qualificati ed esperti**
-
-Come per qualsiasi trattamento medico-estetico, anche per il laser fraxel è fondamentale affidarsi a medici qualificati ed esperti, che sappiano valutare le condizioni della pelle, le aspettative e le esigenze del paziente, e che sappiano impostare il trattamento in modo adeguato e sicuro, seguendo le corrette modalità di preparazione, esecuzione e post-trattamento.
-
-Il laser fraxel è una tecnologia sofisticata e potente, che richiede una conoscenza approfondita della fisica del laser, della fisiologia e della patologia cutanea, e delle tecniche di trattamento. Solo un medico competente e aggiornato può garantire i migliori risultati possibili, evitando complicazioni o insoddisfazioni.
-
-Per questo motivo, prima di sottoporsi al trattamento fraxel, è consigliabile informarsi bene sul curriculum e sulle referenze del medico che lo esegue, verificare che utilizzi un laser fraxel originale e certificato, e richiedere una consulenza preliminare per chiarire dubbi e domande.
-
-Il laser fraxel è una delle più avanzate e innovative soluzioni per il ringiovanimento e il rinnovamento cutaneo, in grado di migliorare l’aspetto e la qualità della pelle, con un trattamento sicuro, confortevole e personalizzato. Se vuoi scoprire di più su questa tecnologia e sui suoi benefici, contattami per una visita gratuita e senza impegno. Sono il dott Umberto Fama, chirurgo plastico e specialista in laser fraxel, e ti aspetto nei miei studi, a Roma ed Aprilia, in provincia di Latina. Insieme valuteremo la soluzione più adatta alle tue esigenze e ai tuoi desideri, per regalarti una pelle più giovane, sana e bella. Ti aspetto!
+Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, utilizza il laser frazionato nelle sedi di Roma e Aprilia, dopo una valutazione del singolo caso.
 
 Articolo a cura del **Dott. Umberto Fama** Pubblicato il 24 luglio 2024
 
@@ -119,18 +87,18 @@ Articoli correlati
 
 Trattamenti laser 5 febbraio 2025
 
-### [Come eliminare i capillari e le macchie rosse dal viso con il laser KTP: la tecnologia rivoluzionaria che ti fa ringiovanire di 10 anni](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
+### [Capillari, couperose e macchie rosse del viso: come funziona il trattamento con laser KTP](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
 
 di **Dott. Umberto Fama**
 
 Trattamenti laser 22 gennaio 2025
 
-### [Come eliminare le cicatrici dell’acne con il laser Ultrapulse Lumenis®](https://www.dottorfamaumberto.it/come-eliminare-cicatrici-acne-laser-ultrapulse-lumenis/)
+### [Cicatrici da acne: indicazioni e trattamento con il laser CO₂ Ultrapulse Lumenis®](https://www.dottorfamaumberto.it/come-eliminare-cicatrici-acne-laser-ultrapulse-lumenis/)
 
 di **Dott. Umberto Fama**
 
 Trattamenti laser 8 gennaio 2025
 
-### [Come eliminare le imperfezioni della pelle con i laser chirurgici](https://www.dottorfamaumberto.it/come-eliminare-imperfezioni-pelle-laser-chirurgici/)
+### [Neoformazioni cutanee benigne: rimozione mirata con i laser chirurgici](https://www.dottorfamaumberto.it/come-eliminare-imperfezioni-pelle-laser-chirurgici/)
 
 di **Dott. Umberto Fama**

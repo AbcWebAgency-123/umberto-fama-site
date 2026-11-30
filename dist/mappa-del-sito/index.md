@@ -100,29 +100,29 @@ Mappa del sito
 
 ## [Blog](https://www.dottorfamaumberto.it/blog/)
 
-- [Come eliminare i capillari e le macchie rosse dal viso con il laser KTP: la tecnologia rivoluzionaria che ti fa ringiovanire di 10 anni](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/) 5 febbraio 2025
-- [Come eliminare le cicatrici dell’acne con il laser Ultrapulse Lumenis®](https://www.dottorfamaumberto.it/come-eliminare-cicatrici-acne-laser-ultrapulse-lumenis/) 22 gennaio 2025
-- [Come eliminare le imperfezioni della pelle con i laser chirurgici](https://www.dottorfamaumberto.it/come-eliminare-imperfezioni-pelle-laser-chirurgici/) 8 gennaio 2025
-- [Come prendersi cura del seno dopo la mastoplastica additiva: consigli e precauzioni](https://www.dottorfamaumberto.it/come-prendersi-cura-del-seno-dopo-mastoplastica-additiva/) 18 dicembre 2024
-- [Brachioplastica: come rimodellare le braccia dopo un dimagrimento importante](https://www.dottorfamaumberto.it/brachioplastica-rimodellare-braccia-dopo-dimagrimento/) 11 dicembre 2024
-- [Come curare le cicatrici patologiche: i consigli del Dott. Umberto Fama](https://www.dottorfamaumberto.it/come-curare-cicatrici-patologiche/) 20 novembre 2024
-- [Come avere una pelle perfetta con il laser erbium ablativo](https://www.dottorfamaumberto.it/come-avere-pelle-perfetta-laser-erbium-ablativo/) 6 novembre 2024
-- [Come prevenire e curare la contrattura capsulare dopo una mastoplastica additiva](https://www.dottorfamaumberto.it/prevenire-curare-contrattura-capsulare-dopo-mastoplastica-additiva/) 4 settembre 2024
-- [Dismorfofobia: quando il corpo diventa un’ossessione](https://www.dottorfamaumberto.it/dismorfofobia-corpo-ossessione/) 7 agosto 2024
-- [Fraxel: il laser che ha rivoluzionato la cura della pelle](https://www.dottorfamaumberto.it/fraxel-laser-cura-pelle/) 24 luglio 2024
-- [Equilibrio e armonia: i principi fondamentali della chirurgia e della medicina estetica](https://www.dottorfamaumberto.it/equilibrio-armonia-principi-chirurgia-medicina-estetica/) 10 luglio 2024
-- [Come scegliere il centro giusto per il trattamento PRP per la calvizie](https://www.dottorfamaumberto.it/come-scegliere-centro-giusto-trattamento-prp-calvizie/) 22 giugno 2024
-- [Come ringiovanire lo sguardo senza bisturi: il laser resurfacing della palpebra inferiore](https://www.dottorfamaumberto.it/ringiovanire-sguardo-senza-bisturi-il-laser-resurfacing-palpebra-inferiore/) 5 giugno 2024
-- [Gaspare Tagliacozzi: il genio italiano della chirurgia plastica e le prospettive future della sua disciplina](https://www.dottorfamaumberto.it/gaspare-tagliacozzi-il-genio-italiano-della-chirurgia-plastica-e-le-prospettive-future-della-sua-disciplina/) 22 maggio 2024
-- [Onde d’urto: la soluzione definitiva per eliminare la cellulite](https://www.dottorfamaumberto.it/onde-durto-soluzione-eliminare-cellulite/) 24 aprile 2024
-- [Profhilo®: il trattamento rivoluzionario per ringiovanire il viso in modo naturale e duraturo](https://www.dottorfamaumberto.it/profhilo-ringiovanire-viso-naturale-duraturo/) 10 aprile 2024
-- [Melanoma: come prevenirlo e curarlo](https://www.dottorfamaumberto.it/melanoma-come-prevenirlo-e-curarlo/) 27 marzo 2024
-- [Luce pulsata o laser: quale scegliere per la tua bellezza?](https://www.dottorfamaumberto.it/luce-pulsata-laser-quale-scegliere-per-bellezza/) 14 marzo 2024
-- [La medicina rigenerativa: come il PRP e le cellule staminali possono ringiovanire il nostro corpo](https://www.dottorfamaumberto.it/medicina-rigenerativa-prp-cellule-staminali-ringiovanire-corpo/) 27 febbraio 2024
-- [Melanoma: come riconoscerlo e curarlo in tempo](https://www.dottorfamaumberto.it/melanoma-riconoscerlo-curarlo-in-tempo/) 14 febbraio 2024
-- [Chirurgia di Mohs: una soluzione efficace per i tumori cutanei del volto](https://www.dottorfamaumberto.it/chirurgia-mohs-soluzione-tumori-cutanei-roma/) 26 gennaio 2024
-- [Come proteggere il seno dalle protesi: tutto quello che devi sapere sul BIA-ALCL](https://www.dottorfamaumberto.it/come-proteggere-seno-dalle-protesi-bia-alcl/) 26 gennaio 2024
-- [La fosfatidilcolina: un alleato naturale contro la cellulite e il grasso localizzato](https://www.dottorfamaumberto.it/fosfatidilcolina-alleato-naturale-contro-cellulite-grasso-localizzato/) 26 gennaio 2024
-- [Luce pulsata ad alta intensità: una soluzione efficace per l’acne rosacea](https://www.dottorfamaumberto.it/luce-pulsata-alta-intensita-soluzione-per-acne-rosacea/) 26 gennaio 2024
-- [Trattamento contro l’iperidrosi: cos’è e come si cura con la tossina botulinica](https://www.dottorfamaumberto.it/trattamento-iperidrosi-roma-cura-tossina-botulinica/) 26 gennaio 2024
-- [Trattamento PRP: una soluzione innovativa per l’alopecia](https://www.dottorfamaumberto.it/trattamento-prp-roma-soluzione-alopecia/) 26 gennaio 2024
+- [Capillari, couperose e macchie rosse del viso: come funziona il trattamento con laser KTP](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/) 5 febbraio 2025
+- [Cicatrici da acne: indicazioni e trattamento con il laser CO₂ Ultrapulse Lumenis®](https://www.dottorfamaumberto.it/come-eliminare-cicatrici-acne-laser-ultrapulse-lumenis/) 22 gennaio 2025
+- [Neoformazioni cutanee benigne: rimozione mirata con i laser chirurgici](https://www.dottorfamaumberto.it/come-eliminare-imperfezioni-pelle-laser-chirurgici/) 8 gennaio 2025
+- [Dopo la mastoplastica additiva: indicazioni per il decorso post-operatorio](https://www.dottorfamaumberto.it/come-prendersi-cura-del-seno-dopo-mastoplastica-additiva/) 18 dicembre 2024
+- [Brachioplastica dopo un importante dimagrimento: indicazioni, intervento e decorso](https://www.dottorfamaumberto.it/brachioplastica-rimodellare-braccia-dopo-dimagrimento/) 11 dicembre 2024
+- [Cicatrici patologiche: tipi, cause e possibili trattamenti](https://www.dottorfamaumberto.it/come-curare-cicatrici-patologiche/) 20 novembre 2024
+- [Il laser Erbium ablativo: come agisce, indicazioni e decorso](https://www.dottorfamaumberto.it/come-avere-pelle-perfetta-laser-erbium-ablativo/) 6 novembre 2024
+- [Contrattura capsulare dopo mastoplastica additiva: sintomi, prevenzione e trattamento](https://www.dottorfamaumberto.it/prevenire-curare-contrattura-capsulare-dopo-mastoplastica-additiva/) 4 settembre 2024
+- [Dismorfofobia: quando la preoccupazione per il proprio aspetto diventa un disturbo](https://www.dottorfamaumberto.it/dismorfofobia-corpo-ossessione/) 7 agosto 2024
+- [Fraxel e fototermolisi frazionata: come funziona, indicazioni e limiti](https://www.dottorfamaumberto.it/fraxel-laser-cura-pelle/) 24 luglio 2024
+- [Equilibrio e armonia: i principi della chirurgia e della medicina estetica](https://www.dottorfamaumberto.it/equilibrio-armonia-principi-chirurgia-medicina-estetica/) 10 luglio 2024
+- [PRP nella calvizie androgenetica: come funziona e quali requisiti verificare](https://www.dottorfamaumberto.it/come-scegliere-centro-giusto-trattamento-prp-calvizie/) 22 giugno 2024
+- [Laser resurfacing della palpebra inferiore: indicazioni, limiti e differenze con la blefaroplastica](https://www.dottorfamaumberto.it/ringiovanire-sguardo-senza-bisturi-il-laser-resurfacing-palpebra-inferiore/) 5 giugno 2024
+- [Gaspare Tagliacozzi e la chirurgia plastica: dalle origini alle tecnologie di oggi](https://www.dottorfamaumberto.it/gaspare-tagliacozzi-il-genio-italiano-della-chirurgia-plastica-e-le-prospettive-future-della-sua-disciplina/) 22 maggio 2024
+- [Onde d’urto e cellulite: come agiscono, indicazioni e limiti](https://www.dottorfamaumberto.it/onde-durto-soluzione-eliminare-cellulite/) 24 aprile 2024
+- [Profhilo® e bioristrutturazione cutanea: come agisce, indicazioni e limiti](https://www.dottorfamaumberto.it/profhilo-ringiovanire-viso-naturale-duraturo/) 10 aprile 2024
+- [Melanoma: fattori di rischio, prevenzione e percorso di cura](https://www.dottorfamaumberto.it/melanoma-come-prevenirlo-e-curarlo/) 27 marzo 2024
+- [Luce pulsata o laser: differenze, indicazioni e criteri di scelta](https://www.dottorfamaumberto.it/luce-pulsata-laser-quale-scegliere-per-bellezza/) 14 marzo 2024
+- [Medicina rigenerativa in estetica: PRP, tessuto adiposo e cellule staminali](https://www.dottorfamaumberto.it/medicina-rigenerativa-prp-cellule-staminali-ringiovanire-corpo/) 27 febbraio 2024
+- [Melanoma: riconoscere i segni sospetti e il ruolo della chirurgia](https://www.dottorfamaumberto.it/melanoma-riconoscerlo-curarlo-in-tempo/) 14 febbraio 2024
+- [Chirurgia di Mohs: il controllo dei margini nei tumori cutanei del volto](https://www.dottorfamaumberto.it/chirurgia-mohs-soluzione-tumori-cutanei-roma/) 26 gennaio 2024
+- [BIA-ALCL e protesi mammarie: che cosa sapere e quali controlli eseguire](https://www.dottorfamaumberto.it/come-proteggere-seno-dalle-protesi-bia-alcl/) 26 gennaio 2024
+- [Fosfatidilcolina e adiposità localizzate: come agisce, indicazioni e limiti](https://www.dottorfamaumberto.it/fosfatidilcolina-alleato-naturale-contro-cellulite-grasso-localizzato/) 26 gennaio 2024
+- [Rosacea e luce pulsata ad alta intensità: quando può essere indicata](https://www.dottorfamaumberto.it/luce-pulsata-alta-intensita-soluzione-per-acne-rosacea/) 26 gennaio 2024
+- [Iperidrosi: cause, opzioni di cura e trattamento con tossina botulinica](https://www.dottorfamaumberto.it/trattamento-iperidrosi-roma-cura-tossina-botulinica/) 26 gennaio 2024
+- [PRP e alopecia: per quali forme può essere indicato, risultati e limiti](https://www.dottorfamaumberto.it/trattamento-prp-roma-soluzione-alopecia/) 26 gennaio 2024
