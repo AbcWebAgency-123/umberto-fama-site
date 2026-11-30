@@ -8,7 +8,7 @@ declare(strict_types=1);
 date_default_timezone_set('Europe/Rome');
 
 /* ---- Configurazione ---- */
-const DESTINATARIO = 'umbertofama65@gmail.com';        // dove arrivano le richieste
+const DESTINATARIO = 'segreteria@dottorfamaumberto.it';        // dove arrivano le richieste
 const MITTENTE     = 'noreply@dottorfamaumberto.it';    // casella del dominio ospitato su Aruba
 const NOME_SITO    = 'Sito Dott. Umberto Fama';
 const PAGINA_OK    = '/grazie/';

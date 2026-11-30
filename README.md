@@ -62,7 +62,7 @@ Non serve nessuna build: `dist/` va caricata così com'è tramite il workflow `.
   `recensioni/index.md`. Se qualcosa cambia, il workflow fa il commit e pubblica con il deploy.
   `static/js/site.js` legge comunque il JSON, per le pagine rimaste in cache nel browser.
 - **Modulo contatti**: `dist/invia.php` riceve il modulo della pagina Contatti e lo invia con `mail()` a
-  `umbertofama65@gmail.com`, con mittente `noreply@dottorfamaumberto.it` e risposta diretta al paziente (Reply-To).
+  `segreteria@dottorfamaumberto.it`, con mittente `noreply@dottorfamaumberto.it` e risposta diretta al paziente (Reply-To).
   Indirizzi e limite anti-spam (5 invii/ora per IP, più un campo trappola `sito_web`) si cambiano in cima al file.
 - **Immagini del vecchio WordPress** (`/wp-content/uploads/...`): la cartella viene caricata a parte sul server;
   il deploy non la tocca.

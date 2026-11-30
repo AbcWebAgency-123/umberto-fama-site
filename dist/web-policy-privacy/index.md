@@ -68,4 +68,4 @@ Se carica una mappa o un video, i dati di navigazione sono ricevuti da Google, c
 
 ## Aggiornamenti e recapiti
 
-Questa Cookie policy fa parte delle informative del Dott. Umberto Fama. Per richieste relative alla privacy: [umbertofama65@gmail.com](mailto:umbertofama65@gmail.com), telefono [320 5676353](tel:+393205676353). Ultimo aggiornamento: 27 ottobre 2026.
+Questa Cookie policy fa parte delle informative del Dott. Umberto Fama. Per richieste relative alla privacy: [segreteria@dottorfamaumberto.it](mailto:segreteria@dottorfamaumberto.it), telefono [320 5676353](tel:+393205676353). Ultimo aggiornamento: 27 ottobre 2026.

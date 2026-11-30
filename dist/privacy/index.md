@@ -20,7 +20,7 @@ Questa informativa spiega come vengono trattati i dati personali di chi visita i
 
 Il titolare del trattamento è il Dott. Umberto Fama, medico specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, con sede in Via Dell’Origano 4, 00157 Roma (RM), P. IVA 10274351005.
 
-Recapiti, utilizzabili anche per ogni richiesta relativa alla privacy: telefono [320 5676353](tel:+393205676353), e-mail [umbertofama65@gmail.com](mailto:umbertofama65@gmail.com).
+Recapiti, utilizzabili anche per ogni richiesta relativa alla privacy: telefono [320 5676353](tel:+393205676353), e-mail [segreteria@dottorfamaumberto.it](mailto:segreteria@dottorfamaumberto.it).
 
 ## 2. Dati trattati
 
@@ -78,7 +78,7 @@ Il titolare adotta misure tecniche e organizzative adeguate al rischio. Il sito 
 
 Lei può chiedere in qualsiasi momento l’accesso ai Suoi dati, la rettifica, la cancellazione, la limitazione del trattamento, la portabilità dei dati e opporsi al trattamento basato sul legittimo interesse (artt. 15–22 GDPR), nei limiti e alle condizioni previste. Se il trattamento si basa sul consenso, può revocarlo in qualsiasi momento senza pregiudicare la liceità del trattamento effettuato prima della revoca; per i cookie può farlo da «Preferenze cookie» in fondo a ogni pagina.
 
-Per esercitare i diritti può scrivere a [umbertofama65@gmail.com](mailto:umbertofama65@gmail.com) o telefonare al [320 5676353](tel:+393205676353). Ha inoltre diritto di proporre reclamo al Garante per la protezione dei dati personali ([www.garanteprivacy.it](https://www.garanteprivacy.it)).
+Per esercitare i diritti può scrivere a [segreteria@dottorfamaumberto.it](mailto:segreteria@dottorfamaumberto.it) o telefonare al [320 5676353](tel:+393205676353). Ha inoltre diritto di proporre reclamo al Garante per la protezione dei dati personali ([www.garanteprivacy.it](https://www.garanteprivacy.it)).
 
 Non vengono effettuati processi decisionali automatizzati né profilazione.
 
