@@ -43,6 +43,10 @@ Non serve nessuna build: `dist/` va caricata così com'è tramite il workflow `.
   `tools/applica-meta-trattamenti.py` gestisce title e meta description delle pagine trattamento.
 - **Blog in home**: la sezione «Dal blog» mostra i 3 articoli più recenti per data di pubblicazione (il primo grande,
   con l'estratto). Dopo aver aggiunto un articolo alla pagina Blog: `python3 tools/home-blog.py`.
+- **Schede «Dal blog» nelle pagine** (sezioni `blog-rel`): `tools/correlati-schede.py` ricostruisce le schede dalla
+  pagina Blog (con estratto, dalla più recente, senza la categoria se è la stessa per tutte) e imposta la griglia in
+  base al numero di articoli (classi `rel-n1`…`rel-n5`). Da rilanciare dopo `tools/correlati-trattamenti.py` o dopo
+  aver cambiato titoli ed estratti degli articoli.
 - **Collegamenti interni del blog**: `tools/collega-blog.py` inserisce nei testi di `tools/blog-revisione/` i link
   contestuali verso le pagine trattamento e gli articoli affini (prima occorrenza della frase indicata);
   `tools/correlati-trattamenti.py` aggiunge le schede degli articoli nella sezione «Per approfondire» delle pagine
