@@ -41,6 +41,8 @@ Non serve nessuna build: `dist/` va caricata così com'è tramite il workflow `.
   il «tu». `tools/forma-lei.py` contiene tutte le sostituzioni delle etichette (pulsanti, barra mobile, ricerca, menu,
   banner dei cookie: «Rifiuto · Accetto tutti · Preferenze») ed è rilanciabile dopo qualunque script che rigeneri pagine.
   `tools/applica-meta-trattamenti.py` gestisce title e meta description delle pagine trattamento.
+- **Blog in home**: la sezione «Dal blog» mostra i 3 articoli più recenti per data di pubblicazione (il primo grande,
+  con l'estratto). Dopo aver aggiunto un articolo alla pagina Blog: `python3 tools/home-blog.py`.
 - **Collegamenti interni del blog**: `tools/collega-blog.py` inserisce nei testi di `tools/blog-revisione/` i link
   contestuali verso le pagine trattamento e gli articoli affini (prima occorrenza della frase indicata);
   `tools/correlati-trattamenti.py` aggiunge le schede degli articoli nella sezione «Per approfondire» delle pagine

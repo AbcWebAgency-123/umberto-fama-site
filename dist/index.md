@@ -270,23 +270,23 @@ Approfondimenti su indicazioni, tempi e limiti dei trattamenti, spiegati con chi
 
 Il blog del Dott. Umberto Fama Chirurgia plastica · Medicina estetica · Laser 27 articoli
 
+Chirurgia dermatologica ricostruttiva 12 novembre 2026
+
+### [Carcinoma basocellulare metatipico: una revisione clinica su 240 pazienti](https://www.dottorfamaumberto.it/carcinoma-basocellulare-metatipico-revisione-clinica/)
+
+Sintesi della revisione clinica pubblicata nel 2008 sul Journal of Experimental & Clinical Cancer Research: 240 pazienti, sedi più colpite, recidive e ruolo dell’esame istologico.
+
+di **Dott. Umberto Fama**
+
 Trattamenti laser 5 febbraio 2025
 
 ### [Capillari, couperose e macchie rosse del viso: come funziona il trattamento con laser KTP](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
-
-Capillari evidenti, couperose, angiomi e alcune manifestazioni vascolari della rosacea possono essere trattati in modo mirato con il laser KTP, previa valutazione specialistica.
 
 di **Dott. Umberto Fama**
 
 Trattamenti laser 22 gennaio 2025
 
 ### [Cicatrici da acne: indicazioni e trattamento con il laser CO₂ Ultrapulse Lumenis®](https://www.dottorfamaumberto.it/come-eliminare-cicatrici-acne-laser-ultrapulse-lumenis/)
-
-di **Dott. Umberto Fama**
-
-Trattamenti laser 8 gennaio 2025
-
-### [Neoformazioni cutanee benigne: rimozione mirata con i laser chirurgici](https://www.dottorfamaumberto.it/come-eliminare-imperfezioni-pelle-laser-chirurgici/)
 
 di **Dott. Umberto Fama**
 
