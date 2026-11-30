@@ -1051,3 +1051,6 @@ h1,h2,h3,h4,.faq summary{hyphens:auto;-webkit-hyphens:auto}
 .prose th,.prose td{padding:10px 12px;border:1px solid var(--line);text-align:left;vertical-align:top}
 .prose thead th{background:#eef5f1;font-weight:600}
 .prose tbody th{font-weight:600}
+
+/* Blog: spazio tra il riquadro del titolo e la testata */
+.ph + .wrap > .mast{margin-top:clamp(32px,4vw,48px)}
