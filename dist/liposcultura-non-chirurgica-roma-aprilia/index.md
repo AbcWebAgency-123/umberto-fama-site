@@ -1,6 +1,6 @@
 ---
-title: "Liposcultura non chirurgica a Roma"
-description: "Sei alla ricerca di un medico estetico specializzato in trattamenti di liposcultura non chirurgica a Roma e Aprilia? Contattami per informazioni!"
+title: "Liposcultura non chirurgica a Roma e Aprilia"
+description: "Adiposità localizzate e intralipoterapia: per chi può essere indicata, numero di sedute, effetti indesiderati e limiti rispetto alla liposuzione. Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/liposcultura-non-chirurgica-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/liposcultura-non-chirurgica-roma-aprilia/"
 ---

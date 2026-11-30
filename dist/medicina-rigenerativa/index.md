@@ -1,6 +1,6 @@
 ---
-title: "Medicina rigenerativa a Roma e Aprilia"
-description: "Il PRP è una procedura che utilizza una componente del sangue del paziente preparata secondo protocolli specifici. Indicazioni, risultati e qualità delle evidenze variano secondo l’impiego clinico: la valutazione preliminare è indispensabile."
+title: "Medicina rigenerativa e PRP a Roma e Aprilia"
+description: "PRP e medicina rigenerativa in estetica: indicazioni con evidenze, preparazione, svolgimento e limiti del trattamento. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/medicina-rigenerativa/"
 canonical: "https://www.dottorfamaumberto.it/medicina-rigenerativa/"
 ---

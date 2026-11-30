@@ -1,6 +1,6 @@
 ---
-title: "Nevi, verruche, fibromi Roma e Aprilia"
-description: "Sei alla ricerca di un chirurgo estetico specializzato nel trattamento laser di nevi, verruche, cisti, fibromi e condilomi a Roma e Aprilia? Contattami!"
+title: "Nevi, verruche e fibromi a Roma e Aprilia"
+description: "Nevi, verruche, cisti, fibromi e condilomi: diagnosi prima del trattamento e scelta tra laser, chirurgia ed esame istologico. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/nevi-verruche-cisti-fibromi-condilomi-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/nevi-verruche-cisti-fibromi-condilomi-roma-aprilia/"
 ---

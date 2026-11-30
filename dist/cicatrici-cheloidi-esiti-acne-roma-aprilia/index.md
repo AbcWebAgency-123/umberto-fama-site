@@ -1,6 +1,6 @@
 ---
-title: "Cicatrici, cheloidi e acne Roma Aprilia"
-description: "Sei alla ricerca di un chirurgo estetico specializzato nel trattamento laser di cicatrici cheloidi e esiti di acne a Roma e Aprilia? Contattami!"
+title: "Cicatrici e cheloidi: laser a Roma e Aprilia"
+description: "Cicatrici atrofiche, ipertrofiche, cheloidi ed esiti di acne: valutazione e trattamenti laser o combinati, con limiti e tempi di recupero. Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/cicatrici-cheloidi-esiti-acne-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/cicatrici-cheloidi-esiti-acne-roma-aprilia/"
 ---

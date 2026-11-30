@@ -1,6 +1,6 @@
 ---
-title: "Asportazione tumori cutanei a Roma"
-description: "Sei alla ricerca di un chirurgo estetico specializzato nell’asportazione di tumori cutanei a Roma? Contatta il dott. Fama chirurgo dermatologico a Roma e Aprilia!"
+title: "Asportazione tumori cutanei a Roma e Aprilia"
+description: "Carcinoma basocellulare, squamocellulare e melanoma: diagnosi, asportazione chirurgica con controllo dei margini e ricostruzione. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/asportazione-tumori-cutanei-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/asportazione-tumori-cutanei-roma-aprilia/"
 ---

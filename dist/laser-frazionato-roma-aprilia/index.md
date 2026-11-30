@@ -1,6 +1,6 @@
 ---
 title: "Laser frazionato a Roma e Aprilia"
-description: "Sei alla ricerca di un chirurgo estetico specializzato nel trattamento con laser frazionato a Roma e Aprilia? Contattami per un appuntamento!"
+description: "Laser frazionato ablativo e non ablativo: indicazioni per rughe, cicatrici e qualità della pelle, decorso e rischi. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/laser-frazionato-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/laser-frazionato-roma-aprilia/"
 ---

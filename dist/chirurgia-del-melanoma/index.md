@@ -1,6 +1,6 @@
 ---
 title: "Chirurgia del melanoma a Roma e Aprilia"
-description: "La chirurgia del melanoma consiste nell’asportare il melanoma e una certa quantità di pelle sana intorno, attraverso un’incisione cutanea."
+description: "Chirurgia del melanoma: asportazione, allargamento dei margini, linfonodo sentinella e percorso multidisciplinare. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/chirurgia-del-melanoma/"
 canonical: "https://www.dottorfamaumberto.it/chirurgia-del-melanoma/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Asportazione di nevi a Roma e Aprilia"
-description: "Sei alla ricerca di un chirurgo estetico specializzato nell’asportazione di cisti a Roma e Aprilia? Contatta il dott. Fama chirurgo dermatologico a Roma e Aprilia!"
+description: "Asportazione dei nevi: quando è indicata, tecnica chirurgica che consente l’esame istologico, cicatrice e controlli. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/asportazione-nevi-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/asportazione-nevi-roma-aprilia/"
 ---

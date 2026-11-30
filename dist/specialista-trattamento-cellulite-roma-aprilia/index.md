@@ -1,6 +1,6 @@
 ---
 title: "Trattamento cellulite a Roma e Aprilia"
-description: "Sei alla ricerca di un chirurgo estetico specializzato nel trattamento della cellulite a Roma e Aprilia? Contattami subito!"
+description: "Cellulite: valutazione del tipo e del grado e possibili trattamenti, come onde d’urto e intralipoterapia, con risultati attesi e limiti. Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/specialista-trattamento-cellulite-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/specialista-trattamento-cellulite-roma-aprilia/"
 ---

@@ -1,6 +1,6 @@
 ---
-title: "Iperidrosi: trattamento Roma e Aprilia"
-description: "Il dott. Umberto Fama è specializzato nei trattamenti di medicina estetica contro la sudorazione eccessiva: lo contatti per un appuntamento!"
+title: "Trattamento dell’iperidrosi a Roma e Aprilia"
+description: "Iperidrosi: valutazione della sudorazione eccessiva e opzioni di trattamento, tra cui la tossina botulinica, durata ed effetti indesiderati. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/trattamento-iperidrosi-roma-sudorazione-eccessiva/"
 canonical: "https://www.dottorfamaumberto.it/trattamento-iperidrosi-roma-sudorazione-eccessiva/"
 ---

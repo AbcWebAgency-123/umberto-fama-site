@@ -1,6 +1,6 @@
 ---
 title: "Couperose e rosacea a Roma e Aprilia"
-description: "Sei alla ricerca di un chirurgo estetico specializzato nel trattamento di couperose e rosacea a Roma e Aprilia? Contattami per informazioni!"
+description: "Couperose e rosacea: valutazione e trattamento con laser vascolare e luce pulsata, numero di sedute, limiti e cautele. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/couperose-rosacea-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/couperose-rosacea-roma-aprilia/"
 ---

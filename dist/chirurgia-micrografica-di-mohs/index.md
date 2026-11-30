@@ -1,6 +1,6 @@
 ---
 title: "Chirurgia di Mohs a Roma e Aprilia"
-description: "La chirurgia di Mohs per i tumori cutanei maligni del viso: asportazione a strati con esame al microscopio, in anestesia locale. Dott. Umberto Fama, Roma e Aprilia."
+description: "Chirurgia micrografica di Mohs per selezionati tumori cutanei del volto: asportazione con controllo istologico dei margini e ricostruzione. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/chirurgia-micrografica-di-mohs/"
 canonical: "https://www.dottorfamaumberto.it/chirurgia-micrografica-di-mohs/"
 ---

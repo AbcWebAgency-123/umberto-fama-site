@@ -1,6 +1,6 @@
 ---
 title: "Mastoplastica additiva a Roma e Aprilia"
-description: "L’intervento di mastoplastica additiva consiste nell’inserimento di apposite protesi, sotto alla ghiandola, oppure più in profondità, sotto il muscolo pettorale"
+description: "Mastoplastica additiva: scelta delle protesi e della sede di inserimento, decorso, rischi come la contrattura capsulare e controlli nel tempo. Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/mastoplastica-additiva-roma-parioli-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/mastoplastica-additiva-roma-parioli-aprilia/"
 ---

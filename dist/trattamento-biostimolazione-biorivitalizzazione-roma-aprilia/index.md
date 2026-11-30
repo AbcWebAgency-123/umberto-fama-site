@@ -1,6 +1,6 @@
 ---
-title: "Biostimolazione a Roma e Aprilia"
-description: "Sei alla ricerca di un medico estetico specializzato nel trattamento di biostimolazione e trattamento di biorivitalizzazione a Roma e Aprilia? Contattami!"
+title: "Biostimolazione cutanea a Roma e Aprilia"
+description: "Biostimolazione e biorivitalizzazione cutanea: prodotti e tecniche, come la bioristrutturazione con acido ialuronico, indicazioni e limiti. Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/trattamento-biostimolazione-biorivitalizzazione-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/trattamento-biostimolazione-biorivitalizzazione-roma-aprilia/"
 ---

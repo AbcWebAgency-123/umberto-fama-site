@@ -1,6 +1,6 @@
 ---
 title: "Tossina botulinica a Roma e Aprilia"
-description: "La tossina botulinica è una sostanza prodotta da alcuni batteri che riduce o elimina rughe e solchi dalla glabella: contattami per informazioni"
+description: "Tossina botulinica per le rughe d’espressione: zone trattate, durata dell’effetto, effetti indesiderati e limiti. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/tossina-botulinica-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/tossina-botulinica-roma-aprilia/"
 ---

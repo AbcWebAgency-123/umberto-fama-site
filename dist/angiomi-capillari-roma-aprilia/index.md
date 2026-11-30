@@ -1,6 +1,6 @@
 ---
 title: "Angiomi e capillari a Roma e Aprilia"
-description: "Sei alla ricerca di un chirurgo estetico specializzato nel trattamento di angiomi e capillari a Roma e Aprilia? Contattami ora!"
+description: "Angiomi e capillari cutanei: diagnosi e scelta tra osservazione, laser vascolare o asportazione, con numero di sedute e limiti. Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/angiomi-capillari-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/angiomi-capillari-roma-aprilia/"
 ---

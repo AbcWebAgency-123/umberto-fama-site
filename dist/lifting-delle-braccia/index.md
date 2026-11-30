@@ -1,6 +1,6 @@
 ---
-title: "Lifting delle braccia a Roma e Aprilia"
-description: "L’intervento di lifting delle braccia è volto alla correzione di inestetismi dovuti ad eccesso di grasso o rilassatezza cutanea"
+title: "Brachioplastica a Roma e Aprilia"
+description: "Brachioplastica o lifting delle braccia: indicazioni dopo un dimagrimento o in caso di rilassamento cutaneo, cicatrici, decorso e rischi. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/lifting-delle-braccia/"
 canonical: "https://www.dottorfamaumberto.it/lifting-delle-braccia/"
 ---
@@ -11,7 +11,7 @@ canonical: "https://www.dottorfamaumberto.it/lifting-delle-braccia/"
 
 Chirurgia estetica · Corpo
 
-# Lifting delle braccia a Roma e Aprilia
+# Brachioplastica (lifting delle braccia) a Roma e Aprilia
 
 La brachioplastica, o lifting delle braccia, è un intervento chirurgico volto a ridurre la cute in eccesso nella parte superiore delle braccia, quando il rilassamento non è correggibile con interventi meno estesi.
 

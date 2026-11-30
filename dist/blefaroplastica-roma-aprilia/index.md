@@ -1,6 +1,6 @@
 ---
 title: "Blefaroplastica a Roma e Aprilia"
-description: "Sei alla ricerca di un chirurgo estetico specializzato in interventi di blefaroplastica a Roma e Aprilia? Contatta il dott. Umberto Fama per un appuntamento."
+description: "Blefaroplastica superiore e inferiore: indicazioni, tecnica, decorso, rischi e alternative come il laser resurfacing. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/blefaroplastica-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/blefaroplastica-roma-aprilia/"
 ---

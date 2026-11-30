@@ -1,6 +1,6 @@
 ---
 title: "Lifting delle cosce a Roma e Aprilia"
-description: "L’intervento di lifting delle cosce e delle braccia è volto alla correzione di inestetismi dovuti ad eccesso di grasso o rilassatezza cutanea"
+description: "Lifting delle cosce: quando può essere indicato in caso di cute in eccesso dopo un dimagrimento, cicatrici, decorso e possibili complicanze. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/lifting-cosce-braccia-aprilia-roma/"
 canonical: "https://www.dottorfamaumberto.it/lifting-cosce-braccia-aprilia-roma/"
 ---

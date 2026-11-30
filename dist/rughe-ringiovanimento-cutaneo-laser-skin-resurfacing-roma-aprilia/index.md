@@ -1,6 +1,6 @@
 ---
-title: "Rughe e laser resurfacing Roma Aprilia"
-description: "Sei alla ricerca di un chirurgo estetico specializzato nel trattamento laser delle rughe per il ringiovanimento cutaneo a Roma e Aprilia? Contattami ora!"
+title: "Resurfacing laser a Roma e Aprilia"
+description: "Resurfacing laser per rughe e qualità della pelle: sistemi ablativi e frazionati, indicazioni, tempi di recupero e rischi. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/rughe-ringiovanimento-cutaneo-laser-skin-resurfacing-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/rughe-ringiovanimento-cutaneo-laser-skin-resurfacing-roma-aprilia/"
 ---
