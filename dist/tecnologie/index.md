@@ -122,7 +122,7 @@ Trattamenti collegati
 
 Le indicazioni riportate sono quelle pubblicate dal Dottore nel curriculum. L’idoneità al trattamento si valuta in visita; la visita per la laser terapia è gratuita (visita di medicina estetica).
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

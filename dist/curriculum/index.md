@@ -270,13 +270,13 @@ LASER E DELLA LUCE PULSATA (IPL)” Roma 18 Gennaio 2003
 
 ![Il Dott. Umberto Fama](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/DSC04861-7.jpg)
 
-Vedi anche
+Trattamenti correlati
 
 - [Chi sono](https://www.dottorfamaumberto.it/chi-sono/)
 - [Le sette piattaforme laser](https://www.dottorfamaumberto.it/tecnologie/)
 - [Dicono di me](https://www.dottorfamaumberto.it/recensioni/)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

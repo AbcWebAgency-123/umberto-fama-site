@@ -11,8 +11,8 @@ Roma · Aprilia La cura parte dall’ascolto
 
 Sono il Dott. Umberto Fama, medico chirurgo specialista in Chirurgia Plastica, Ricostruttiva ed Estetica. Mi occupo di chirurgia estetica e dermatologica, medicina estetica, trattamenti laser e percorsi selezionati di medicina rigenerativa. Ricevo in quattro sedi tra Roma e Aprilia.
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/)
-Trova il trattamento
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/)
+Trovi il trattamento
 
 - Socio ordinario AICPE
 - **2008** Specializzazione alla Sapienza
@@ -29,11 +29,11 @@ Cinque discipline
 
 Può partire dall’area specialistica oppure dal problema che desidera approfondire.
 
-[I17 trattamenti Chirurgia estetica Seno · Viso · Corpo Interventi sul volto, sul seno e sul corpo. Scopri l’area](https://www.dottorfamaumberto.it/chirurgia-estetica-roma-aprilia/)
-[II12 trattamenti Medicina estetica Viso · Corpo Trattamenti non chirurgici e valutazioni personalizzate. Scopri l’area](https://www.dottorfamaumberto.it/medicina-estetica-roma-aprilia/)
-[III11 trattamenti Trattamenti laser Sette piattaforme laser Cicatrici, pigmentazioni, capillari, epilazione e tatuaggi. Scopri l’area](https://www.dottorfamaumberto.it/trattamenti-laser-roma-aprilia/)
-[IV5 trattamenti Chirurgia dermatologica ricostruttiva Nei · Cisti · Tumori cutanei Asportazione di lesioni cutanee e ricostruzione. Scopri l’area](https://www.dottorfamaumberto.it/chirurgia-dermatologica-roma-aprilia/)
-[V2 trattamenti Medicina rigenerativa PRP Approfondimenti e indicazioni del PRP. Scopri l’area](https://www.dottorfamaumberto.it/medicina-rigenerativa/)
+[I17 trattamenti Chirurgia estetica Seno · Viso · Corpo Interventi sul volto, sul seno e sul corpo. Trattamenti dell’area](https://www.dottorfamaumberto.it/chirurgia-estetica-roma-aprilia/)
+[II12 trattamenti Medicina estetica Viso · Corpo Trattamenti non chirurgici e valutazioni personalizzate. Trattamenti dell’area](https://www.dottorfamaumberto.it/medicina-estetica-roma-aprilia/)
+[III11 trattamenti Trattamenti laser Sette piattaforme laser Cicatrici, pigmentazioni, capillari, epilazione e tatuaggi. Trattamenti dell’area](https://www.dottorfamaumberto.it/trattamenti-laser-roma-aprilia/)
+[IV5 trattamenti Chirurgia dermatologica ricostruttiva Nei · Cisti · Tumori cutanei Asportazione di lesioni cutanee e ricostruzione. Trattamenti dell’area](https://www.dottorfamaumberto.it/chirurgia-dermatologica-roma-aprilia/)
+[V2 trattamenti Medicina rigenerativa PRP Approfondimenti e indicazioni del PRP. Trattamenti dell’area](https://www.dottorfamaumberto.it/medicina-rigenerativa/)
 
 I · 17 trattamenti
 
@@ -230,7 +230,7 @@ Specialista in Chirurgia Plastica, Ricostruttiva ed Estetica · Socio ordinario 
 
 **Sono il Dott. Umberto Fama, dal 2009 mi dedico alla chirurgia e alla medicina estetica.**
 
-La mia esperienza abbraccia diverse specializzazioni, come chirurgia post-bariatrica, trattamenti laser, tecniche infiltrative del viso, liposuzione e chirurgia del volto. La mia competenza nel trattamento della cellulite e delle adiposità localizzate mi ha reso uno dei professionisti più ricercati a Roma. Con passione e impegno, mi dedico a offrire risultati straordinari, combinando la mia esperienza con un approccio attento e personalizzato al benessere dei miei pazienti. Sono qui per guidarti con professionalità nel tuo percorso estetico.
+La mia esperienza abbraccia diverse specializzazioni, come chirurgia post-bariatrica, trattamenti laser, tecniche infiltrative del viso, liposuzione e chirurgia del volto. La mia competenza nel trattamento della cellulite e delle adiposità localizzate mi ha reso uno dei professionisti più ricercati a Roma. Con passione e impegno, mi dedico a offrire risultati straordinari, combinando la mia esperienza con un approccio attento e personalizzato al benessere dei miei pazienti. Il mio obiettivo è accompagnare ogni paziente con professionalità nel suo percorso.
 
 - **2003**
 
@@ -258,7 +258,7 @@ Le recensioni sono consultabili sui portali che le ospitano. Può leggerle integ
 - Certificato di Eccellenza **6** anni premiati da MioDottore
 tra il 2018 e il 2024
 
-[Leggi le recensioni su MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma) [Certificati e riconoscimenti](https://www.dottorfamaumberto.it/recensioni/)
+[Recensioni su MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma) [Certificati e riconoscimenti](https://www.dottorfamaumberto.it/recensioni/)
 
 Dati rilevati il 29 novembre 2026 · Certificato: 2018, 2020, 2021, 2022, 2023, 2024
 
@@ -322,7 +322,7 @@ Per alcune procedure ambulatoriali può essere possibile, solo se clinicamente a
 
 Dopo la valutazione delle indicazioni viene formulato un preventivo personalizzato, quando necessario.
 
-Prenota
+Prenotazione
 
 ## Prenoti una visita gratuita
 

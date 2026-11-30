@@ -17,7 +17,7 @@ Neoformazioni cutanee apparentemente simili possono avere natura molto diversa. 
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Nevi%2C%20verruche%2C%20cisti%2C%20fibromi) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Nevi%2C%20verruche%2C%20cisti%2C%20fibromi) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -75,11 +75,11 @@ Le valutazioni sono disponibili nelle sedi di Roma e Aprilia secondo l’agenda.
 
 Per approfondire la possibilità di un trattamento, può prenotare una visita dedicata a nevi, verruche, cisti e fibromi selezionando la sede di valutazione oppure chiedere un contatto con la segreteria. La consulenza serve a verificare l’appropriatezza clinica, non comporta l’automatica indicazione a una procedura.
 
-[Guarda su YouTube: Video: Nevi, verruche, cisti, fibromi (video 1) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=L7aixjuq_kY)
+[Video su YouTube: Video: Nevi, verruche, cisti, fibromi (video 1) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=L7aixjuq_kY)
 
-[Guarda su YouTube: Video: Nevi, verruche, cisti, fibromi (video 2) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=k71KwrYORUY)
+[Video su YouTube: Video: Nevi, verruche, cisti, fibromi (video 2) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=k71KwrYORUY)
 
-[Guarda su YouTube: Video: Nevi, verruche, cisti, fibromi (video 3) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=yomeTJmp_1E)
+[Video su YouTube: Video: Nevi, verruche, cisti, fibromi (video 3) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=yomeTJmp_1E)
 
 Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 19 febbraio 2024
 
@@ -144,7 +144,7 @@ Trattamenti laser 8 gennaio 2025
 
 di **Dott. Umberto Fama**
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

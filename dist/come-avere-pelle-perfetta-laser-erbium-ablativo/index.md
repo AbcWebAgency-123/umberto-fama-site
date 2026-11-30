@@ -55,10 +55,10 @@ Articolo a cura del **Dott. Umberto Fama** Pubblicato il 6 novembre 2024 · aggi
 
 Il trattamento di cui si parla
 
-[![Rughe, ringiovanimento cutaneo, laser skin resurfacing](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_324556945-400x250.jpeg) Pelle e laser Rughe e skin resurfacing 30 - 60 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/rughe-ringiovanimento-cutaneo-laser-skin-resurfacing-roma-aprilia/)
-[![Laser frazionato](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_237440403-400x250.jpeg) Pelle e laser Laser frazionato 10 - 30 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/laser-frazionato-roma-aprilia/)
+[![Rughe, ringiovanimento cutaneo, laser skin resurfacing](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_324556945-400x250.jpeg) Pelle e laser Rughe e skin resurfacing 30 - 60 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/rughe-ringiovanimento-cutaneo-laser-skin-resurfacing-roma-aprilia/)
+[![Laser frazionato](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_237440403-400x250.jpeg) Pelle e laser Laser frazionato 10 - 30 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/laser-frazionato-roma-aprilia/)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

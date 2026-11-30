@@ -50,10 +50,10 @@ Articolo a cura del **Dott. Umberto Fama** Pubblicato il 14 marzo 2024 · aggior
 
 Il trattamento di cui si parla
 
-[![Fotoringiovanimento](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_129079072-400x250.jpeg) Viso Fotoringiovanimento 10 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/fotoringiovanimento-roma-aprilia/)
-[![Depilazione laser](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_225649084-400x250.jpeg) Pelle e laser Depilazione laser 10 - 30 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/depilazione-laser-roma-aprilia/)
+[![Fotoringiovanimento](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_129079072-400x250.jpeg) Viso Fotoringiovanimento 10 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/fotoringiovanimento-roma-aprilia/)
+[![Depilazione laser](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_225649084-400x250.jpeg) Pelle e laser Depilazione laser 10 - 30 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/depilazione-laser-roma-aprilia/)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

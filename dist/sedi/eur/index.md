@@ -15,7 +15,7 @@ Sede III · EUR
 
 Il Dott. Umberto Fama riceve anche nel quartiere EUR, presso lo studio medico polispecialistico FisioEuropa, in Viale dell’Umanesimo 308. Questa sede offre un punto di accesso a Roma sud per una prima valutazione specialistica in chirurgia plastica e ricostruttiva, medicina estetica, chirurgia dermatologica, trattamenti laser e medicina rigenerativa. Il motivo della visita non limita la scelta dell’EUR: qualora sia indicata una procedura, le modalità e la struttura appropriata saranno definite dal medico dopo la valutazione.
 
-[Prenota in questa sede](https://www.dottorfamaumberto.it/contatti/?sede=EUR) [Apri in Google Maps (si apre in una nuova scheda)](https://www.google.com/maps/place/Dott.+Umberto+Fama,+Chirurgo+plastico/@41.8277316,12.4588183,17z/data=!3m1!5s0x13258b1f5749ac1f:0x58344229081b30bb!4m10!1m2!2m1!1sViale+dell%27Umanesimo+308,+00144+Roma+fama!3m6!1s0x13258bde438ec3c7:0xc900a73485cccbfc!8m2!3d41.8277702!4d12.4613904!15sCilWaWFsZSBkZWxsJ1VtYW5lc2ltbyAzMDgsIDAwMTQ0IFJvbWEgZmFtYZIBD3BsYXN0aWNfc3VyZ2VvbuABAA!16s%2Fg%2F11fshfs_8h)
+[Prenoti in questa sede](https://www.dottorfamaumberto.it/contatti/?sede=EUR) [Scheda su Google Maps (si apre in una nuova scheda)](https://www.google.com/maps/place/Dott.+Umberto+Fama,+Chirurgo+plastico/@41.8277316,12.4588183,17z/data=!3m1!5s0x13258b1f5749ac1f:0x58344229081b30bb!4m10!1m2!2m1!1sViale+dell%27Umanesimo+308,+00144+Roma+fama!3m6!1s0x13258bde438ec3c7:0xc900a73485cccbfc!8m2!3d41.8277702!4d12.4613904!15sCilWaWFsZSBkZWxsJ1VtYW5lc2ltbyAzMDgsIDAwMTQ0IFJvbWEgZmFtYZIBD3BsYXN0aWNfc3VyZ2VvbuABAA!16s%2Fg%2F11fshfs_8h)
 
 Indirizzo
 
@@ -70,7 +70,7 @@ In questa sede si prenotano le visite per le aree indicate di seguito. Il Dottor
 
 ### [Chirurgia estetica](https://www.dottorfamaumberto.it/chirurgia-estetica-roma-aprilia/)
 
-**Vedi tutti i trattamenti Mostra meno**
+**Tutti i trattamenti Mostra meno**
 
 - [Mastoplastica additiva](https://www.dottorfamaumberto.it/mastoplastica-additiva-roma-parioli-aprilia/)
 - [Mastoplastica riduttiva](https://www.dottorfamaumberto.it/mastoplastica-riduttiva-aprilia-roma/)
@@ -90,7 +90,7 @@ In questa sede si prenotano le visite per le aree indicate di seguito. Il Dottor
 
 ### [Medicina estetica](https://www.dottorfamaumberto.it/medicina-estetica-roma-aprilia/)
 
-**Vedi tutti i trattamenti Mostra meno**
+**Tutti i trattamenti Mostra meno**
 
 - [Tossina botulinica](https://www.dottorfamaumberto.it/tossina-botulinica-roma-aprilia/)
 - [Filler riassorbibili](https://www.dottorfamaumberto.it/specialista-trattamento-fillers-riassorbibili-roma-aprilia/)
@@ -107,7 +107,7 @@ In questa sede si prenotano le visite per le aree indicate di seguito. Il Dottor
 
 ### [Trattamenti laser](https://www.dottorfamaumberto.it/trattamenti-laser-roma-aprilia/)
 
-**Vedi tutti i trattamenti Mostra meno**
+**Tutti i trattamenti Mostra meno**
 
 - [Laser frazionato](https://www.dottorfamaumberto.it/laser-frazionato-roma-aprilia/)
 - [Rughe e skin resurfacing](https://www.dottorfamaumberto.it/rughe-ringiovanimento-cutaneo-laser-skin-resurfacing-roma-aprilia/)
@@ -123,7 +123,7 @@ In questa sede si prenotano le visite per le aree indicate di seguito. Il Dottor
 
 ### [Chirurgia dermatologica ricostruttiva](https://www.dottorfamaumberto.it/chirurgia-dermatologica-roma-aprilia/)
 
-**Vedi tutti i trattamenti Mostra meno**
+**Tutti i trattamenti Mostra meno**
 
 - [Asportazione cisti](https://www.dottorfamaumberto.it/asportazione-cisti-roma-aprilia/)
 - [Asportazione nevi](https://www.dottorfamaumberto.it/asportazione-nevi-roma-aprilia/)
@@ -133,7 +133,7 @@ In questa sede si prenotano le visite per le aree indicate di seguito. Il Dottor
 
 ### [Medicina rigenerativa](https://www.dottorfamaumberto.it/medicina-rigenerativa/)
 
-**Vedi tutti i trattamenti Mostra meno**
+**Tutti i trattamenti Mostra meno**
 
 - [PRP cuoio capelluto (alopecia)](https://www.dottorfamaumberto.it/trattamento-prp-roma-cuoio-capelluto-terapia-alopecia/)
 - [PRP crono e fotoaging](https://www.dottorfamaumberto.it/prp-per-la-prevenzione-e-il-trattamento-del-crono-e-fotoaging/)
@@ -180,7 +180,7 @@ Tel. [+39 320 5676353](tel:+393205676353)
 
 [La sede: Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/) [Google Maps: Aprilia (si apre in una nuova scheda)](https://www.google.com/maps/place/Dott.+Umberto+Fama+Chirurgo+Plastico+esperto+in+Medicina+Estetica+e+Laserterapia/@41.5926152,12.6466819,17z/data=!3m1!4b1!4m6!3m5!1s0x132599b8b32d915f:0x54bb7b6f3b51d847!8m2!3d41.5926112!4d12.6492568!16s%2Fg%2F1typqkk_)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

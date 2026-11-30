@@ -17,7 +17,7 @@ L’iperidrosi è una sudorazione superiore alle esigenze fisiologiche, che può
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Iperidrosi) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Iperidrosi) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -136,7 +136,7 @@ Medicina estetica 26 gennaio 2024
 
 di **Dott. Umberto Fama**
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

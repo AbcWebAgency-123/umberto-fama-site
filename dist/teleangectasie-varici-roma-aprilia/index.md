@@ -1,6 +1,6 @@
 ---
 title: "Teleangectasie e varici Roma e Aprilia"
-description: "Sei alla ricerca di un chirurgo estetico specializzato nel trattamento di teleangectasie e varici a Roma e Aprilia? Contattami subito!"
+description: "Teleangectasie e vene superficiali: valutazione delle cause e opzioni come scleroterapia e laser, con limiti e cautele. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/teleangectasie-varici-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/teleangectasie-varici-roma-aprilia/"
 ---
@@ -17,7 +17,7 @@ I piccoli vasi visibili della cute possono avere cause differenti a seconda dell
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Teleangectasie%20e%20varici) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Teleangectasie%20e%20varici) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -77,9 +77,9 @@ Le valutazioni sono disponibili nelle sedi di Roma e Aprilia secondo l’agenda.
 
 Per approfondire la possibilità di un trattamento, può prenotare una visita dedicata a teleangectasie e varici selezionando la sede di valutazione oppure chiedere un contatto con la segreteria. La consulenza serve a verificare l’appropriatezza clinica, non comporta l’automatica indicazione a una procedura.
 
-[Guarda su YouTube: Video: Teleangectasie e varici (video 1) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=hUCaXcy8yo4)
+[Video su YouTube: Video: Teleangectasie e varici (video 1) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=hUCaXcy8yo4)
 
-[Guarda su YouTube: Video: Teleangectasie e varici (video 2) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=GmLAF4GIu_Q)
+[Video su YouTube: Video: Teleangectasie e varici (video 2) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=GmLAF4GIu_Q)
 
 Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 19 febbraio 2024
 
@@ -132,7 +132,7 @@ Sì, in relazione alla causa e alla naturale comparsa di nuovi vasi.
 
 Sì. Pigmentazione residua e altre reazioni cutanee sono possibili.
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

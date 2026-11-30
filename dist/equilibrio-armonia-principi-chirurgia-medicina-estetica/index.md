@@ -41,10 +41,10 @@ Articolo a cura del **Dott. Umberto Fama** Pubblicato il 10 luglio 2024 · aggio
 
 Il trattamento di cui si parla
 
-[![Rinoplastica](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_236305259-400x250.jpeg) Viso Rinoplastica 1 - 1,5 ore · ripresa 7 giorni Leggi la scheda](https://www.dottorfamaumberto.it/rinoplastica-aprilia-roma/)
-[![Filler riassorbibili](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_100953282-400x250.jpeg) Viso Filler riassorbibili 10 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/specialista-trattamento-fillers-riassorbibili-roma-aprilia/)
+[![Rinoplastica](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_236305259-400x250.jpeg) Viso Rinoplastica 1 - 1,5 ore · ripresa 7 giorni Scheda del trattamento](https://www.dottorfamaumberto.it/rinoplastica-aprilia-roma/)
+[![Filler riassorbibili](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_100953282-400x250.jpeg) Viso Filler riassorbibili 10 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/specialista-trattamento-fillers-riassorbibili-roma-aprilia/)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

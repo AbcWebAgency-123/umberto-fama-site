@@ -17,7 +17,7 @@ L’aumento del volume della regione mammaria maschile può dipendere da tessuto
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Ginecomastia) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Ginecomastia) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -37,7 +37,7 @@ Ripresa attività
 
 7 - 10 giorni
 
-- [Scarica fascicolo informativo dell'intervento, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/CORREZIONE-DI-GINECOMASTIA_compressed.pdf)
+- [Fascicolo informativo dell'intervento, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/CORREZIONE-DI-GINECOMASTIA_compressed.pdf)
 
 01
 
@@ -134,7 +134,7 @@ Le incisioni lasciano cicatrici di entità variabile secondo la procedura.
 
 È possibile, soprattutto se persistono o sopraggiungono fattori causali.
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

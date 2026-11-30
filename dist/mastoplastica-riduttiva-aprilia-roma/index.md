@@ -17,7 +17,7 @@ La mastoplastica riduttiva riduce il volume del seno e ne rimodella la forma. Pu
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Mastoplastica%20riduttiva) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Mastoplastica%20riduttiva) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -37,7 +37,7 @@ Ripresa attività
 
 21 - 28 giorni
 
-- [Scarica fascicolo informativo dell'intervento, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/MASTOPLASTICA-RIDUTTIVA_compressed.pdf)
+- [Fascicolo informativo dell'intervento, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/MASTOPLASTICA-RIDUTTIVA_compressed.pdf)
 
 01
 
@@ -135,7 +135,7 @@ L’indicazione agli accertamenti viene personalizzata in base a età, anamnesi 
 
 La ripresa è progressiva e va autorizzata sulla base del decorso postoperatorio.
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

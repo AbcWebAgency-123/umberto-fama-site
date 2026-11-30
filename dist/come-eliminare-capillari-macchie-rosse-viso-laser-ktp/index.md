@@ -45,10 +45,10 @@ Articolo a cura del **Dott. Umberto Fama** Pubblicato il 5 febbraio 2025 · aggi
 
 Il trattamento di cui si parla
 
-[![Couperose e rosacea](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_245117209-400x250.jpeg) Pelle e laser Couperose e rosacea 10 - 20 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/couperose-rosacea-roma-aprilia/)
-[![Angiomi e capillari](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_329793350-400x250.jpeg) Pelle e laser Angiomi e capillari 10 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/angiomi-capillari-roma-aprilia/)
+[![Couperose e rosacea](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_245117209-400x250.jpeg) Pelle e laser Couperose e rosacea 10 - 20 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/couperose-rosacea-roma-aprilia/)
+[![Angiomi e capillari](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_329793350-400x250.jpeg) Pelle e laser Angiomi e capillari 10 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/angiomi-capillari-roma-aprilia/)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

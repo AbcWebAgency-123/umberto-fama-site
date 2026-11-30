@@ -17,7 +17,7 @@ Non tutti i nevi devono essere rimossi. Prima di decidere un’asportazione è e
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Asportazione%20nevi) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Asportazione%20nevi) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -29,7 +29,7 @@ Ripresa attività
 
 immediata
 
-- [Scarica fascicolo informativo dell'intervento, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/NEOFORMAZIONI-CUTANEE-E-SOTTOCUTANEE_compressed.pdf)
+- [Fascicolo informativo dell'intervento, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/NEOFORMAZIONI-CUTANEE-E-SOTTOCUTANEE_compressed.pdf)
 
 01
 
@@ -73,7 +73,7 @@ La valutazione clinica può essere richiesta nelle sedi di Roma e Aprilia in bas
 
 Se ha una lesione cutanea che desidera far valutare, può richiedere un appuntamento selezionando la sede più comoda. Non invii fotografie cliniche o referti tramite il modulo generico; la segreteria potrà indicare un canale appropriato qualora servano documenti. In presenza di un sospetto urgente già segnalato da un medico, segua prioritariamente le indicazioni cliniche ricevute.
 
-[Guarda su YouTube: Video: Asportazione nevi (si apre in una nuova scheda)](https://www.youtube.com/watch?v=zF7zS4SG6hY)
+[Video su YouTube: Video: Asportazione nevi (si apre in una nuova scheda)](https://www.youtube.com/watch?v=zF7zS4SG6hY)
 
 Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 19 febbraio 2024
 
@@ -145,7 +145,7 @@ Trattamenti laser 8 gennaio 2025
 
 di **Dott. Umberto Fama**
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

@@ -59,9 +59,9 @@ Articolo a cura del **Dott. Umberto Fama** Pubblicato il 14 febbraio 2024 · agg
 
 Il trattamento di cui si parla
 
-[![Chirurgia del melanoma](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/chirurgia-del-melanoma-400x250.jpeg) Nei e chirurgia dermatologica Chirurgia del melanoma 10 - 30 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/chirurgia-del-melanoma/)
+[![Chirurgia del melanoma](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/chirurgia-del-melanoma-400x250.jpeg) Nei e chirurgia dermatologica Chirurgia del melanoma 10 - 30 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/chirurgia-del-melanoma/)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

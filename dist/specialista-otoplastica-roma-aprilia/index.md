@@ -1,6 +1,6 @@
 ---
 title: "Otoplastica a Roma e Aprilia"
-description: "Sei alla ricerca di un chirurgo estetico specialista in otoplastica a Roma e Aprilia? Contatta il dott. Umberto Fama per un appuntamento conoscitivo."
+description: "Otoplastica per orecchie prominenti o asimmetriche: indicazioni, tecnica, anestesia, decorso e possibili complicanze. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/specialista-otoplastica-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/specialista-otoplastica-roma-aprilia/"
 ---
@@ -17,7 +17,7 @@ L’otoplastica comprende tecniche chirurgiche per modificare specifiche caratte
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Otoplastica) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Otoplastica) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -37,7 +37,7 @@ Ripresa attività
 
 7 giorni
 
-- [Scarica fascicolo informativo dell'intervento, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/OTOPLASTICA_compressed.pdf)
+- [Fascicolo informativo dell'intervento, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/OTOPLASTICA_compressed.pdf)
 
 01
 
@@ -139,7 +139,7 @@ Le cicatrici dipendono dalle incisioni scelte e dal processo di guarigione.
 
 Una recidiva è possibile e deve essere discussa durante il consenso.
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

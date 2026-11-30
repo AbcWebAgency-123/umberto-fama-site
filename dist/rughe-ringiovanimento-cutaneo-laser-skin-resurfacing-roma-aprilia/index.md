@@ -17,7 +17,7 @@ Il resurfacing laser è una possibilità per migliorare selezionate alterazioni 
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Rughe%20e%20skin%20resurfacing) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Rughe%20e%20skin%20resurfacing) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -75,7 +75,7 @@ Le valutazioni sono disponibili nelle sedi di Roma e Aprilia secondo l’agenda.
 
 Per approfondire la possibilità di un trattamento, può prenotare una visita dedicata a rughe e skin resurfacing selezionando la sede di valutazione oppure chiedere un contatto con la segreteria. La consulenza serve a verificare l’appropriatezza clinica, non comporta l’automatica indicazione a una procedura.
 
-[Guarda su YouTube: Video: Rughe e skin resurfacing (si apre in una nuova scheda)](https://www.youtube.com/watch?v=oQf6JGjarN4)
+[Video su YouTube: Video: Rughe e skin resurfacing (si apre in una nuova scheda)](https://www.youtube.com/watch?v=oQf6JGjarN4)
 
 Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 19 febbraio 2024
 
@@ -152,7 +152,7 @@ Trattamenti laser 24 luglio 2024
 
 di **Dott. Umberto Fama**
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

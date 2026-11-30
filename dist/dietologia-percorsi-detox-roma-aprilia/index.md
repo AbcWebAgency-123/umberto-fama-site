@@ -1,6 +1,6 @@
 ---
 title: "Dietologia e detox a Roma e Aprilia"
-description: "Sei alla ricerca di un medico estetico specializzato in dietologia a Roma e Aprilia? Contattami per un appuntamento conoscitivo!"
+description: "Valutazione nutrizionale e percorsi alimentari personalizzati, nel rispetto delle condizioni cliniche individuali. Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/dietologia-percorsi-detox-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/dietologia-percorsi-detox-roma-aprilia/"
 ---
@@ -17,7 +17,7 @@ Un percorso alimentare può essere utile per migliorare la qualità dell’alime
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita](https://www.dottorfamaumberto.it/contatti/?trattamento=Dietologia%20e%20percorsi%20detox) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita](https://www.dottorfamaumberto.it/contatti/?trattamento=Dietologia%20e%20percorsi%20detox) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 ![Dietologia e percorsi detox](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_279666829-scaled.jpeg)
 
@@ -114,7 +114,7 @@ No. Deve essere definito sulla base delle necessità individuali e delle compete
 
 In presenza di patologie, terapie o sintomi particolari può essere necessario un inquadramento specifico.
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

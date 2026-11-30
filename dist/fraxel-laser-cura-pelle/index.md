@@ -61,9 +61,9 @@ Articolo a cura del **Dott. Umberto Fama** Pubblicato il 24 luglio 2024 · aggio
 
 Il trattamento di cui si parla
 
-[![Laser frazionato](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_237440403-400x250.jpeg) Pelle e laser Laser frazionato 10 - 30 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/laser-frazionato-roma-aprilia/)
+[![Laser frazionato](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_237440403-400x250.jpeg) Pelle e laser Laser frazionato 10 - 30 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/laser-frazionato-roma-aprilia/)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

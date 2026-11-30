@@ -17,7 +17,7 @@ La blefaroplastica è un intervento sulle palpebre che può correggere seleziona
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Blefaroplastica) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Blefaroplastica) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -37,7 +37,7 @@ Ripresa attività
 
 7 giorni
 
-- [Scarica fascicolo informativo dell'intervento, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/BLEFAROPLASTICA_compressed.pdf)
+- [Fascicolo informativo dell'intervento, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/BLEFAROPLASTICA_compressed.pdf)
 
 01
 
@@ -69,7 +69,7 @@ Modalità anestesiologica, durata, setting chirurgico e tempi di recupero dipend
 
 L’obiettivo è migliorare un’alterazione anatomica appropriata senza compromettere la protezione dell’occhio. Non si promette un cambiamento complessivo del volto né l’assenza di cicatrici.
 
-**![Blefaroplastica superiore: immagini prima e dopo](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/BLEFAROPLASTICA-SUPERIORE-scaled.jpg)Palpebre superiori ![Blefaroplastica inferiore: immagini prima e dopo](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/BLEFAROPLASTICA-INFERIORE-RESURFACING-scaled.jpg)Palpebre inferiori ![Blefaroplastica: immagini prima e dopo](https://www.dottorfamaumberto.it/wp-content/uploads/2017/02/InCollage_20240228_121257339-scaled.jpg) Immagini prima e dopo Mostra le immagini → Nascondi le immagini Immagini pubblicate con il consenso dei pazienti. I risultati variano da persona a persona e non sono garantiti.**
+**![Blefaroplastica superiore: immagini prima e dopo](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/BLEFAROPLASTICA-SUPERIORE-scaled.jpg)Palpebre superiori ![Blefaroplastica inferiore: immagini prima e dopo](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/BLEFAROPLASTICA-INFERIORE-RESURFACING-scaled.jpg)Palpebre inferiori ![Blefaroplastica: immagini prima e dopo](https://www.dottorfamaumberto.it/wp-content/uploads/2017/02/InCollage_20240228_121257339-scaled.jpg) Immagini prima e dopo Visualizzi le immagini → Nasconda le immagini Immagini pubblicate con il consenso dei pazienti. I risultati variano da persona a persona e non sono garantiti.**
 
 06
 
@@ -149,7 +149,7 @@ Trattamenti laser 5 giugno 2024
 
 di **Dott. Umberto Fama**
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

@@ -17,7 +17,7 @@ La mastoplastica additiva è un intervento chirurgico finalizzato ad aumentare i
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Mastoplastica%20additiva) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Mastoplastica%20additiva) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -37,8 +37,8 @@ Ripresa attività
 
 14 - 21 giorni
 
-- [Scarica fascicolo informativo dell'intervento, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/MASTOPLASTICA-ADDITIVA_compressed.pdf)
-- [Scarica fascicolo informativo: mastopessi e mastoplastica additiva, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/MASTOPESSI-E-MASTOPLASTICA-ADDITIVA_compressed.pdf)
+- [Fascicolo informativo dell'intervento, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/MASTOPLASTICA-ADDITIVA_compressed.pdf)
+- [Fascicolo informativo: mastopessi e mastoplastica additiva, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/MASTOPESSI-E-MASTOPLASTICA-ADDITIVA_compressed.pdf)
 
 01
 
@@ -70,7 +70,7 @@ La visita comprende anamnesi, esame del seno, valutazione delle aspettative e in
 
 L’obiettivo è una proporzione coerente con l’anatomia individuale; non è possibile garantire simmetria assoluta né l’assenza di modificazioni nel tempo. Le protesi non sono dispositivi necessariamente permanenti e richiedono monitoraggio nel lungo periodo.
 
-**![Mastoplastica additiva, veduta frontale: prima dell’intervento](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/MASTOPLASTICA-ADDITIVA-1-scaled.jpg)Prima ![Mastoplastica additiva, veduta frontale: dopo l’intervento](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/MASTOPLASTICA-ADDITIVA-1-scaled.jpg)Dopo ![Mastoplastica additiva, veduta di tre quarti: prima dell’intervento](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/MASTOPLASTICA-ADDITIVA-2-scaled.jpg)Prima ![Mastoplastica additiva, veduta di tre quarti: dopo l’intervento](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/MASTOPLASTICA-ADDITIVA-2-scaled.jpg)Dopo Immagini prima e dopo Mostra le immagini → Nascondi le immagini Immagini pubblicate con il consenso della paziente. I risultati variano da persona a persona e non sono garantiti.**
+**![Mastoplastica additiva, veduta frontale: prima dell’intervento](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/MASTOPLASTICA-ADDITIVA-1-scaled.jpg)Prima ![Mastoplastica additiva, veduta frontale: dopo l’intervento](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/MASTOPLASTICA-ADDITIVA-1-scaled.jpg)Dopo ![Mastoplastica additiva, veduta di tre quarti: prima dell’intervento](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/MASTOPLASTICA-ADDITIVA-2-scaled.jpg)Prima ![Mastoplastica additiva, veduta di tre quarti: dopo l’intervento](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/MASTOPLASTICA-ADDITIVA-2-scaled.jpg)Dopo Immagini prima e dopo Visualizzi le immagini → Nasconda le immagini Immagini pubblicate con il consenso della paziente. I risultati variano da persona a persona e non sono garantiti.**
 
 06
 
@@ -164,7 +164,7 @@ Chirurgia estetica 26 gennaio 2024
 
 di **Dott. Umberto Fama**
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

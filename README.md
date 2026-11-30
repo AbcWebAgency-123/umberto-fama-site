@@ -37,14 +37,18 @@ Non serve nessuna build: `dist/` va caricata così com'è tramite il workflow `.
   l'indice di ricerca. Lo script si può rilanciare: se non c'è nulla da cambiare non modifica niente.
   La data di revisione (JSON-LD `dateModified`, «aggiornato il …» sotto l'articolo, `lastmod` della sitemap) cambia
   solo se cambia il testo dell'articolo: link e formattazione non contano.
+- **Forma di cortesia** (30 novembre 2026): il sito si rivolge al visitatore con il «Lei» o con etichette neutre, mai con
+  il «tu». `tools/forma-lei.py` contiene tutte le sostituzioni delle etichette (pulsanti, barra mobile, ricerca, menu,
+  banner dei cookie: «Rifiuto · Accetto tutti · Preferenze») ed è rilanciabile dopo qualunque script che rigeneri pagine.
+  `tools/applica-meta-trattamenti.py` gestisce title e meta description delle pagine trattamento.
 - **Collegamenti interni del blog**: `tools/collega-blog.py` inserisce nei testi di `tools/blog-revisione/` i link
   contestuali verso le pagine trattamento e gli articoli affini (prima occorrenza della frase indicata);
   `tools/correlati-trattamenti.py` aggiunge le schede degli articoli nella sezione «Per approfondire» delle pagine
   trattamento. Entrambi si possono rilanciare.
-- **Visita gratuita** (novembre 2026, `tools/prenota-gratuita.py`, rilanciabile): i pulsanti dicono «Prenota una visita
+- **Visita gratuita** (novembre 2026, `tools/prenota-gratuita.py`, rilanciabile): i pulsanti dicono «Prenoti una visita
   gratuita» tranne nella pagina Dietologia (la visita nutrizionale non è gratuita); Contatti è la pagina di arrivo
   («Prenoti una visita gratuita», blocco «Come desidera contattarmi?» con agenda, WhatsApp e telefono); lo stesso blocco
-  è nella sezione prenotazioni della home; barra mobile Prenota · WhatsApp · Chiama. Moduli di contatto tolti:
+  è nella sezione prenotazioni della home; barra mobile Prenotazione · WhatsApp · Telefono. Moduli di contatto tolti:
   copia in `tools/modulo-contatti-backup.html`.
 - **Pagina Contatti**: a destra di «Chieda una visita» c'è il widget ufficiale di MioDottore (`umberto-fama-2`),
   trattato come «Contenuto esterno»: si carica se il visitatore ha accettato i contenuti esterni o se preme

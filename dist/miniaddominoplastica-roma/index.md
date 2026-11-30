@@ -1,6 +1,6 @@
 ---
 title: "Miniaddominoplastica a Roma e Aprilia"
-description: "Migliora l’aspetto del tuo addome inferiore, eliminando l’eccesso di pelle e di grasso e rassodando i muscoli della parete addominale."
+description: "Miniaddominoplastica: quando può essere indicata per l’eccesso cutaneo dell’addome inferiore, cicatrice, decorso e rischi. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/miniaddominoplastica-roma/"
 canonical: "https://www.dottorfamaumberto.it/miniaddominoplastica-roma/"
 ---
@@ -17,7 +17,7 @@ La miniaddominoplastica è una procedura chirurgica più limitata rispetto all�
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Miniaddominoplastica) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Miniaddominoplastica) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -37,7 +37,7 @@ Ripresa attività
 
 7 giorni
 
-- [Scarica fascicolo informativo dell'intervento, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/MINIADDOMINOPLASTICA_compressed.pdf)
+- [Fascicolo informativo dell'intervento, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/MINIADDOMINOPLASTICA_compressed.pdf)
 
 01
 
@@ -135,7 +135,7 @@ Sì, anche una chirurgia limitata richiede controlli e precauzioni.
 
 Una foto non sostituisce esame fisico e valutazione della parete.
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

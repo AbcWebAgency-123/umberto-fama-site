@@ -55,10 +55,10 @@ Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggi
 
 Il trattamento di cui si parla
 
-[![Trattamento dell’iperidrosi (sudorazione eccessiva)](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/trattamento-delliperidrosi-400x250.jpeg) Corpo Iperidrosi 30 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/trattamento-iperidrosi-roma-sudorazione-eccessiva/)
-[![Tossina botulinica](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_256926068-400x250.jpeg) Viso Tossina botulinica 10 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/tossina-botulinica-roma-aprilia/)
+[![Trattamento dell’iperidrosi (sudorazione eccessiva)](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/trattamento-delliperidrosi-400x250.jpeg) Corpo Iperidrosi 30 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/trattamento-iperidrosi-roma-sudorazione-eccessiva/)
+[![Tossina botulinica](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_256926068-400x250.jpeg) Viso Tossina botulinica 10 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/tossina-botulinica-roma-aprilia/)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

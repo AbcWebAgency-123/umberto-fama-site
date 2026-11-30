@@ -17,7 +17,7 @@ La schisi è una divisione parziale o completa del lobo dell’orecchio. La chir
 
 Sedi Prima visita gratuita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Chirurgia+riparativa+del+lobo+auricolare) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Chirurgia+riparativa+del+lobo+auricolare) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 In questa pagina
 
@@ -153,7 +153,7 @@ Solo su un nuovo foro e quando il chirurgo lo autorizza: la rimozione dei punti 
 
 Una lacerazione recente richiede una valutazione medica tempestiva; il momento della riparazione dipende dalle condizioni della ferita e dei tessuti.
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

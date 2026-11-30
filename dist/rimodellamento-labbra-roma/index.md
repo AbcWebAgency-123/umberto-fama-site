@@ -17,7 +17,7 @@ Il rimodellamento delle labbra mediante filler riassorbibili può essere valutat
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Rimodellamento%20labbra) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Rimodellamento%20labbra) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -125,7 +125,7 @@ Dipende dal prodotto impiegato e dalle condizioni locali: occorre una valutazion
 
 Dolore inatteso intenso, cambiamenti significativi del colore cutaneo o altri sintomi improvvisi richiedono contatto medico immediato.
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

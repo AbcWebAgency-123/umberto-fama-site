@@ -16,7 +16,7 @@ Può richiedere una prima visita in una qualsiasi delle quattro sedi, indipenden
 
 La prenotazione on-line dell’appuntamento avviene sull’agenda digitale di Mio Dottore.
 
-[Prenota su MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma) [Scrivi al Dottore](https://www.dottorfamaumberto.it/contatti/)
+[Prenoti su MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma) [Scriva al Dottore](https://www.dottorfamaumberto.it/contatti/)
 
 ## Elenco delle sedi
 
@@ -117,7 +117,7 @@ Situato nel centro della città di Aprilia, lo studio offre servizi di medicina 
 [![Studio privato Aprilia, foto 3](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/4-2.jpg) (si apre in una nuova scheda)](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/4-2.jpg)
 [![Studio privato Aprilia, foto 4](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/6-1.jpg) (si apre in una nuova scheda)](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/6-1.jpg)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

@@ -1,6 +1,6 @@
 ---
 title: "Fotoringiovanimento a Roma e Aprilia"
-description: "Sei alla ricerca di un medico estetico specializzato in trattamenti di fotoringiovanimento a Roma e Aprilia? Contattami per un appuntamento!"
+description: "Fotoringiovanimento con luce pulsata: macchie solari, capillari superficiali e qualità della pelle, numero di sedute, limiti e cautele. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/fotoringiovanimento-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/fotoringiovanimento-roma-aprilia/"
 ---
@@ -17,7 +17,7 @@ Il fotoringiovanimento comprende procedure basate su sorgenti luminose per il tr
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Fotoringiovanimento) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Fotoringiovanimento) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -145,7 +145,7 @@ Trattamenti laser 26 gennaio 2024
 
 di **Dott. Umberto Fama**
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

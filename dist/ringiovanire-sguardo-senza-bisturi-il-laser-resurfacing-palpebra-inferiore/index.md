@@ -50,10 +50,10 @@ Articolo a cura del **Dott. Umberto Fama** Pubblicato il 5 giugno 2024 · aggior
 
 Il trattamento di cui si parla
 
-[![Rughe, ringiovanimento cutaneo, laser skin resurfacing](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_324556945-400x250.jpeg) Pelle e laser Rughe e skin resurfacing 30 - 60 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/rughe-ringiovanimento-cutaneo-laser-skin-resurfacing-roma-aprilia/)
-[![Blefaroplastica](https://www.dottorfamaumberto.it/wp-content/uploads/2017/02/AdobeStock_256926343-400x250.jpeg) Viso Blefaroplastica 30 - 60 minuti · ripresa 7 giorni Leggi la scheda](https://www.dottorfamaumberto.it/blefaroplastica-roma-aprilia/)
+[![Rughe, ringiovanimento cutaneo, laser skin resurfacing](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_324556945-400x250.jpeg) Pelle e laser Rughe e skin resurfacing 30 - 60 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/rughe-ringiovanimento-cutaneo-laser-skin-resurfacing-roma-aprilia/)
+[![Blefaroplastica](https://www.dottorfamaumberto.it/wp-content/uploads/2017/02/AdobeStock_256926343-400x250.jpeg) Viso Blefaroplastica 30 - 60 minuti · ripresa 7 giorni Scheda del trattamento](https://www.dottorfamaumberto.it/blefaroplastica-roma-aprilia/)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

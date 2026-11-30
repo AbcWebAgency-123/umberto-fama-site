@@ -17,7 +17,7 @@ Il plasma ricco di piastrine (PRP) è una procedura che impiega una preparazione
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=PRP%20cuoio%20capelluto%20%28alopecia%29) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=PRP%20cuoio%20capelluto%20%28alopecia%29) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -65,7 +65,7 @@ Anche se autologo, il trattamento comporta un prelievo e una procedura invasiva:
 
 Durante la visita si valuta l’appropriatezza, si discutono alternative, obiettivi realistici, eventuale piano di sedute e controllo. La visita può essere richiesta nelle quattro sedi, ma la sede della procedura può essere diversa da quella della visita. Le indicazioni pratiche vengono concordate con la segreteria.
 
-[Guarda su YouTube: Video: PRP cuoio capelluto (alopecia) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=qxqe-lKAW2s)
+[Video su YouTube: Video: PRP cuoio capelluto (alopecia) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=qxqe-lKAW2s)
 
 Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 16 febbraio 2024
 
@@ -132,7 +132,7 @@ Medicina rigenerativa 26 gennaio 2024
 
 di **Dott. Umberto Fama**
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

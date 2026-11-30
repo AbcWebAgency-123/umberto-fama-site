@@ -47,10 +47,10 @@ Articolo a cura del **Dott. Umberto Fama** Pubblicato il 22 gennaio 2025 · aggi
 
 Il trattamento di cui si parla
 
-[![Cicatrici, cheloidi, esiti di acne](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_313925033-400x250.jpeg) Pelle e laser Cicatrici, cheloidi, esiti acne 10 - 30 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/cicatrici-cheloidi-esiti-acne-roma-aprilia/)
-[![Laser frazionato](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_237440403-400x250.jpeg) Pelle e laser Laser frazionato 10 - 30 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/laser-frazionato-roma-aprilia/)
+[![Cicatrici, cheloidi, esiti di acne](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_313925033-400x250.jpeg) Pelle e laser Cicatrici, cheloidi, esiti acne 10 - 30 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/cicatrici-cheloidi-esiti-acne-roma-aprilia/)
+[![Laser frazionato](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_237440403-400x250.jpeg) Pelle e laser Laser frazionato 10 - 30 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/laser-frazionato-roma-aprilia/)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

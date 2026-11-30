@@ -1,6 +1,6 @@
 ---
 title: "Laser macchie della pelle Roma Aprilia"
-description: "Sei alla ricerca di un chirurgo estetico specializzato nel trattamento laser per iperpigmentazioni e macchie della pelle a Roma e Aprilia? Contattami!"
+description: "Macchie della pelle: diagnosi prima del trattamento, scelta tra laser e luce pulsata, limiti nel melasma e cautele. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/trattamento-laser-iperpigmentazioni-macchie-pelle-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/trattamento-laser-iperpigmentazioni-macchie-pelle-roma-aprilia/"
 ---
@@ -17,7 +17,7 @@ La comparsa di una macchia della pelle può dipendere da lentigo solari, discrom
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Iperpigmentazioni%20e%20macchie) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Iperpigmentazioni%20e%20macchie) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -77,13 +77,13 @@ Le valutazioni sono disponibili nelle sedi di Roma e Aprilia secondo l’agenda.
 
 Per approfondire la possibilità di un trattamento, può prenotare una visita dedicata a iperpigmentazioni e macchie selezionando la sede di valutazione oppure chiedere un contatto con la segreteria. La consulenza serve a verificare l’appropriatezza clinica, non comporta l’automatica indicazione a una procedura.
 
-[Guarda su YouTube: Video: Iperpigmentazioni e macchie (video 1) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=44ez3_oemMw)
+[Video su YouTube: Video: Iperpigmentazioni e macchie (video 1) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=44ez3_oemMw)
 
-[Guarda su YouTube: Video: Iperpigmentazioni e macchie (video 2) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=r5FUE0pSTFA)
+[Video su YouTube: Video: Iperpigmentazioni e macchie (video 2) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=r5FUE0pSTFA)
 
-[Guarda su YouTube: Video: Iperpigmentazioni e macchie (video 3) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=MtKoPz-CWtE)
+[Video su YouTube: Video: Iperpigmentazioni e macchie (video 3) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=MtKoPz-CWtE)
 
-[Guarda su YouTube: Video: Iperpigmentazioni e macchie (video 4) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=BrmNMw1ARdw)
+[Video su YouTube: Video: Iperpigmentazioni e macchie (video 4) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=BrmNMw1ARdw)
 
 Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 19 febbraio 2024
 
@@ -136,7 +136,7 @@ Sì. Alcune pigmentazioni recidivano anche dopo un iniziale miglioramento.
 
 Il trattamento su cute recentemente abbronzata può aumentare il rischio di complicanze.
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

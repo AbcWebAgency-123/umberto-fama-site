@@ -45,10 +45,10 @@ Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggi
 
 Il trattamento di cui si parla
 
-[![Liposcultura non chirurgica (intralipoterapia)](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_246147412-400x250.jpeg) Corpo Liposcultura non chirurgica 30 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/liposcultura-non-chirurgica-roma-aprilia/)
-[![Trattamento della cellulite e onde d’urto](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_57238871-400x250.jpeg) Corpo Cellulite e onde d’urto 30 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/specialista-trattamento-cellulite-roma-aprilia/)
+[![Liposcultura non chirurgica (intralipoterapia)](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_246147412-400x250.jpeg) Corpo Liposcultura non chirurgica 30 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/liposcultura-non-chirurgica-roma-aprilia/)
+[![Trattamento della cellulite e onde d’urto](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_57238871-400x250.jpeg) Corpo Cellulite e onde d’urto 30 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/specialista-trattamento-cellulite-roma-aprilia/)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

@@ -1,6 +1,6 @@
 ---
 title: "Depilazione laser a Roma e Aprilia"
-description: "Sei alla ricerca di un chirurgo estetico specializzato nella depilazione laser a Roma e Aprilia? Contattami per un appuntamento!"
+description: "Epilazione laser: valutazione di fototipo e tipo di pelo, numero di sedute, riduzione duratura dei peli, limiti ed effetti indesiderati. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/depilazione-laser-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/depilazione-laser-roma-aprilia/"
 ---
@@ -17,7 +17,7 @@ L’epilazione laser mira a una riduzione duratura dei peli nelle aree trattate.
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Depilazione%20laser) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Depilazione%20laser) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -75,9 +75,9 @@ Le valutazioni sono disponibili nelle sedi di Roma e Aprilia secondo l’agenda.
 
 Per approfondire la possibilità di un trattamento, può prenotare una visita dedicata all’epilazione laser selezionando la sede di valutazione oppure chiedere un contatto con la segreteria. La consulenza serve a verificare l’appropriatezza clinica, non comporta l’automatica indicazione a una procedura.
 
-[Guarda su YouTube: Video: Depilazione laser (video 1) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=Os77z-hzCXs)
+[Video su YouTube: Video: Depilazione laser (video 1) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=Os77z-hzCXs)
 
-[Guarda su YouTube: Video: Depilazione laser (video 2) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=vBwbx4NmsBU)
+[Video su YouTube: Video: Depilazione laser (video 2) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=vBwbx4NmsBU)
 
 Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 19 febbraio 2024
 
@@ -138,7 +138,7 @@ Trattamenti laser 14 marzo 2024
 
 di **Dott. Umberto Fama**
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

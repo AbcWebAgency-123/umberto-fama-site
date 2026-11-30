@@ -15,7 +15,7 @@ Sede II · Centocelle · Prenestina
 
 Lo studio di Via Giacomo Bresadola 26 è il riferimento del Dott. Umberto Fama nell’area di Centocelle e Prenestina, a Roma est. Qui è possibile richiedere una prima visita per tutte le aree della sua attività: dalla valutazione delle lesioni cutanee alla chirurgia plastica, dalla medicina estetica ai percorsi laser e PRP. La visita consente di esaminare la situazione individuale, chiarire le possibili indicazioni e definire, quando necessario, gli approfondimenti o i successivi appuntamenti.
 
-[Prenota in questa sede](https://www.dottorfamaumberto.it/contatti/?sede=Centocelle) [Apri in Google Maps (si apre in una nuova scheda)](https://www.google.com/maps/place/Dott.+Umberto+Fama+Specialista+in+Chirurgia+Plastica+Ricostruttiva+ed+Estetica+Medicina+Estetica+Laserterapia/@41.893496,12.5586236,17z/data=!3m1!4b1!4m6!3m5!1s0x132f624e82ff11b5:0x342b396d7a9ed50a!8m2!3d41.893492!4d12.5611985!16s%2Fg%2F11fzvd3tr6)
+[Prenoti in questa sede](https://www.dottorfamaumberto.it/contatti/?sede=Centocelle) [Scheda su Google Maps (si apre in una nuova scheda)](https://www.google.com/maps/place/Dott.+Umberto+Fama+Specialista+in+Chirurgia+Plastica+Ricostruttiva+ed+Estetica+Medicina+Estetica+Laserterapia/@41.893496,12.5586236,17z/data=!3m1!4b1!4m6!3m5!1s0x132f624e82ff11b5:0x342b396d7a9ed50a!8m2!3d41.893492!4d12.5611985!16s%2Fg%2F11fzvd3tr6)
 
 Indirizzo
 
@@ -71,7 +71,7 @@ In questa sede si prenotano le visite per le aree indicate di seguito. Il Dottor
 
 ### [Chirurgia estetica](https://www.dottorfamaumberto.it/chirurgia-estetica-roma-aprilia/)
 
-**Vedi tutti i trattamenti Mostra meno**
+**Tutti i trattamenti Mostra meno**
 
 - [Mastoplastica additiva](https://www.dottorfamaumberto.it/mastoplastica-additiva-roma-parioli-aprilia/)
 - [Mastoplastica riduttiva](https://www.dottorfamaumberto.it/mastoplastica-riduttiva-aprilia-roma/)
@@ -91,7 +91,7 @@ In questa sede si prenotano le visite per le aree indicate di seguito. Il Dottor
 
 ### [Medicina estetica](https://www.dottorfamaumberto.it/medicina-estetica-roma-aprilia/)
 
-**Vedi tutti i trattamenti Mostra meno**
+**Tutti i trattamenti Mostra meno**
 
 - [Tossina botulinica](https://www.dottorfamaumberto.it/tossina-botulinica-roma-aprilia/)
 - [Filler riassorbibili](https://www.dottorfamaumberto.it/specialista-trattamento-fillers-riassorbibili-roma-aprilia/)
@@ -108,7 +108,7 @@ In questa sede si prenotano le visite per le aree indicate di seguito. Il Dottor
 
 ### [Trattamenti laser](https://www.dottorfamaumberto.it/trattamenti-laser-roma-aprilia/)
 
-**Vedi tutti i trattamenti Mostra meno**
+**Tutti i trattamenti Mostra meno**
 
 - [Laser frazionato](https://www.dottorfamaumberto.it/laser-frazionato-roma-aprilia/)
 - [Rughe e skin resurfacing](https://www.dottorfamaumberto.it/rughe-ringiovanimento-cutaneo-laser-skin-resurfacing-roma-aprilia/)
@@ -124,7 +124,7 @@ In questa sede si prenotano le visite per le aree indicate di seguito. Il Dottor
 
 ### [Chirurgia dermatologica ricostruttiva](https://www.dottorfamaumberto.it/chirurgia-dermatologica-roma-aprilia/)
 
-**Vedi tutti i trattamenti Mostra meno**
+**Tutti i trattamenti Mostra meno**
 
 - [Asportazione cisti](https://www.dottorfamaumberto.it/asportazione-cisti-roma-aprilia/)
 - [Asportazione nevi](https://www.dottorfamaumberto.it/asportazione-nevi-roma-aprilia/)
@@ -134,7 +134,7 @@ In questa sede si prenotano le visite per le aree indicate di seguito. Il Dottor
 
 ### [Medicina rigenerativa](https://www.dottorfamaumberto.it/medicina-rigenerativa/)
 
-**Vedi tutti i trattamenti Mostra meno**
+**Tutti i trattamenti Mostra meno**
 
 - [PRP cuoio capelluto (alopecia)](https://www.dottorfamaumberto.it/trattamento-prp-roma-cuoio-capelluto-terapia-alopecia/)
 - [PRP crono e fotoaging](https://www.dottorfamaumberto.it/prp-per-la-prevenzione-e-il-trattamento-del-crono-e-fotoaging/)
@@ -180,7 +180,7 @@ Tel. [+39 320 5676353](tel:+393205676353)
 
 [La sede: Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/) [Google Maps: Aprilia (si apre in una nuova scheda)](https://www.google.com/maps/place/Dott.+Umberto+Fama+Chirurgo+Plastico+esperto+in+Medicina+Estetica+e+Laserterapia/@41.5926152,12.6466819,17z/data=!3m1!4b1!4m6!3m5!1s0x132599b8b32d915f:0x54bb7b6f3b51d847!8m2!3d41.5926112!4d12.6492568!16s%2Fg%2F1typqkk_)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

@@ -62,7 +62,7 @@
     },
     {
       "name": "leggi_pagina",
-      "title": "Leggi una pagina",
+      "title": "Lettura di una pagina",
       "description": "Restituisce il contenuto di una pagina del sito in formato Markdown, dato il suo percorso (ad esempio /blefaroplastica-roma-aprilia/ o /contatti/).",
       "inputSchema": {
         "type": "object",

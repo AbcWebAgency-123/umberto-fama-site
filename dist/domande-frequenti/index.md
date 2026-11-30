@@ -321,7 +321,7 @@ Durata: 30-60 minuti. Ripresa delle attività: immediata.
 
 [La scheda di PRP crono e fotoaging](https://www.dottorfamaumberto.it/prp-per-la-prevenzione-e-il-trattamento-del-crono-e-fotoaging/)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

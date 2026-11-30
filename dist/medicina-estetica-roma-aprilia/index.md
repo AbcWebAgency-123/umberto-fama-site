@@ -14,7 +14,7 @@ II · 12 trattamenti
 
 Il percorso di medicina estetica parte dalla valutazione delle esigenze e dalle caratteristiche del viso o del corpo. Il medico illustra possibili trattamenti, durata prevedibile degli effetti, limiti e controindicazioni, senza promettere risultati standardizzati.
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/) La visita di medicina estetica è gratuita.
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/) La visita di medicina estetica è gratuita.
 
 ## Viso
 
@@ -24,43 +24,43 @@ Il percorso di medicina estetica parte dalla valutazione delle esigenze e dalle 
 
 La tossina botulinica viene impiegata in medicina estetica per modulare temporaneamente l’attività di alcuni muscoli responsabili delle rughe dinamiche. La…
 
-[Leggi la scheda: Tossina botulinica](https://www.dottorfamaumberto.it/tossina-botulinica-roma-aprilia/)
+[Scheda del trattamento: Tossina botulinica](https://www.dottorfamaumberto.it/tossina-botulinica-roma-aprilia/)
 
 - **Filler riassorbibili 10 minuti · ripresa immediata**
 
 I filler riassorbibili, spesso a base di acido ialuronico, possono essere presi in considerazione per correggere specifiche perdite di volume o modificare…
 
-[Leggi la scheda: Filler riassorbibili](https://www.dottorfamaumberto.it/specialista-trattamento-fillers-riassorbibili-roma-aprilia/)
+[Scheda del trattamento: Filler riassorbibili](https://www.dottorfamaumberto.it/specialista-trattamento-fillers-riassorbibili-roma-aprilia/)
 
 - **Rinofiller 15 - 20 minuti · ripresa immediata**
 
 Il rinofiller è una procedura iniettiva che può modificare l’aspetto di alcuni profili nasali mediante aggiunta di volume. Non sostituisce la rinoplastica nei…
 
-[Leggi la scheda: Rinofiller](https://www.dottorfamaumberto.it/rinofiller-roma/)
+[Scheda del trattamento: Rinofiller](https://www.dottorfamaumberto.it/rinofiller-roma/)
 
 - **Rimodellamento labbra 5-10 minuti · ripresa immediata**
 
 Il rimodellamento delle labbra mediante filler riassorbibili può essere valutato per intervenire su contorno, idratazione percepita, proporzioni o asimmetrie…
 
-[Leggi la scheda: Rimodellamento labbra](https://www.dottorfamaumberto.it/rimodellamento-labbra-roma/)
+[Scheda del trattamento: Rimodellamento labbra](https://www.dottorfamaumberto.it/rimodellamento-labbra-roma/)
 
 - **Biostimolazione e biorivitalizzazione 10 minuti · ripresa immediata**
 
 Biostimolazione e biorivitalizzazione sono espressioni utilizzate per descrivere procedure finalizzate a migliorare specifiche caratteristiche della cute…
 
-[Leggi la scheda: Biostimolazione e biorivitalizzazione](https://www.dottorfamaumberto.it/trattamento-biostimolazione-biorivitalizzazione-roma-aprilia/)
+[Scheda del trattamento: Biostimolazione e biorivitalizzazione](https://www.dottorfamaumberto.it/trattamento-biostimolazione-biorivitalizzazione-roma-aprilia/)
 
 - **Fotoringiovanimento 10 minuti · ripresa immediata**
 
 Il fotoringiovanimento comprende procedure basate su sorgenti luminose per il trattamento di specifiche alterazioni pigmentarie e vascolari superficiali e, in…
 
-[Leggi la scheda: Fotoringiovanimento](https://www.dottorfamaumberto.it/fotoringiovanimento-roma-aprilia/)
+[Scheda del trattamento: Fotoringiovanimento](https://www.dottorfamaumberto.it/fotoringiovanimento-roma-aprilia/)
 
 - **PRP crono e fotoaging 30-60 minuti · ripresa immediata**
 
 Il plasma ricco di piastrine (PRP) è una preparazione autologa ottenuta dal sangue del paziente. In ambito estetico viene studiato e utilizzato in protocolli differenti per alcune alterazioni della qualità cutanea.
 
-[Leggi la scheda: PRP crono e fotoaging](https://www.dottorfamaumberto.it/prp-per-la-prevenzione-e-il-trattamento-del-crono-e-fotoaging/)
+[Scheda del trattamento: PRP crono e fotoaging](https://www.dottorfamaumberto.it/prp-per-la-prevenzione-e-il-trattamento-del-crono-e-fotoaging/)
 
 ## Corpo
 
@@ -70,31 +70,31 @@ Il plasma ricco di piastrine (PRP) è una preparazione autologa ottenuta dal san
 
 La cellulite, o panniculopatia edemato-fibro-sclerotica nel linguaggio clinico tradizionale, è una condizione multifattoriale che può manifestarsi con…
 
-[Leggi la scheda: Cellulite e onde d’urto](https://www.dottorfamaumberto.it/specialista-trattamento-cellulite-roma-aprilia/)
+[Scheda del trattamento: Cellulite e onde d’urto](https://www.dottorfamaumberto.it/specialista-trattamento-cellulite-roma-aprilia/)
 
 - **Liposcultura non chirurgica 30 minuti · ripresa immediata**
 
 Le adiposità localizzate possono essere affrontate con approcci differenti secondo sede, volume, qualità cutanea e condizioni generali. Il termine…
 
-[Leggi la scheda: Liposcultura non chirurgica](https://www.dottorfamaumberto.it/liposcultura-non-chirurgica-roma-aprilia/)
+[Scheda del trattamento: Liposcultura non chirurgica](https://www.dottorfamaumberto.it/liposcultura-non-chirurgica-roma-aprilia/)
 
 - **Iperidrosi 30 minuti · ripresa immediata**
 
 L’iperidrosi è una sudorazione superiore alle esigenze fisiologiche, che può interessare ascelle, mani, piedi o altre regioni. Una corretta valutazione…
 
-[Leggi la scheda: Iperidrosi](https://www.dottorfamaumberto.it/trattamento-iperidrosi-roma-sudorazione-eccessiva/)
+[Scheda del trattamento: Iperidrosi](https://www.dottorfamaumberto.it/trattamento-iperidrosi-roma-sudorazione-eccessiva/)
 
 - **Dietologia e percorsi detox**
 
 Un percorso alimentare può essere utile per migliorare la qualità dell’alimentazione, gestire il peso e affrontare esigenze individuali, nel rispetto delle…
 
-[Leggi la scheda: Dietologia e percorsi detox](https://www.dottorfamaumberto.it/dietologia-percorsi-detox-roma-aprilia/)
+[Scheda del trattamento: Dietologia e percorsi detox](https://www.dottorfamaumberto.it/dietologia-percorsi-detox-roma-aprilia/)
 
 - **Smagliature**
 
 Le smagliature sono alterazioni lineari del derma che possono comparire durante crescita, gravidanza, variazioni di peso o altri cambiamenti dei tessuti. Le…
 
-[Leggi la scheda: Smagliature](https://www.dottorfamaumberto.it/trattamento-smagliature-roma/)
+[Scheda del trattamento: Smagliature](https://www.dottorfamaumberto.it/trattamento-smagliature-roma/)
 
 Domande frequenti
 
@@ -138,7 +138,7 @@ Medicina estetica 26 gennaio 2024
 
 di **Dott. Umberto Fama**
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

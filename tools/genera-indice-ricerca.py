@@ -8,7 +8,7 @@ La normalizzazione e la radice delle parole sono identiche a quelle di cerca.js:
 
 Uso: python3 tools/genera-indice-ricerca.py   (poi: node tools/ricerca/verifica.js)
 """
-import collections, json, math, pathlib, re, sys, unicodedata
+import html, collections, json, math, pathlib, re, sys, unicodedata
 
 RADICE = pathlib.Path(__file__).resolve().parent.parent
 DIST = RADICE / "dist"
@@ -83,6 +83,8 @@ for p in pagine:
     h1 = re.sub(r"<[^>]+>", "", h1.group(1)).replace("&nbsp;", " ") if h1 else ""
     v = vecchio.get(u, {})
     t, k, a = TIPO_EXTRA.get(u, (v.get("t") or h1.split(":")[0].strip(), v.get("k") or "Pagina", v.get("a", "")))
+    if k == "Articolo" and h1:
+        t = html.unescape(h1).strip()   # gli articoli mostrano sempre il titolo attuale, non quello del vecchio indice
     titoli, corpo = testo_md(md) if md else (h1, re.sub(r"<[^>]+>", " ", h))
     docs.append({"u": u, "t": t, "k": k, "a": a,
                  "_titolo": stems(t + " " + h1), "_chiavi": stems(v.get("w", "") + " " + a),

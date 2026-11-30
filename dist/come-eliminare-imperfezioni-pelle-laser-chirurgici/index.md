@@ -49,9 +49,9 @@ Articolo a cura del **Dott. Umberto Fama** Pubblicato il 8 gennaio 2025 · aggio
 
 Il trattamento di cui si parla
 
-[![Nevi dermici, verruche, fibromi, cheratosi, condilomi](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_209875939-400x250.jpeg) Pelle e laser Nevi, verruche, cisti, fibromi 10 - 20 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/nevi-verruche-cisti-fibromi-condilomi-roma-aprilia/)
+[![Nevi dermici, verruche, fibromi, cheratosi, condilomi](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_209875939-400x250.jpeg) Pelle e laser Nevi, verruche, cisti, fibromi 10 - 20 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/nevi-verruche-cisti-fibromi-condilomi-roma-aprilia/)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

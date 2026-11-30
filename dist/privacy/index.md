@@ -55,7 +55,7 @@ I dati sono trattati dal titolare e dal personale autorizzato, tenuto alla riser
 - Docplanner Italy S.r.l. (piattaforma MioDottore), Piazzale delle Belle Arti 2, 00196 Roma, per la gestione dell’agenda e delle prenotazioni effettuate tramite MioDottore, in qualità di responsabile del trattamento per conto del titolare. Per i dati che MioDottore tratta per finalità proprie, ad esempio l’account del paziente sulla piattaforma, si applica l’[informativa privacy di MioDottore](https://www.miodottore.it/informativa-sulla-privacy-dei-pazienti);
 - eventuali consulenti tecnici, amministrativi o legali.
 
-Le mappe di Google Maps vengono caricate solo con il Suo consenso o con un clic su «Mostra la mappa», e i video di YouTube solo quando preme il pulsante di riproduzione: in quei casi Google riceve i dati descritti nella Cookie policy. I collegamenti a MioDottore, TopDoctors, WhatsApp e YouTube portano a servizi di terzi, che trattano i dati come titolari autonomi secondo le proprie informative quando sceglie di utilizzarli.
+Le mappe di Google Maps vengono caricate solo con il Suo consenso o con un clic su «Visualizzi la mappa», e i video di YouTube solo quando preme il pulsante di riproduzione: in quei casi Google riceve i dati descritti nella Cookie policy. I collegamenti a MioDottore, TopDoctors, WhatsApp e YouTube portano a servizi di terzi, che trattano i dati come titolari autonomi secondo le proprie informative quando sceglie di utilizzarli.
 
 I dati non sono diffusi né ceduti a terzi per finalità pubblicitarie; nomi, recapiti e informazioni sui trattamenti di interesse non sono trasmessi a circuiti pubblicitari. Possono essere comunicati alle autorità competenti nei casi previsti dalla legge.
 

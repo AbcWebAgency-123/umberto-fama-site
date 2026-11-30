@@ -54,9 +54,9 @@ Articolo a cura del **Dott. Umberto Fama** Pubblicato il 12 novembre 2026
 
 Il trattamento di cui si parla
 
-[![Asportazione di tumori cutanei](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_204050667-400x250.jpeg) Nei e chirurgia dermatologica Tumori cutanei 10 - 30 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/asportazione-tumori-cutanei-roma-aprilia/)
+[![Asportazione di tumori cutanei](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_204050667-400x250.jpeg) Nei e chirurgia dermatologica Tumori cutanei 10 - 30 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/asportazione-tumori-cutanei-roma-aprilia/)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

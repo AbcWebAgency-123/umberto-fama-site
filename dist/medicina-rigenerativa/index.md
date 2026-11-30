@@ -14,7 +14,7 @@ V · 2 trattamenti
 
 Il PRP è una procedura che utilizza una componente del sangue del paziente preparata secondo protocolli specifici. Indicazioni, risultati e qualità delle evidenze variano secondo l’impiego clinico: la valutazione preliminare è indispensabile.
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/) La visita di medicina estetica è gratuita.
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/) La visita di medicina estetica è gratuita.
 
 ## PRP
 
@@ -24,13 +24,13 @@ Il PRP è una procedura che utilizza una componente del sangue del paziente prep
 
 Il plasma ricco di piastrine (PRP) è una procedura che impiega una preparazione ottenuta dal sangue del paziente. In alcune forme di diradamento, soprattutto nell’alopecia androgenetica, viene studiato come possibile trattamento aggiuntivo per favorire parametri quali la densità dei capelli. La risposta non è uniforme e la scelta non può prescindere da una diagnosi appropriata.
 
-[Leggi la scheda: PRP cuoio capelluto (alopecia)](https://www.dottorfamaumberto.it/trattamento-prp-roma-cuoio-capelluto-terapia-alopecia/)
+[Scheda del trattamento: PRP cuoio capelluto (alopecia)](https://www.dottorfamaumberto.it/trattamento-prp-roma-cuoio-capelluto-terapia-alopecia/)
 
 - **PRP crono e fotoaging 30-60 minuti · ripresa immediata**
 
 Il plasma ricco di piastrine (PRP) è una preparazione autologa ottenuta dal sangue del paziente. In ambito estetico viene studiato e utilizzato in protocolli differenti per alcune alterazioni della qualità cutanea.
 
-[Leggi la scheda: PRP crono e fotoaging](https://www.dottorfamaumberto.it/prp-per-la-prevenzione-e-il-trattamento-del-crono-e-fotoaging/)
+[Scheda del trattamento: PRP crono e fotoaging](https://www.dottorfamaumberto.it/prp-per-la-prevenzione-e-il-trattamento-del-crono-e-fotoaging/)
 
 Domande frequenti
 
@@ -74,7 +74,7 @@ Medicina rigenerativa 26 gennaio 2024
 
 di **Dott. Umberto Fama**
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

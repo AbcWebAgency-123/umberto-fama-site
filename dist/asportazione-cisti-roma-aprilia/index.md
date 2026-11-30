@@ -1,6 +1,6 @@
 ---
 title: "Asportazione di cisti a Roma e Aprilia"
-description: "Sei alla ricerca di un chirurgo estetico specializzato nell'asportazione di cisti a Roma e Aprilia? Contatta il dott. Fama, chirurgo dermatologico a Roma e Aprilia!"
+description: "Cisti cutanee: valutazione clinica, quando è indicata l’asportazione chirurgica, esame istologico, cicatrice e decorso. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/asportazione-cisti-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/asportazione-cisti-roma-aprilia/"
 ---
@@ -17,7 +17,7 @@ Le cisti cutanee sono formazioni che possono comparire in diverse regioni del co
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Asportazione%20cisti) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Asportazione%20cisti) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -29,7 +29,7 @@ Ripresa attività
 
 immediata
 
-- [Scarica fascicolo informativo dell'intervento, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/NEOFORMAZIONI-CUTANEE-E-SOTTOCUTANEE_compressed.pdf)
+- [Fascicolo informativo dell'intervento, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/NEOFORMAZIONI-CUTANEE-E-SOTTOCUTANEE_compressed.pdf)
 
 01
 
@@ -119,7 +119,7 @@ Sì. Si pianifica l’incisione per ottenere una guarigione appropriata, ma non 
 
 L’indicazione viene stabilita in base alla diagnosi sospettata, all’aspetto della lesione e alla procedura effettuata.
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

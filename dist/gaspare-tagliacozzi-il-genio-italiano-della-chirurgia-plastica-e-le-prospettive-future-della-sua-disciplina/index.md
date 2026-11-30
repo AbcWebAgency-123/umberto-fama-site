@@ -47,9 +47,9 @@ Articolo a cura del **Dott. Umberto Fama** Pubblicato il 22 maggio 2024 · aggio
 
 Il trattamento di cui si parla
 
-[![Rinoplastica](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_236305259-400x250.jpeg) Viso Rinoplastica 1 - 1,5 ore · ripresa 7 giorni Leggi la scheda](https://www.dottorfamaumberto.it/rinoplastica-aprilia-roma/)
+[![Rinoplastica](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_236305259-400x250.jpeg) Viso Rinoplastica 1 - 1,5 ore · ripresa 7 giorni Scheda del trattamento](https://www.dottorfamaumberto.it/rinoplastica-aprilia-roma/)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

@@ -49,10 +49,10 @@ Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggi
 
 Il trattamento di cui si parla
 
-[![Couperose e rosacea](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_245117209-400x250.jpeg) Pelle e laser Couperose e rosacea 10 - 20 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/couperose-rosacea-roma-aprilia/)
-[![Fotoringiovanimento](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_129079072-400x250.jpeg) Viso Fotoringiovanimento 10 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/fotoringiovanimento-roma-aprilia/)
+[![Couperose e rosacea](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_245117209-400x250.jpeg) Pelle e laser Couperose e rosacea 10 - 20 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/couperose-rosacea-roma-aprilia/)
+[![Fotoringiovanimento](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_129079072-400x250.jpeg) Viso Fotoringiovanimento 10 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/fotoringiovanimento-roma-aprilia/)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

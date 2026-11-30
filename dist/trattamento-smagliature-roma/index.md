@@ -17,7 +17,7 @@ Le smagliature sono alterazioni lineari del derma che possono comparire durante 
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Smagliature) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Smagliature) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 ![Trattamento delle smagliature](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/laser.jpg)
 
@@ -72,7 +72,7 @@ Le visite preliminari per chirurgia plastica ed estetica, chirurgia dermatologic
 
 Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 7 febbraio 2024
 
-Vedi anche
+Trattamenti correlati
 
 - [Smagliature (laser)](https://www.dottorfamaumberto.it/trattamento-laser-smagliature-roma-aprilia/)
 - [Cellulite e onde d’urto](https://www.dottorfamaumberto.it/specialista-trattamento-cellulite-roma-aprilia/)
@@ -117,7 +117,7 @@ Il numero varia in base al trattamento e alla risposta individuale.
 
 Questa scheda orienta sul problema e sulle possibilità complessive; la pagina laser descrive una specifica tecnologia e i suoi limiti.
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

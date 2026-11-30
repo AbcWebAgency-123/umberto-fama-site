@@ -172,7 +172,7 @@
       if (sug) sug.hidden = true;
       var r = cerca(v);
       if (!r.length) { res.innerHTML = '<li class="srch-0">Nessun risultato per “' + esc(v) + '”. Provi con un’altra parola, oppure <a href="/contatti/">chieda alla segreteria</a>.</li>'; return; }
-      var tutti = r.length > 10 ? '<li class="srch-all"><a href="/?cerca=' + encodeURIComponent(v) + '#cerca-home">Vedi tutti i ' + r.length + " risultati</a></li>" : "";
+      var tutti = r.length > 10 ? '<li class="srch-all"><a href="/?cerca=' + encodeURIComponent(v) + '#cerca-home">Tutti i ' + r.length + " risultati</a></li>" : "";
       res.innerHTML = r.slice(0, 10).map(voce).join("") + tutti;
     }
     inp.addEventListener("input", function () { pronto().then(run); });

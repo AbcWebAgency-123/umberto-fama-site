@@ -37,14 +37,14 @@ Per i servizi Google il sito utilizza Google Consent Mode v2: fino a quando non 
 | fama_consenso | Questo sito (prima parte) | Necessario | Ricorda le scelte espresse nel banner dei cookie | 6 mesi |
 | Google Maps (mappe nelle pagine delle sedi) | Google Ireland Ltd / Google LLC | Contenuti esterni | Mostra la posizione della sede. Al caricamento Google riceve l’indirizzo IP e può impostare propri cookie, descritti nella informativa di Google | Stabilita da Google |
 | Google Analytics 4, tramite Google Tag Manager (cookie _ga e _ga_*) | Google Ireland Ltd / Google LLC | Statistiche | Misura in forma aggregata le visite e l’uso del sito (pagine viste, provenienza, richieste di prenotazione). Viene caricato solo se accetta le «Statistiche» nel banner; Google riceve l’indirizzo IP e i dati di navigazione, come descritto nella informativa di Google | Fino a 2 anni |
-| Agenda di MioDottore (home e Contatti) | DocPlanner (MioDottore.it) | Contenuti esterni | Mostra l’agenda per prenotare la visita on-line. Si carica solo se accetta i «Contenuti esterni» o se preme «Mostra l’agenda di MioDottore»; da quel momento MioDottore riceve l’indirizzo IP e può impostare propri cookie | Stabilita da MioDottore |
+| Agenda di MioDottore (home e Contatti) | DocPlanner (MioDottore.it) | Contenuti esterni | Mostra l’agenda per prenotare la visita on-line. Si carica solo se accetta i «Contenuti esterni» o se preme «Visualizzi l’agenda di MioDottore»; da quel momento MioDottore riceve l’indirizzo IP e può impostare propri cookie | Stabilita da MioDottore |
 | Video YouTube (pagine con video) | Google Ireland Ltd / Google LLC | Contenuti esterni | Riproduce il video. Il lettore, in modalità «privacy avanzata» (youtube-nocookie.com), si carica solo quando preme il pulsante di riproduzione; da quel momento Google riceve l’indirizzo IP e può memorizzare dati nel browser | Stabilita da Google |
 
 Il sito non utilizza strumenti di marketing. I caratteri tipografici sono ospitati sul sito stesso e non richiedono collegamenti a servizi esterni.
 
 ## Le mappe
 
-Nelle pagine delle sedi la mappa di Google Maps non viene caricata automaticamente: al suo posto compare un riquadro con il pulsante «Mostra la mappa». La mappa si carica solo se preme il pulsante oppure se ha accettato i «Contenuti esterni» nel banner. In ogni caso può consultare l’indirizzo e aprire le indicazioni stradali direttamente su Google Maps con il collegamento presente nella pagina.
+Nelle pagine delle sedi la mappa di Google Maps non viene caricata automaticamente: al suo posto compare un riquadro con il pulsante «Visualizzi la mappa». La mappa si carica solo se preme il pulsante oppure se ha accettato i «Contenuti esterni» nel banner. In ogni caso può consultare l’indirizzo e aprire le indicazioni stradali direttamente su Google Maps con il collegamento presente nella pagina.
 
 ## Come esprimere o modificare le preferenze
 

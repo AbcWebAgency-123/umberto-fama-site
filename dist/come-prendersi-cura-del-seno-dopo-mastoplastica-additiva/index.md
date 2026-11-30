@@ -49,9 +49,9 @@ Articolo a cura del **Dott. Umberto Fama** Pubblicato il 18 dicembre 2024 · agg
 
 Il trattamento di cui si parla
 
-[![Mastoplastica additiva](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_182184467-400x250.jpeg) Seno Mastoplastica additiva 1 ora · ripresa 14 - 21 giorni Leggi la scheda](https://www.dottorfamaumberto.it/mastoplastica-additiva-roma-parioli-aprilia/)
+[![Mastoplastica additiva](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_182184467-400x250.jpeg) Seno Mastoplastica additiva 1 ora · ripresa 14 - 21 giorni Scheda del trattamento](https://www.dottorfamaumberto.it/mastoplastica-additiva-roma-parioli-aprilia/)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

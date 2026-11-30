@@ -14,7 +14,7 @@ I · 17 trattamenti
 
 Una valutazione specialistica permette di discutere obiettivi, indicazioni e limiti di un intervento, considerando caratteristiche individuali, aspettative, alternative e rischi. Non tutti i trattamenti sono indicati per ogni persona.
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/)
 
 ## Seno
 
@@ -24,25 +24,25 @@ Una valutazione specialistica permette di discutere obiettivi, indicazioni e lim
 
 La mastoplastica additiva è un intervento chirurgico finalizzato ad aumentare il volume del seno e a modificarne le proporzioni. La scelta di una protesi…
 
-[Leggi la scheda: Mastoplastica additiva](https://www.dottorfamaumberto.it/mastoplastica-additiva-roma-parioli-aprilia/)
+[Scheda del trattamento: Mastoplastica additiva](https://www.dottorfamaumberto.it/mastoplastica-additiva-roma-parioli-aprilia/)
 
 - **Mastoplastica riduttiva 2 - 3 ore · ripresa 21 - 28 giorni**
 
 La mastoplastica riduttiva riduce il volume del seno e ne rimodella la forma. Può essere valutata quando una mammella particolarmente voluminosa comporta…
 
-[Leggi la scheda: Mastoplastica riduttiva](https://www.dottorfamaumberto.it/mastoplastica-riduttiva-aprilia-roma/)
+[Scheda del trattamento: Mastoplastica riduttiva](https://www.dottorfamaumberto.it/mastoplastica-riduttiva-aprilia-roma/)
 
 - **Mastopessi 2 ore · ripresa 14 giorni**
 
 La mastopessi mira a riposizionare e rimodellare un seno disceso, intervenendo sull’involucro cutaneo e sui tessuti mammari. Non coincide necessariamente con…
 
-[Leggi la scheda: Mastopessi](https://www.dottorfamaumberto.it/specialista-mastopessi-roma-aprilia/)
+[Scheda del trattamento: Mastopessi](https://www.dottorfamaumberto.it/specialista-mastopessi-roma-aprilia/)
 
 - **Ginecomastia 1 - 1,5 ore · ripresa 7 - 10 giorni**
 
 L’aumento del volume della regione mammaria maschile può dipendere da tessuto ghiandolare, adiposo o da una combinazione dei due. La scelta di un trattamento…
 
-[Leggi la scheda: Ginecomastia](https://www.dottorfamaumberto.it/ginecomastia-roma-aprilia/)
+[Scheda del trattamento: Ginecomastia](https://www.dottorfamaumberto.it/ginecomastia-roma-aprilia/)
 
 ## Viso
 
@@ -52,44 +52,44 @@ L’aumento del volume della regione mammaria maschile può dipendere da tessuto
 
 Il lifting facciale è un insieme di tecniche chirurgiche finalizzate a riposizionare i tessuti del volto e, secondo il caso, del collo. La scelta della…
 
-[Leggi la scheda: Lifting facciale](https://www.dottorfamaumberto.it/lifting-facciale-roma/)
+[Scheda del trattamento: Lifting facciale](https://www.dottorfamaumberto.it/lifting-facciale-roma/)
 
 - **Rinoplastica 1 - 1,5 ore · ripresa 7 giorni**
 
 La rinoplastica modifica la forma e le proporzioni del naso attraverso procedure chirurgiche personalizzate. Quando sono presenti disturbi respiratori, è…
 
-[Leggi la scheda: Rinoplastica](https://www.dottorfamaumberto.it/rinoplastica-aprilia-roma/)
+[Scheda del trattamento: Rinoplastica](https://www.dottorfamaumberto.it/rinoplastica-aprilia-roma/)
 
 - **Blefaroplastica 30 - 60 minuti · ripresa 7 giorni**
 
 La blefaroplastica è un intervento sulle palpebre che può correggere selezionati eccessi cutanei e alterazioni dei compartimenti adiposi. La valutazione deve…
 
-[Leggi la scheda: Blefaroplastica](https://www.dottorfamaumberto.it/blefaroplastica-roma-aprilia/)
+[Scheda del trattamento: Blefaroplastica](https://www.dottorfamaumberto.it/blefaroplastica-roma-aprilia/)
 
 - **Lipofilling 1 ora · ripresa 24 ore**
 
 Il lipofilling utilizza tessuto adiposo prelevato dal paziente e trasferito in un’area ricevente per specifici obiettivi di ripristino o incremento…
 
-[Leggi la scheda: Lipofilling](https://www.dottorfamaumberto.it/lipofilling/)
+[Scheda del trattamento: Lipofilling](https://www.dottorfamaumberto.it/lipofilling/)
 
 - **Cheiloplastica 10 - 30 min · ripresa 24 - 72 ore**
 
 Con il termine cheiloplastica si indicano procedure chirurgiche che interessano forma, volume o continuità anatomica delle labbra. Il tipo di intervento e gli…
 
-[Leggi la scheda: Cheiloplastica](https://www.dottorfamaumberto.it/cheiloplastica-roma/)
+[Scheda del trattamento: Cheiloplastica](https://www.dottorfamaumberto.it/cheiloplastica-roma/)
 
 - Orecchio e lobo auricolare
 - **Otoplastica 1 ora · ripresa 7 giorni**
 
 L’otoplastica comprende tecniche chirurgiche per modificare specifiche caratteristiche del padiglione auricolare, fra cui prominenza, asimmetria o alterazioni…
 
-[Leggi la scheda: Otoplastica](https://www.dottorfamaumberto.it/specialista-otoplastica-roma-aprilia/)
+[Scheda del trattamento: Otoplastica](https://www.dottorfamaumberto.it/specialista-otoplastica-roma-aprilia/)
 
 - **Chirurgia riparativa del lobo auricolare**
 
 La chirurgia riparativa del lobo corregge la schisi del lobo dell’orecchio, il foro dell’orecchino allargato e gli esiti di lacerazioni. Di norma si esegue in anestesia locale; la tecnica viene scelta in base al tipo di lesione e alla forma del lobo.
 
-[Leggi la scheda: Chirurgia riparativa del lobo auricolare](https://www.dottorfamaumberto.it/chirurgia-riparativa-lobo-auricolare-roma-aprilia/)
+[Scheda del trattamento: Chirurgia riparativa del lobo auricolare](https://www.dottorfamaumberto.it/chirurgia-riparativa-lobo-auricolare-roma-aprilia/)
 
 ## Corpo
 
@@ -99,31 +99,31 @@ La chirurgia riparativa del lobo corregge la schisi del lobo dell’orecchio, il
 
 L’addominoplastica è un intervento chirurgico che può correggere l’eccesso di cute e modificare il profilo addominale. In casi selezionati comprende il…
 
-[Leggi la scheda: Addominoplastica](https://www.dottorfamaumberto.it/specialista-addominoplastica-roma-aprilia/)
+[Scheda del trattamento: Addominoplastica](https://www.dottorfamaumberto.it/specialista-addominoplastica-roma-aprilia/)
 
 - **Miniaddominoplastica 1 ora · ripresa 7 giorni**
 
 La miniaddominoplastica è una procedura chirurgica più limitata rispetto all’addominoplastica completa, indicata in alcune situazioni con eccesso cutaneo…
 
-[Leggi la scheda: Miniaddominoplastica](https://www.dottorfamaumberto.it/miniaddominoplastica-roma/)
+[Scheda del trattamento: Miniaddominoplastica](https://www.dottorfamaumberto.it/miniaddominoplastica-roma/)
 
 - **Liposuzione e liposcultura 1 - 2 ore · ripresa 3 - 7 giorni**
 
 Liposuzione e liposcultura sono procedure chirurgiche finalizzate a rimodellare depositi adiposi localizzati. Non sono trattamenti dell’obesità e non…
 
-[Leggi la scheda: Liposuzione e liposcultura](https://www.dottorfamaumberto.it/liposuzione-specialista-trattamento-liposcultura-roma-aprilia/)
+[Scheda del trattamento: Liposuzione e liposcultura](https://www.dottorfamaumberto.it/liposuzione-specialista-trattamento-liposcultura-roma-aprilia/)
 
 - **Lifting delle cosce 2 ore · ripresa 14 - 21 giorni**
 
 Il lifting delle cosce è una procedura chirurgica che può rimuovere cute in eccesso e rimodellare la regione delle cosce, soprattutto quando la lassità…
 
-[Leggi la scheda: Lifting delle cosce](https://www.dottorfamaumberto.it/lifting-cosce-braccia-aprilia-roma/)
+[Scheda del trattamento: Lifting delle cosce](https://www.dottorfamaumberto.it/lifting-cosce-braccia-aprilia-roma/)
 
 - **Lifting delle braccia 1 - 2 ore · ripresa 14 - 21 giorni**
 
 La brachioplastica, o lifting delle braccia, è un intervento chirurgico volto a ridurre la cute in eccesso nella parte superiore delle braccia, quando il…
 
-[Leggi la scheda: Lifting delle braccia](https://www.dottorfamaumberto.it/lifting-delle-braccia/)
+[Scheda del trattamento: Lifting delle braccia](https://www.dottorfamaumberto.it/lifting-delle-braccia/)
 
 ## Genitali esterni femminili
 
@@ -133,7 +133,7 @@ La brachioplastica, o lifting delle braccia, è un intervento chirurgico volto a
 
 La labioplastica riduttiva modifica dimensioni e forma delle piccole labbra. Forma, colore e dimensioni dei genitali esterni variano molto da persona a persona: la visita serve a distinguere un disturbo funzionale o una richiesta estetica dalla normale variabilità anatomica e a valutare se l’intervento sia indicato.
 
-[Leggi la scheda: Labioplastica e chirurgia dei genitali esterni femminili](https://www.dottorfamaumberto.it/chirurgia-genitali-esterni-femminili-roma-aprilia/)
+[Scheda del trattamento: Labioplastica e chirurgia dei genitali esterni femminili](https://www.dottorfamaumberto.it/chirurgia-genitali-esterni-femminili-roma-aprilia/)
 
 Domande frequenti
 
@@ -177,7 +177,7 @@ Chirurgia estetica 4 settembre 2024
 
 di **Dott. Umberto Fama**
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

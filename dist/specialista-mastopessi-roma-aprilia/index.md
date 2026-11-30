@@ -1,6 +1,6 @@
 ---
 title: "Mastopessi a Roma e Aprilia"
-description: "Sei alla ricerca di un chirurgo estetico specialista in mastopessi a Roma e Aprilia? Contatta il dott. Umberto Fama per un appuntamento conoscitivo"
+description: "Mastopessi: indicazioni nel seno ptosico, tecniche, eventuale associazione con protesi, cicatrici, decorso e rischi. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/specialista-mastopessi-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/specialista-mastopessi-roma-aprilia/"
 ---
@@ -17,7 +17,7 @@ La mastopessi mira a riposizionare e rimodellare un seno disceso, intervenendo s
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Mastopessi) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Mastopessi) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -37,8 +37,8 @@ Ripresa attività
 
 14 giorni
 
-- [Scarica fascicolo informativo dell'intervento, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/MASTOPESSI_compressed.pdf)
-- [Scarica fascicolo informativo: mastopessi e mastoplastica additiva, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/MASTOPESSI-E-MASTOPLASTICA-ADDITIVA_compressed.pdf)
+- [Fascicolo informativo dell'intervento, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/MASTOPESSI_compressed.pdf)
+- [Fascicolo informativo: mastopessi e mastoplastica additiva, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/MASTOPESSI-E-MASTOPLASTICA-ADDITIVA_compressed.pdf)
 
 01
 
@@ -135,7 +135,7 @@ Sì, le modificazioni corporee successive possono cambiare la forma mammaria.
 
 Non esiste una durata garantita: incidono caratteristiche individuali, peso e tempo.
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

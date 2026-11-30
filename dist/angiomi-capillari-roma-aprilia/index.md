@@ -17,7 +17,7 @@ Angiomi e altre lesioni vascolari della pelle comprendono quadri differenti per 
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Angiomi%20e%20capillari) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Angiomi%20e%20capillari) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -79,11 +79,11 @@ Le valutazioni sono disponibili nelle sedi di Roma e Aprilia secondo l’agenda.
 
 Per approfondire la possibilità di un trattamento, può prenotare una visita dedicata ad angiomi e capillari selezionando la sede di valutazione oppure chiedere un contatto con la segreteria. La consulenza serve a verificare l’appropriatezza clinica, non comporta l’automatica indicazione a una procedura.
 
-[Guarda su YouTube: Video: Angiomi e capillari (video 1) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=zby0g5azJhA)
+[Video su YouTube: Video: Angiomi e capillari (video 1) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=zby0g5azJhA)
 
-[Guarda su YouTube: Video: Angiomi e capillari (video 2) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=P7pFvcRvtTg)
+[Video su YouTube: Video: Angiomi e capillari (video 2) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=P7pFvcRvtTg)
 
-[Guarda su YouTube: Video: Angiomi e capillari (video 3) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=xdvyXVcGCQ0)
+[Video su YouTube: Video: Angiomi e capillari (video 3) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=xdvyXVcGCQ0)
 
 Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 19 febbraio 2024
 
@@ -149,7 +149,7 @@ Trattamenti laser 5 febbraio 2025
 
 di **Dott. Umberto Fama**
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

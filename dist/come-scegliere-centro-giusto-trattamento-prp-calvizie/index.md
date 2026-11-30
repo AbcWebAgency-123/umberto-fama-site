@@ -44,9 +44,9 @@ Articolo a cura del **Dott. Umberto Fama** Pubblicato il 22 giugno 2024 · aggio
 
 Il trattamento di cui si parla
 
-[![PRP cuoio capelluto – terapia dell’alopecia](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/prp-cuoio-capelluto-400x250.jpeg) PRP PRP cuoio capelluto (alopecia) 30-60 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/trattamento-prp-roma-cuoio-capelluto-terapia-alopecia/)
+[![PRP cuoio capelluto – terapia dell’alopecia](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/prp-cuoio-capelluto-400x250.jpeg) PRP PRP cuoio capelluto (alopecia) 30-60 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/trattamento-prp-roma-cuoio-capelluto-terapia-alopecia/)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

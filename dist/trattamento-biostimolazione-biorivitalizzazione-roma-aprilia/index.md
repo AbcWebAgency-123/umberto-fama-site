@@ -17,7 +17,7 @@ Biostimolazione e biorivitalizzazione sono espressioni utilizzate per descrivere
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Biostimolazione%20e%20biorivitalizzazione) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Biostimolazione%20e%20biorivitalizzazione) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -79,7 +79,7 @@ Il Dott. Umberto Fama riceve nelle sedi di Roma (Centocelle/Prenestina, Flaminio
 
 Le visite preliminari per chirurgia plastica ed estetica, chirurgia dermatologica, medicina estetica, trattamenti laser e PRP sono gratuite. Fanno eccezione le valutazioni per nutrizione e gli specifici percorsi clinici per la cellulite: la segreteria fornisce le informazioni prima della prenotazione. La prima visita non comprende automaticamente un trattamento.
 
-[Guarda su YouTube: Video: Biostimolazione e biorivitalizzazione (si apre in una nuova scheda)](https://www.youtube.com/watch?v=1OKztuzH1l0)
+[Video su YouTube: Video: Biostimolazione e biorivitalizzazione (si apre in una nuova scheda)](https://www.youtube.com/watch?v=1OKztuzH1l0)
 
 Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 5 marzo 2024
 
@@ -139,7 +139,7 @@ Medicina estetica 10 aprile 2024
 
 di **Dott. Umberto Fama**
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

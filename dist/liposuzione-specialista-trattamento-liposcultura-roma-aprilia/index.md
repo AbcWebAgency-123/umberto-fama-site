@@ -1,6 +1,6 @@
 ---
 title: "Liposuzione e liposcultura Roma Aprilia"
-description: "Il trattamento di liposcultura viene eseguito per asportare gli eccessi di tessuto adiposo localizzati in sedi diverse: contattami per un appuntamento!"
+description: "Liposuzione e liposcultura per depositi adiposi localizzati: indicazioni, anestesia, decorso, rischi e limiti. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/liposuzione-specialista-trattamento-liposcultura-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/liposuzione-specialista-trattamento-liposcultura-roma-aprilia/"
 ---
@@ -17,7 +17,7 @@ Liposuzione e liposcultura sono procedure chirurgiche finalizzate a rimodellare 
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Liposuzione%20e%20liposcultura) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Liposuzione%20e%20liposcultura) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -37,7 +37,7 @@ Ripresa attività
 
 3 - 7 giorni
 
-- [Scarica fascicolo informativo dell'intervento, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/LIPOSCULTURA_compressed.pdf)
+- [Fascicolo informativo dell'intervento, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/LIPOSCULTURA_compressed.pdf)
 
 01
 
@@ -137,7 +137,7 @@ Dipende da valutazione clinica, quantità di tessuto e sicurezza procedurale.
 
 Variazioni di peso successive possono modificare il risultato.
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

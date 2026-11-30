@@ -45,10 +45,10 @@ Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggi
 
 Il trattamento di cui si parla
 
-[![Chirurgia micrografica di Mohs](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_204050667-400x250.jpeg) Nei e chirurgia dermatologica Chirurgia micrografica di Mohs Leggi la scheda](https://www.dottorfamaumberto.it/chirurgia-micrografica-di-mohs/)
-[![Asportazione di tumori cutanei](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_204050667-400x250.jpeg) Nei e chirurgia dermatologica Tumori cutanei 10 - 30 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/asportazione-tumori-cutanei-roma-aprilia/)
+[![Chirurgia micrografica di Mohs](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_204050667-400x250.jpeg) Nei e chirurgia dermatologica Chirurgia micrografica di Mohs Scheda del trattamento](https://www.dottorfamaumberto.it/chirurgia-micrografica-di-mohs/)
+[![Asportazione di tumori cutanei](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_204050667-400x250.jpeg) Nei e chirurgia dermatologica Tumori cutanei 10 - 30 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/asportazione-tumori-cutanei-roma-aprilia/)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

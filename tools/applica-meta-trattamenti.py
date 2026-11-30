@@ -38,6 +38,19 @@ PAGINE = {
  "angiomi-capillari-roma-aprilia": dict(meta="Angiomi e capillari cutanei: diagnosi e scelta tra osservazione, laser vascolare o asportazione, con numero di sedute e limiti. Roma e Aprilia."),
  "mastoplastica-additiva-roma-parioli-aprilia": dict(meta="Mastoplastica additiva: scelta delle protesi e della sede di inserimento, decorso, rischi come la contrattura capsulare e controlli nel tempo. Roma e Aprilia."),
  "tossina-botulinica-roma-aprilia": dict(meta="Tossina botulinica per le rughe d’espressione: zone trattate, durata dell’effetto, effetti indesiderati e limiti. Visita a Roma e Aprilia."),
+ # Pagine con meta description in seconda persona («Sei alla ricerca…? Contattami!»)
+ "asportazione-cisti-roma-aprilia": dict(meta=f"Cisti cutanee: valutazione clinica, quando è indicata l’asportazione chirurgica, esame istologico, cicatrice e decorso. {R}"),
+ "depilazione-laser-roma-aprilia": dict(meta=f"Epilazione laser: valutazione di fototipo e tipo di pelo, numero di sedute, riduzione duratura dei peli, limiti ed effetti indesiderati. {R}"),
+ "dietologia-percorsi-detox-roma-aprilia": dict(meta="Valutazione nutrizionale e percorsi alimentari personalizzati, nel rispetto delle condizioni cliniche individuali. Roma e Aprilia."),
+ "fotoringiovanimento-roma-aprilia": dict(meta=f"Fotoringiovanimento con luce pulsata: macchie solari, capillari superficiali e qualità della pelle, numero di sedute, limiti e cautele. {R}"),
+ "rimozione-laser-tatuaggi-roma-aprilia": dict(meta=f"Rimozione laser dei tatuaggi: fattori che influenzano il risultato, numero di sedute, limiti ed effetti indesiderati. {R}"),
+ "specialista-mastopessi-roma-aprilia": dict(meta=f"Mastopessi: indicazioni nel seno ptosico, tecniche, eventuale associazione con protesi, cicatrici, decorso e rischi. {R}"),
+ "specialista-otoplastica-roma-aprilia": dict(meta=f"Otoplastica per orecchie prominenti o asimmetriche: indicazioni, tecnica, anestesia, decorso e possibili complicanze. {R}"),
+ "teleangectasie-varici-roma-aprilia": dict(meta=f"Teleangectasie e vene superficiali: valutazione delle cause e opzioni come scleroterapia e laser, con limiti e cautele. {R}"),
+ "trattamento-laser-iperpigmentazioni-macchie-pelle-roma-aprilia": dict(meta=f"Macchie della pelle: diagnosi prima del trattamento, scelta tra laser e luce pulsata, limiti nel melasma e cautele. {R}"),
+ "trattamento-laser-smagliature-roma-aprilia": dict(meta=f"Laser per smagliature: indicazioni per smagliature rosse e bianche, numero di sedute, recupero, risultati attesi e limiti. {R}"),
+ "liposuzione-specialista-trattamento-liposcultura-roma-aprilia": dict(meta=f"Liposuzione e liposcultura per depositi adiposi localizzati: indicazioni, anestesia, decorso, rischi e limiti. {R}"),
+ "miniaddominoplastica-roma": dict(meta=f"Miniaddominoplastica: quando può essere indicata per l’eccesso cutaneo dell’addome inferiore, cicatrice, decorso e rischi. {R}"),
 }
 def sostituisci_meta(slug, url, vecchia, nuova):
     """Solo nei contesti di descrizione (meta, og, twitter, JSON-LD, front matter, llms, ai-catalog):
@@ -46,9 +59,8 @@ def sostituisci_meta(slug, url, vecchia, nuova):
     e_v, e_n = html.escape(vecchia), html.escape(nuova)
     ph, pm = DIST / slug / "index.html", DIST / slug / "index.md"
     h = ab.leggi(ph); o = h
-    for v, nn in ((e_v, e_n), (vecchia, nuova)):
-        h = re.sub(r'(<meta (?:name|property)="(?:description|og:description|twitter:description)" content=")' + re.escape(v) + '"',
-                   lambda m: m.group(1) + nn + '"', h)
+    h = re.sub(r'(<meta (?:name|property)="(?:description|og:description|twitter:description)" content=")([^"]*)"',
+               lambda m: m.group(1) + (e_n if html.unescape(m.group(2)) == vecchia else m.group(2)) + '"', h)
     jv, jn = json.dumps(vecchia, ensure_ascii=False)[1:-1], json.dumps(nuova, ensure_ascii=False)[1:-1]
     h = h.replace(f'"description": "{jv}"', f'"description": "{jn}"')
     if h != o: ab.scrivi(ph, h); n += 1
@@ -69,6 +81,7 @@ def main():
         h = ab.leggi(ph); url = f"{SITO}/{slug}/"
         vb = html.unescape(re.search(r"<title>(.*?)</title>", h).group(1)).replace(FIRMA, "").strip()
         vm = html.unescape(re.search(r'<meta name="description" content="([^"]*)"', h).group(1))
+        if vm != d["meta"] and html.unescape(vm) == d["meta"]: vm = d["meta"]
         vh = html.unescape(re.sub(r"<[^>]+>", "", re.search(r"<h1[^>]*>(.*?)</h1>", h, re.S).group(1))).replace("\xa0", " ").strip()
         out = []
         if "breve" in d and d["breve"] != vb:

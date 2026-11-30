@@ -45,9 +45,9 @@ Articolo a cura del **Dott. Umberto Fama** Pubblicato il 10 aprile 2024 · aggio
 
 Il trattamento di cui si parla
 
-[![Biostimolazione e biorivitalizzazione](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_243662930-400x250.jpeg) Viso Biostimolazione e biorivitalizzazione 10 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/trattamento-biostimolazione-biorivitalizzazione-roma-aprilia/)
+[![Biostimolazione e biorivitalizzazione](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_243662930-400x250.jpeg) Viso Biostimolazione e biorivitalizzazione 10 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/trattamento-biostimolazione-biorivitalizzazione-roma-aprilia/)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

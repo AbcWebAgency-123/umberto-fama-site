@@ -18,7 +18,7 @@
     burger.addEventListener("click",function(){
       var open=menu.classList.toggle("open");
       burger.setAttribute("aria-expanded",open?"true":"false");
-      burger.setAttribute("aria-label",open?"Chiudi il menu":"Apri il menu");
+      burger.setAttribute("aria-label",open?"Menu principale":"Menu principale");
       document.body.style.overflow=open&&window.innerWidth<=1200?"hidden":"";
     });
     document.addEventListener("keydown",function(e){ if(e.key==="Escape"&&menu.classList.contains("open")){ burger.click(); burger.focus(); } });

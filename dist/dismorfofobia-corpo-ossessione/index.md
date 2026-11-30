@@ -55,7 +55,7 @@ La dismorfofobia può avere ripercussioni importanti, ma può essere affrontata 
 
 Articolo a cura del **Dott. Umberto Fama** Pubblicato il 7 agosto 2024 · aggiornato il 30 novembre 2026
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

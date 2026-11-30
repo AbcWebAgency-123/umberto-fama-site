@@ -234,7 +234,7 @@ Il PRP è utilizzato soprattutto nell’alopecia androgenetica, in associazione 
 
 di **Dott. Umberto Fama**
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

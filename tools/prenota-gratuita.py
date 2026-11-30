@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Novembre 2026: «Prenota una visita gratuita», blocco «Come desidera contattarmi?» e nuova barra mobile.
+"""Novembre 2026: «Prenoti una visita gratuita» (etichette in forma di cortesia: vedi tools/forma-lei.py), blocco «Come desidera contattarmi?» e nuova barra mobile.
 Idempotente: si può rilanciare senza duplicare nulla. Uso: python3 tools/prenota-gratuita.py [dist]"""
 import pathlib, re, sys
 
@@ -35,9 +35,9 @@ GRATUITA_MD = GRATUITA.replace("<strong>", "**").replace("</strong>", "**")
 
 def mbar(href: str) -> str:
     return ('<nav class="mbar" aria-label="Contatti rapidi">\n'
-            f'  <a class="go" href="{href}">{I_CAL}Prenota</a>\n'
+            f'  <a class="go" href="{href}">{I_CAL}Prenotazione</a>\n'
             f'  <a href="{WA}" target="_blank" rel="noopener">{I_WA}WhatsApp{NT}</a>\n'
-            f'  <a href="tel:+393205676353">{I_TEL}Chiama</a>\n'
+            f'  <a href="tel:+393205676353">{I_TEL}Telefono</a>\n'
             '</nav>')
 
 MBAR_RE = re.compile(r'<nav class="mbar" aria-label="Contatti rapidi">.*?</nav>', re.S)
@@ -47,7 +47,7 @@ for p in sorted(DIST.rglob("*.html")):
     rel = p.relative_to(DIST).parent.as_posix()
     s = p.read_text(encoding="utf-8"); o = s
     if rel.split("/")[0] not in NUTRIZIONE:
-        s, k = re.subn(r'(<a\b[^>]*>)Prenota una visita(</a>)', r'\1Prenota una visita gratuita\2', s)
+        s, k = re.subn(r'(<a\b[^>]*>)Prenoti una visita(</a>)', r'\1Prenoti una visita gratuita\2', s)
         conti["pulsanti"] += k
     if MBAR_RE.search(s):
         s = MBAR_RE.sub(mbar("#prenota" if rel == "contatti" else "/contatti/"), s, count=1)
@@ -59,7 +59,7 @@ for p in sorted(DIST.rglob("*.html")):
 p = DIST / "contatti/index.html"; s = p.read_text(encoding="utf-8")
 if 'class="scelte"' not in s:
     for a, b in [
-        ('<p class="eye">Prenota</p>\n  <h1>Chieda una <em>visita</em></h1>',
+        ('<p class="eye">Prenotazione</p>\n  <h1>Chieda una <em>visita</em></h1>',
          '<p class="eye">Contatti e prenotazioni</p>\n  <h1>Prenoti una visita <em>gratuita</em></h1>'),
         ('<p class="lead">La prenotazione on-line dell’appuntamento avviene sull’agenda digitale di Mio Dottore: scelga data e sede, riceverà una e-mail di conferma. Oppure scriva su WhatsApp o chiami la segreteria.</p>',
          f'<p class="lead">{GRATUITA}</p>'),
@@ -67,7 +67,7 @@ if 'class="scelte"' not in s:
         assert a in s, a[:50]; s = s.replace(a, b)
     s, k = re.subn(r'\n  <p class="ph-cta">.*?</p>\n', '\n' + scelte("h2") + '\n', s, count=1, flags=re.S); assert k == 1
     s = s.replace('<title>Contatti | Dott. Umberto Fama</title>', '<title>Prenoti una visita gratuita | Dott. Umberto Fama</title>')
-    s = s.replace('content="Prenota una visita con il Dott. Umberto Fama: agenda online MioDottore, WhatsApp, telefoni e le quattro sedi di Roma e Aprilia."',
+    s = s.replace('content="Prenoti una visita con il Dott. Umberto Fama: agenda online MioDottore, WhatsApp, telefoni e le quattro sedi di Roma e Aprilia."',
                   'content="Prenoti una visita gratuita con il Dott. Umberto Fama (esclusa la visita nutrizionale): agenda online MioDottore, WhatsApp, telefono e le quattro sedi di Roma e Aprilia."')
     p.write_text(s, encoding="utf-8")
 
@@ -92,7 +92,7 @@ SC_MD = ("### Come desidera contattarmi?\n\nScelga la modalità più adatta alle
 p = DIST / "contatti/index.md"; m = p.read_text(encoding="utf-8")
 if "Come desidera contattarmi" not in m:
     m = m.replace("# Chieda una visita", "# Prenoti una visita gratuita")
-    m, k = re.subn(r"La prenotazione on-line dell’appuntamento avviene.*?\n\n\[Prenota su MioDottore[^\n]*\n", GRATUITA_MD + "\n\n" + SC_MD, m, count=1, flags=re.S); assert k == 1
+    m, k = re.subn(r"La prenotazione on-line dell’appuntamento avviene.*?\n\n\[Prenoti su MioDottore[^\n]*\n", GRATUITA_MD + "\n\n" + SC_MD, m, count=1, flags=re.S); assert k == 1
     p.write_text(m, encoding="utf-8")
 p = DIST / "index.md"; m = p.read_text(encoding="utf-8")
 if "Come desidera contattarmi" not in m:
@@ -101,7 +101,7 @@ if "Come desidera contattarmi" not in m:
     p.write_text(m, encoding="utf-8")
 for p in DIST.rglob("*.md"):
     if p.parent.name in NUTRIZIONE: continue
-    m = p.read_text(encoding="utf-8"); n = re.sub(r"\[Prenota una visita\]", "[Prenota una visita gratuita]", m)
+    m = p.read_text(encoding="utf-8"); n = re.sub(r"\[Prenoti una visita\]", "[Prenoti una visita gratuita]", m)
     if n != m: p.write_text(n, encoding="utf-8")
 
 print(conti)

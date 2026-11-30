@@ -17,7 +17,7 @@ Il lifting facciale è un insieme di tecniche chirurgiche finalizzate a riposizi
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Lifting%20facciale) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Lifting%20facciale) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -37,8 +37,8 @@ Ripresa attività
 
 7 - 10 giorni
 
-- [Scarica fascicolo informativo del lifting facciale e cervicale, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/LIFTING-FACCIALE-E-CERVICALE_compressed.pdf)
-- [Scarica fascicolo informativo del LIFTING MEDIO FACCIALE, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/LIFTING-MEDIO-FACCIALE_compressed.pdf)
+- [Fascicolo informativo del lifting facciale e cervicale, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/LIFTING-FACCIALE-E-CERVICALE_compressed.pdf)
+- [Fascicolo informativo del LIFTING MEDIO FACCIALE, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/LIFTING-MEDIO-FACCIALE_compressed.pdf)
 
 01
 
@@ -136,7 +136,7 @@ In alcuni casi sì, dopo valutazione clinica e dei rischi.
 
 La tempistica varia secondo tecnica e recupero individuale.
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

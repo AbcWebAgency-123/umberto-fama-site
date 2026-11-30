@@ -76,7 +76,7 @@ Le sedi
 
 Durante la visita raccogliamo le informazioni cliniche necessarie, definiamo il problema e discutiamo le opzioni disponibili. Se viene indicato un trattamento, vengono spiegate le modalità organizzative, i rischi principali, le alternative e il percorso dei controlli. La sede in cui si effettua la visita può essere diversa da quella in cui si svolge una procedura chirurgica o strumentale.
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

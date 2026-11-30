@@ -1,6 +1,6 @@
 ---
 title: "Contatti"
-description: "Prenota una visita con il Dott. Umberto Fama: agenda online MioDottore, WhatsApp, telefoni e le quattro sedi di Roma e Aprilia."
+description: "Prenoti una visita con il Dott. Umberto Fama: agenda online MioDottore, WhatsApp, telefoni e le quattro sedi di Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/contatti/"
 canonical: "https://www.dottorfamaumberto.it/contatti/"
 ---
@@ -8,7 +8,7 @@ canonical: "https://www.dottorfamaumberto.it/contatti/"
 - [Home](https://www.dottorfamaumberto.it/)
 - Contatti
 
-Prenota
+Contatti e prenotazioni
 
 # Prenoti una visita gratuita
 
@@ -28,7 +28,7 @@ Le sedi
 
 ## Dove ricevo
 
-[Scopri dove ricevo](https://www.dottorfamaumberto.it/dove-siamo/)
+[Tutte le sedi](https://www.dottorfamaumberto.it/dove-siamo/)
 
 Mappa schematica. Aprilia, a sud di Roma, è fuori scala.
 

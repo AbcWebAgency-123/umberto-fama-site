@@ -45,9 +45,9 @@ Articolo a cura del **Dott. Umberto Fama** Pubblicato il 20 novembre 2024 · agg
 
 Il trattamento di cui si parla
 
-[![Cicatrici, cheloidi, esiti di acne](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_313925033-400x250.jpeg) Pelle e laser Cicatrici, cheloidi, esiti acne 10 - 30 minuti · ripresa immediata Leggi la scheda](https://www.dottorfamaumberto.it/cicatrici-cheloidi-esiti-acne-roma-aprilia/)
+[![Cicatrici, cheloidi, esiti di acne](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_313925033-400x250.jpeg) Pelle e laser Cicatrici, cheloidi, esiti acne 10 - 30 minuti · ripresa immediata Scheda del trattamento](https://www.dottorfamaumberto.it/cicatrici-cheloidi-esiti-acne-roma-aprilia/)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

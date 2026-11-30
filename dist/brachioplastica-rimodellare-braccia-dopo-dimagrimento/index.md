@@ -69,10 +69,10 @@ Articolo a cura del **Dott. Umberto Fama** Pubblicato il 11 dicembre 2024 · agg
 
 Il trattamento di cui si parla
 
-[![Lifting delle braccia](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_274535517-400x250.jpeg) Corpo Lifting delle braccia 1 - 2 ore · ripresa 14 - 21 giorni Leggi la scheda](https://www.dottorfamaumberto.it/lifting-delle-braccia/)
-[![Lifting delle cosce](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_57238871-400x250.jpeg) Corpo Lifting delle cosce 2 ore · ripresa 14 - 21 giorni Leggi la scheda](https://www.dottorfamaumberto.it/lifting-cosce-braccia-aprilia-roma/)
+[![Lifting delle braccia](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_274535517-400x250.jpeg) Corpo Lifting delle braccia 1 - 2 ore · ripresa 14 - 21 giorni Scheda del trattamento](https://www.dottorfamaumberto.it/lifting-delle-braccia/)
+[![Lifting delle cosce](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_57238871-400x250.jpeg) Corpo Lifting delle cosce 2 ore · ripresa 14 - 21 giorni Scheda del trattamento](https://www.dottorfamaumberto.it/lifting-cosce-braccia-aprilia-roma/)
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 

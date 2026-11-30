@@ -14,7 +14,7 @@ III · 11 trattamenti
 
 Non esiste un laser adatto a ogni problema cutaneo. La scelta dipende dalla diagnosi, dal fototipo, dall’area da trattare, da eventuali terapie e dal bilancio fra benefici, rischi e tempi di recupero.
 
-[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/) La visita di medicina estetica è gratuita.
+[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/) La visita di medicina estetica è gratuita.
 
 ## Pelle e laser
 
@@ -24,67 +24,67 @@ Non esiste un laser adatto a ogni problema cutaneo. La scelta dipende dalla diag
 
 Il laser frazionato tratta porzioni microscopiche di cute lasciando aree circostanti non direttamente esposte.
 
-[Leggi la scheda: Laser frazionato](https://www.dottorfamaumberto.it/laser-frazionato-roma-aprilia/)
+[Scheda del trattamento: Laser frazionato](https://www.dottorfamaumberto.it/laser-frazionato-roma-aprilia/)
 
 - **Rughe e skin resurfacing 30 - 60 minuti · ripresa immediata**
 
 Il resurfacing laser è una possibilità per migliorare selezionate alterazioni della superficie cutanea. Le procedure non sono equivalenti: profondità di trattamento, tempi di recupero e rischi cambiano in base al dispositivo, all’area e al grado di fotodanneggiamento.
 
-[Leggi la scheda: Rughe e skin resurfacing](https://www.dottorfamaumberto.it/rughe-ringiovanimento-cutaneo-laser-skin-resurfacing-roma-aprilia/)
+[Scheda del trattamento: Rughe e skin resurfacing](https://www.dottorfamaumberto.it/rughe-ringiovanimento-cutaneo-laser-skin-resurfacing-roma-aprilia/)
 
 - **Cicatrici, cheloidi, esiti acne 10 - 30 minuti · ripresa immediata**
 
 Le cicatrici hanno origini e caratteristiche diverse: atrofiche, ipertrofiche, cheloidee o associate a retrazioni. Una visita serve a distinguere il tipo di esito e scegliere fra procedure laser, trattamenti combinati e, quando opportuno, chirurgia correttiva.
 
-[Leggi la scheda: Cicatrici, cheloidi, esiti acne](https://www.dottorfamaumberto.it/cicatrici-cheloidi-esiti-acne-roma-aprilia/)
+[Scheda del trattamento: Cicatrici, cheloidi, esiti acne](https://www.dottorfamaumberto.it/cicatrici-cheloidi-esiti-acne-roma-aprilia/)
 
 - **Iperpigmentazioni e macchie 10 minuti · ripresa immediata**
 
 La comparsa di una macchia della pelle può dipendere da lentigo solari, discromie post-infiammatorie, melasma o lesioni che richiedono un diverso percorso diagnostico. Prima di scegliere luce pulsata o laser, è fondamentale riconoscerne la natura.
 
-[Leggi la scheda: Iperpigmentazioni e macchie](https://www.dottorfamaumberto.it/trattamento-laser-iperpigmentazioni-macchie-pelle-roma-aprilia/)
+[Scheda del trattamento: Iperpigmentazioni e macchie](https://www.dottorfamaumberto.it/trattamento-laser-iperpigmentazioni-macchie-pelle-roma-aprilia/)
 
 - **Smagliature (laser) 20 - 30 minuti · ripresa immediata**
 
 Le smagliature sono alterazioni della struttura dermica che possono comparire in relazione a crescita, variazioni di peso e altri fattori. Le opzioni laser possono contribuire a migliorare alcuni aspetti della texture o del colore, ma non garantiscono la cancellazione delle strie.
 
-[Leggi la scheda: Smagliature (laser)](https://www.dottorfamaumberto.it/trattamento-laser-smagliature-roma-aprilia/)
+[Scheda del trattamento: Smagliature (laser)](https://www.dottorfamaumberto.it/trattamento-laser-smagliature-roma-aprilia/)
 
 - **Rimozione tatuaggi 10 - 20 minuti · ripresa immediata**
 
 La rimozione di un tatuaggio con dispositivi laser dedicati è un percorso progressivo che dipende da colore, profondità, età del pigmento, fototipo e localizzazione. Non tutti i tatuaggi possono essere eliminati completamente e in alcuni casi residuano modificazioni cutanee.
 
-[Leggi la scheda: Rimozione tatuaggi](https://www.dottorfamaumberto.it/rimozione-laser-tatuaggi-roma-aprilia/)
+[Scheda del trattamento: Rimozione tatuaggi](https://www.dottorfamaumberto.it/rimozione-laser-tatuaggi-roma-aprilia/)
 
 - **Depilazione laser 10 - 30 minuti · ripresa immediata**
 
 L’epilazione laser mira a una riduzione duratura dei peli nelle aree trattate. I risultati dipendono da caratteristiche del follicolo, colore del pelo, fototipo, assetto ormonale e corretta selezione dei parametri.
 
-[Leggi la scheda: Depilazione laser](https://www.dottorfamaumberto.it/depilazione-laser-roma-aprilia/)
+[Scheda del trattamento: Depilazione laser](https://www.dottorfamaumberto.it/depilazione-laser-roma-aprilia/)
 
 - **Couperose e rosacea 10 - 20 minuti · ripresa immediata**
 
 La couperose descrive comunemente capillari evidenti e arrossamento del viso; la rosacea è una condizione infiammatoria cronica che può manifestarsi anche con papule, pustole e sintomi oculari. Tecnologie vascolari e luce pulsata possono trovare spazio in pazienti selezionati, ma non sostituiscono sempre il trattamento medico.
 
-[Leggi la scheda: Couperose e rosacea](https://www.dottorfamaumberto.it/couperose-rosacea-roma-aprilia/)
+[Scheda del trattamento: Couperose e rosacea](https://www.dottorfamaumberto.it/couperose-rosacea-roma-aprilia/)
 
 - **Teleangectasie e varici 10 - 20 minuti · ripresa immediata**
 
 I piccoli vasi visibili della cute possono avere cause differenti a seconda della sede e delle caratteristiche. I capillari del volto, quelli degli arti inferiori e le vere varici non sono lo stesso problema e non rientrano in un’unica indicazione laser.
 
-[Leggi la scheda: Teleangectasie e varici](https://www.dottorfamaumberto.it/teleangectasie-varici-roma-aprilia/)
+[Scheda del trattamento: Teleangectasie e varici](https://www.dottorfamaumberto.it/teleangectasie-varici-roma-aprilia/)
 
 - **Angiomi e capillari 10 minuti · ripresa immediata**
 
 Angiomi e altre lesioni vascolari della pelle comprendono quadri differenti per natura, profondità e comportamento. La scelta fra osservazione, laser, escissione o ulteriore valutazione dipende prima di tutto dalla diagnosi.
 
-[Leggi la scheda: Angiomi e capillari](https://www.dottorfamaumberto.it/angiomi-capillari-roma-aprilia/)
+[Scheda del trattamento: Angiomi e capillari](https://www.dottorfamaumberto.it/angiomi-capillari-roma-aprilia/)
 
 - **Nevi, verruche, cisti, fibromi 10 - 20 minuti · ripresa immediata**
 
 Neoformazioni cutanee apparentemente simili possono avere natura molto diversa. Prima di utilizzare un laser per rimuovere una lesione, il medico deve valutarne diagnosi, possibili alternative e necessità di un esame istologico. La distruzione di una lesione sospetta può compromettere il percorso diagnostico.
 
-[Leggi la scheda: Nevi, verruche, cisti, fibromi](https://www.dottorfamaumberto.it/nevi-verruche-cisti-fibromi-condilomi-roma-aprilia/)
+[Scheda del trattamento: Nevi, verruche, cisti, fibromi](https://www.dottorfamaumberto.it/nevi-verruche-cisti-fibromi-condilomi-roma-aprilia/)
 
 Domande frequenti
 
@@ -128,7 +128,7 @@ Trattamenti laser 8 gennaio 2025
 
 di **Dott. Umberto Fama**
 
-Prenota
+Prenotazione
 
 ## Chieda una visita
 
