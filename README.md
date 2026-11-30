@@ -45,7 +45,7 @@ Non serve nessuna build: `dist/` va caricata così com'è tramite il workflow `.
   con l'estratto). Dopo aver aggiunto un articolo alla pagina Blog: `python3 tools/home-blog.py`.
 - **Schede «Dal blog» nelle pagine** (sezioni `blog-rel`): `tools/correlati-schede.py` ricostruisce le schede dalla
   pagina Blog (con estratto, dalla più recente, senza la categoria se è la stessa per tutte); il CSS le mostra come
-  indice numerato (01, 02, 03…) con foto, titolo, estratto e freccia. Da rilanciare dopo `tools/correlati-trattamenti.py` o dopo
+  indice numerato (01, 02, 03…) con foto ad arco (come in home), titolo, estratto e freccia. Da rilanciare dopo `tools/correlati-trattamenti.py` o dopo
   aver cambiato titoli ed estratti degli articoli.
 - **Collegamenti interni del blog**: `tools/collega-blog.py` inserisce nei testi di `tools/blog-revisione/` i link
   contestuali verso le pagine trattamento e gli articoli affini (prima occorrenza della frase indicata);
