@@ -1032,3 +1032,13 @@ h1,h2,h3,h4,.faq summary{hyphens:auto;-webkit-hyphens:auto}
 .f-rev:hover small,.f-rev:focus-visible small{text-decoration:underline}
 .stelle-c{--s:18px;display:block;margin:2px auto 2px}
 .stelle-l{--s:26px;display:block;margin:6px auto 10px}
+/* «Come desidera contattarmi?»: hover più evidente (bordeaux come gli altri pulsanti, freccia che scorre) */
+.sc{transition:background-color .2s,border-color .2s,box-shadow .2s,transform .2s}
+.sc .chev{transition:transform .2s,opacity .2s}
+.sc:hover,.sc:focus-visible{border-color:var(--ink);background:#f3f8f5;box-shadow:0 10px 24px -16px rgba(10,32,27,.45);transform:translateY(-1px)}
+.sc:hover .chev,.sc:focus-visible .chev{transform:translateX(3px);opacity:1}
+.sc-go:hover,.sc-go:focus-visible{background:#49111c;border-color:#49111c;box-shadow:0 12px 26px -14px rgba(73,17,28,.6)}
+.sc-go:hover small,.sc-go:focus-visible small{color:#f1d9de}
+@media (prefers-reduced-motion:reduce){.sc,.sc .chev{transition:none}.sc:hover,.sc:focus-visible{transform:none}.sc:hover .chev,.sc:focus-visible .chev{transform:none}}
+.sc-go,.sc-go:hover,.sc-go:focus-visible,.sc-go:visited{color:#fff}
+.sc:hover,.sc:focus-visible{text-decoration:none}
