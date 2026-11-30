@@ -83,20 +83,26 @@
     if (!parole.length) return [];
     var ris = parole.map(risolvi);
     // voci del dizionario riconosciute: tutte le parole della chiave presenti nella ricerca
+    // A parità di lunghezza vince la chiave con le parole nello stesso ordine della ricerca
+    // («labbra piccole» ≠ «piccole labbra»).
     var attive = [], lmax = 0;
     IDX.diz.forEach(function (v, iv) {
-      var best = 0, fid = 1;
+      var best = 0, fid = 1, bord = 0;
       v._c.forEach(function (c) {
-        var ok = 1, f = 1;
+        var ok = 1, f = 1, pos = [];
         c.forEach(function (x) {
-          var m = 0;
-          ris.forEach(function (r) { if (r[x] && r[x] > m) m = r[x]; });
-          if (!m) ok = 0; else f = Math.min(f, m);
+          var m = 0, pi = -1;
+          ris.forEach(function (r, i) { if (r[x] && r[x] > m) { m = r[x]; pi = i; } });
+          if (!m) ok = 0; else { f = Math.min(f, m); pos.push(pi); }
         });
-        if (ok && (c.length > best || (c.length === best && f > fid))) { best = c.length; fid = f; }
+        if (!ok) return;
+        var ord = 1;
+        for (var i = 1; i < pos.length; i++) if (pos[i] <= pos[i - 1]) ord = 0;
+        if (c.length > best || (c.length === best && (ord > bord || (ord === bord && f > fid)))) { best = c.length; fid = f; bord = ord; }
       });
-      if (best) { attive.push([v, best, fid]); if (best > lmax) lmax = best; }
+      if (best) { attive.push([v, best, fid, bord]); if (best > lmax) lmax = best; }
     });
+    var ordmax = attive.some(function (a) { return a[1] === lmax && a[3]; });
     // parole in più suggerite dalle voci riconosciute
     var extra = [];
     attive.forEach(function (a) { a[0]._x.forEach(function (x) { if (VOCSET[x]) extra.push(x); }); });
@@ -120,7 +126,7 @@
         var pos = a[0].p.indexOf(d.u);
         // l'ordine delle pagine nel dizionario conta: la prima è la più pertinente.
         // Se una voce più specifica (più parole) è stata riconosciuta, le voci generiche non contano.
-        if (pos > -1 && (a[1] === lmax || lmax < 2)) { s += (120 - Math.min(pos, 6) * 12) * (a[1] === lmax ? 1 : 0.35) * a[2]; d._v = 1; }
+        if (pos > -1 && (a[1] === lmax || lmax < 2)) { s += (120 - Math.min(pos, 6) * 12) * (a[1] === lmax ? (ordmax && !a[3] ? 0.4 : 1) : 0.35) * a[2]; d._v = 1; }
       });
       if (s > 0) punti.push([s, d, d._v]); d._v = 0;
     });
