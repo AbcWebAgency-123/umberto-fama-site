@@ -1042,3 +1042,6 @@ h1,h2,h3,h4,.faq summary{hyphens:auto;-webkit-hyphens:auto}
 @media (prefers-reduced-motion:reduce){.sc,.sc .chev{transition:none}.sc:hover,.sc:focus-visible{transform:none}.sc:hover .chev,.sc:focus-visible .chev{transform:none}}
 .sc-go,.sc-go:hover,.sc-go:focus-visible,.sc-go:visited{color:#fff}
 .sc:hover,.sc:focus-visible{text-decoration:none}
+/* righe WhatsApp e telefono: hover bordeaux come il tasto principale */
+.sc:not(.sc-go):hover,.sc:not(.sc-go):focus-visible{background:#49111c;border-color:#49111c;color:#fff;box-shadow:0 12px 26px -14px rgba(73,17,28,.6)}
+.sc:not(.sc-go):hover small,.sc:not(.sc-go):focus-visible small{color:#f1d9de}
