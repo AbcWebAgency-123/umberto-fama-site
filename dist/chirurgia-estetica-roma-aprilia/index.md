@@ -85,7 +85,7 @@ L’otoplastica comprende tecniche chirurgiche per modificare specifiche caratte
 
 [Scheda del trattamento: Otoplastica](https://www.dottorfamaumberto.it/specialista-otoplastica-roma-aprilia/)
 
-- **Chirurgia riparativa del lobo auricolare**
+- **Chirurgia riparativa del lobo auricolare 20-30 minuti · ripresa entro 24 ore**
 
 La chirurgia riparativa del lobo corregge la schisi del lobo dell’orecchio, il foro dell’orecchino allargato e gli esiti di lacerazioni. Di norma si esegue in anestesia locale; la tecnica viene scelta in base al tipo di lesione e alla forma del lobo.
 
@@ -129,7 +129,7 @@ La brachioplastica, o lifting delle braccia, è un intervento chirurgico volto a
 
 1
 
-- **Labioplastica e chirurgia dei genitali esterni femminili**
+- **Labioplastica e chirurgia dei genitali esterni femminili 60-120 minuti · ripresa 7-14 giorni**
 
 La labioplastica riduttiva modifica dimensioni e forma delle piccole labbra. Forma, colore e dimensioni dei genitali esterni variano molto da persona a persona: la visita serve a distinguere un disturbo funzionale o una richiesta estetica dalla normale variabilità anatomica e a valutare se l’intervento sia indicato.
 

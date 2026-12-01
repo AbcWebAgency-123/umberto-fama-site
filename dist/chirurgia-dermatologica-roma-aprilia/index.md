@@ -38,7 +38,7 @@ I tumori della pelle comprendono condizioni diverse per comportamento e trattame
 
 [Scheda del trattamento: Tumori cutanei](https://www.dottorfamaumberto.it/asportazione-tumori-cutanei-roma-aprilia/)
 
-- **Chirurgia micrografica di Mohs**
+- **Chirurgia micrografica di Mohs 2-6 ore · ripresa 2-7 giorni**
 
 La chirurgia micrografica di Mohs è una tecnica di trattamento di specifici tumori cutanei che combina asportazioni orientate e valutazione istologica sistematica dei margini periferici e profondi. Permette, nei casi appropriati, di preservare tessuto sano senza rinunciare alla ricerca del controllo locale della neoplasia. La sua indicazione deve essere stabilita individualmente.
 
