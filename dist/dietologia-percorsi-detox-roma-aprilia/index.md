@@ -19,7 +19,33 @@ Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/pa
 
 [Prenoti una visita](https://www.dottorfamaumberto.it/contatti/?trattamento=Dietologia%20e%20percorsi%20detox) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
-![Dietologia e percorsi detox](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/AdobeStock_279666829-scaled.jpeg)
+Scheda sintetica
+
+Prima visita
+
+Indicativamente 30–60 minuti
+
+Visite di controllo
+
+15–30 minuti
+
+Prestazione
+
+Consulenza ambulatoriale
+
+Numero di incontri
+
+Variabile, in base agli obiettivi e alle esigenze individuali
+
+Frequenza dei controlli
+
+Generalmente ogni 2–4 settimane, secondo il programma concordato
+
+Durata del percorso
+
+Personalizzata
+
+*I dati riportati sono indicativi e possono variare in relazione alle caratteristiche individuali del paziente, alla tecnica utilizzata e alla valutazione clinica specialistica.*
 
 01
 

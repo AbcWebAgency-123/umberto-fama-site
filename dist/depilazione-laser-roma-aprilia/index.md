@@ -33,6 +33,8 @@ Dispositivo
 
 [Candela GentleMax Pro, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/BROCHURE-GentleYag-1064-CANDELA®.pdf)
 
+*I dati riportati sono indicativi e possono variare in relazione alle caratteristiche individuali del paziente, alla tecnica utilizzata e alla valutazione clinica specialistica.*
+
 01
 
 ## A chi può essere utile

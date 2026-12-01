@@ -19,7 +19,33 @@ Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/pa
 
 [Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Smagliature) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
-![Trattamento delle smagliature](https://www.dottorfamaumberto.it/wp-content/uploads/2021/02/laser.jpg)
+Scheda sintetica
+
+Anestesia
+
+Topica con crema anestetica, quando necessaria
+
+Durata seduta
+
+20–60 minuti, in base all’estensione dell’area
+
+Ricovero
+
+Non necessario: trattamento ambulatoriale
+
+Ripresa attività
+
+Immediata o entro 24–72 ore, in base alla tecnologia e all’intensità del trattamento
+
+Numero di sedute
+
+Indicativamente 3–6
+
+Intervallo tra le sedute
+
+Generalmente 4–8 settimane
+
+*I dati riportati sono indicativi e possono variare in relazione alle caratteristiche individuali del paziente, alla tecnica utilizzata e alla valutazione clinica specialistica.*
 
 01
 

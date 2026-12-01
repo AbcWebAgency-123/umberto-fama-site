@@ -40,6 +40,8 @@ Ripresa attività
 - [Fascicolo informativo dell'intervento, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/MASTOPLASTICA-ADDITIVA_compressed.pdf)
 - [Fascicolo informativo: mastopessi e mastoplastica additiva, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/MASTOPESSI-E-MASTOPLASTICA-ADDITIVA_compressed.pdf)
 
+*I dati riportati sono indicativi e possono variare in relazione alle caratteristiche individuali del paziente, alla tecnica utilizzata e alla valutazione clinica specialistica.*
+
 01
 
 ## Quando prenderla in considerazione

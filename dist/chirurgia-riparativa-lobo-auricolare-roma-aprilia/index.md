@@ -19,6 +19,30 @@ Sedi Prima visita gratuita in tutte le sedi: [Parioli](https://www.dottorfamaumb
 
 [Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Chirurgia+riparativa+del+lobo+auricolare) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
+Scheda sintetica
+
+Anestesia
+
+Locale
+
+Durata intervento
+
+20–30 minuti per lobo
+
+Ricovero
+
+Non necessario: regime ambulatoriale
+
+Ripresa attività
+
+Immediata o entro 24 ore, evitando traumi e trazioni sul lobo
+
+Numero di interventi
+
+Generalmente uno
+
+*I dati riportati sono indicativi e possono variare in relazione alle caratteristiche individuali del paziente, alla tecnica utilizzata e alla valutazione clinica specialistica.*
+
 In questa pagina
 
 - Schisi parziale o completa del lobo

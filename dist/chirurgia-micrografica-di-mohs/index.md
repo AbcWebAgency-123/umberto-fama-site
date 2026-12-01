@@ -19,7 +19,29 @@ Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/pa
 
 [Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Chirurgia%20micrografica%20di%20Mohs) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
-![Chirurgia micrografica di Mohs: esame della pelle del viso con il dermatoscopio](https://www.dottorfamaumberto.it/static/img/mohs-esame-720.webp)
+Scheda sintetica
+
+Anestesia
+
+Locale, eventualmente associata a sedazione
+
+Durata intervento
+
+Indicativamente 2–6 ore, talvolta di più, in base al numero di fasi di escissione, all’esame istologico dei margini e alla complessità della ricostruzione
+
+Ricovero
+
+Generalmente ambulatoriale, senza pernottamento
+
+Ripresa attività
+
+2–7 giorni; fino a 10–14 giorni nelle ricostruzioni più complesse
+
+Numero di interventi
+
+Generalmente uno, salvo ricostruzioni in più tempi
+
+*I dati riportati sono indicativi e possono variare in relazione alle caratteristiche individuali del paziente, alla tecnica utilizzata e alla valutazione clinica specialistica.*
 
 01
 

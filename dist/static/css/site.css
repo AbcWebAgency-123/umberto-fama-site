@@ -1111,3 +1111,8 @@ h1,h2,h3,h4,.faq summary{hyphens:auto;-webkit-hyphens:auto}
 
 /* Recensioni: più spazio tra il voto e la scritta sotto */
 .rb .rb-c{margin-top:clamp(18px,2.4vw,32px)}
+
+/* Schede sintetiche: nota sui dati indicativi, schede con testi lunghi, indice sotto la scheda */
+.ph-tr-s .brief-n{margin:0;font-size:.76rem;line-height:1.45;color:var(--muted)}
+.ph-tr-s .brief div.col dd{font-size:1rem;line-height:1.35}
+.ph-tr-s .toc-b{display:grid;gap:10px;padding-top:6px;border-top:1px solid var(--line)}

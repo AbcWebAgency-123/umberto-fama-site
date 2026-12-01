@@ -40,6 +40,8 @@ Ripresa attività
 - [Fascicolo informativo del lifting facciale e cervicale, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/LIFTING-FACCIALE-E-CERVICALE_compressed.pdf)
 - [Fascicolo informativo del LIFTING MEDIO FACCIALE, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/LIFTING-MEDIO-FACCIALE_compressed.pdf)
 
+*I dati riportati sono indicativi e possono variare in relazione alle caratteristiche individuali del paziente, alla tecnica utilizzata e alla valutazione clinica specialistica.*
+
 01
 
 ## Quali problemi affronta

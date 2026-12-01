@@ -29,6 +29,8 @@ Ripresa attività
 
 Immediata
 
+*I dati riportati sono indicativi e possono variare in relazione alle caratteristiche individuali del paziente, alla tecnica utilizzata e alla valutazione clinica specialistica.*
+
 01
 
 ## Quali problemi vengono valutati

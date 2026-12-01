@@ -47,6 +47,9 @@ Non serve nessuna build: `dist/` va caricata così com'è tramite il workflow `.
   pagina Blog (con estratto, dalla più recente, senza la categoria se è la stessa per tutte); il CSS le mostra come
   indice numerato (01, 02, 03…) con foto ad arco (come in home), titolo, estratto e freccia. Da rilanciare dopo `tools/correlati-trattamenti.py` o dopo
   aver cambiato titoli ed estratti degli articoli.
+- **Schede sintetiche** (1° dicembre 2026): dati nella testata delle pagine trattamento. `tools/schede-sintetiche.py`
+  contiene i dati delle 5 pagine che ne erano prive (Mohs, lobo, labioplastica, smagliature, dietologia, forniti dal
+  Dottore) e aggiunge a tutte le schede la nota sui dati indicativi. Fascicoli PDF: solo dove esiste il documento.
 - **Sitemap** (1° dicembre 2026): `sitemap_index.xml` → `sitemap-pages.xml` (pagine) e `sitemap-blog.xml` (Blog e
   articoli), dichiarata in `robots.txt`; la vecchia `sitemap.xml` e le sitemap Yoast fanno redirect 301. Generate da
   `python3 tools/genera-sitemap.py`, da lanciare dopo ogni modifica alle pagine (`applica-blog.py` lo fa da solo).

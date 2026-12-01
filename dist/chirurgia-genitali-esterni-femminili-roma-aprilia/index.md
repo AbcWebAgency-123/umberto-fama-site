@@ -19,6 +19,34 @@ Sedi Prima visita gratuita in tutte le sedi: [Parioli](https://www.dottorfamaumb
 
 [Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Chirurgia+dei+genitali+esterni+femminili) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
+Scheda sintetica
+
+Anestesia
+
+Locale, eventualmente associata a sedazione
+
+Durata intervento
+
+60–120 minuti
+
+Ricovero
+
+Generalmente dimissione in giornata
+
+Ripresa attività quotidiane e lavorative leggere
+
+7–14 giorni
+
+Ripresa attività sportiva e sessuale
+
+4–6 settimane, previa valutazione clinica
+
+Numero di interventi
+
+Generalmente uno
+
+*I dati riportati sono indicativi e possono variare in relazione alle caratteristiche individuali del paziente, alla tecnica utilizzata e alla valutazione clinica specialistica.*
+
 In questa pagina
 
 - Anatomia e normale variabilità

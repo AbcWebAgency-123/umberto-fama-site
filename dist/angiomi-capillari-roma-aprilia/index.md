@@ -37,6 +37,8 @@ Dispositivi
 
 , [Laser KTP, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/BROCURE-LASER-KTP-IDAS®.pdf)
 
+*I dati riportati sono indicativi e possono variare in relazione alle caratteristiche individuali del paziente, alla tecnica utilizzata e alla valutazione clinica specialistica.*
+
 01
 
 ## Quali lesioni richiedono valutazione
