@@ -1108,3 +1108,6 @@ h1,h2,h3,h4,.faq summary{hyphens:auto;-webkit-hyphens:auto}
   .blog-rel .h-split{grid-template-columns:minmax(0,1fr) auto}
   .blog-rel .h-split>p{text-align:right;justify-self:end}
 }
+
+/* Recensioni: più spazio tra il voto e la scritta sotto */
+.rb .rb-c{margin-top:clamp(18px,2.4vw,32px)}
