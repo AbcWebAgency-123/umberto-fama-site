@@ -16,7 +16,7 @@ Può richiedere una prima visita in una qualsiasi delle quattro sedi, indipenden
 
 La prenotazione on-line dell’appuntamento avviene sull’agenda digitale di Mio Dottore.
 
-[Prenoti su MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma) [Scriva al Dottore](https://www.dottorfamaumberto.it/contatti/)
+[Prenota su MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma) [Scrivi al Dottore](https://www.dottorfamaumberto.it/contatti/)
 
 ## Elenco delle sedi
 
