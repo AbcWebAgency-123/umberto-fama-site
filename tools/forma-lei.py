@@ -4,6 +4,9 @@ import pathlib, re
 RADICE = pathlib.Path(__file__).resolve().parent.parent
 S = [  # (vecchio, nuovo) in ordine: le frasi più lunghe prima
  # Prenotazione
+ # il pulsante in alto (header) resta «Prenota una visita gratuita», su richiesta (1° dicembre 2026)
+ ('<a class="btn sm" href="/contatti/">Prenota una visita gratuita', '<a class="btn sm" href="/contatti/">\x00PVG'),
+ ('<a class="btn sm" href="/contatti/">Prenota una visita</a>', '<a class="btn sm" href="/contatti/">\x00PV</a>'),
  ("Prenota una visita gratuita", "Prenoti una visita gratuita"),
  ("Prenota una visita", "Prenoti una visita"),
  ("Prenota su MioDottore", "Prenoti su MioDottore"),
@@ -66,6 +69,9 @@ S = [  # (vecchio, nuovo) in ordine: le frasi più lunghe prima
  # Testo della home
  ("Sono qui per guidarti con professionalità nel tuo percorso estetico.",
   "Il mio obiettivo è accompagnare ogni paziente con professionalità nel suo percorso."),
+ # ripristino del pulsante in alto (deve restare l’ultima sostituzione)
+ ("\x00PVG", "Prenota una visita gratuita"),
+ ("\x00PV<", "Prenota una visita<"),
 ]
 def file():
     for p in (RADICE / "dist").rglob("*"):
