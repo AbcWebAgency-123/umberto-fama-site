@@ -267,3 +267,61 @@
   document.addEventListener("fama:consenso",function(e){ if(e.detail&&e.detail.esterni) via(); });
   if(/(?:^|; )fama_consenso=v2\.1\./.test(document.cookie)) via();
 })();
+
+/* ---------- Misurazione GA4: agenda MioDottore e contatti ----------
+   Eventi inviati con gtag() al tag GA4 caricato dal contenitore GTM-NCCVDKGP (nessuna configurazione in GTM).
+   Partono solo se il visitatore ha accettato le «Statistiche».
+   - agenda_vista        l'agenda MioDottore (#prenota) è visibile sullo schermo (una volta per pagina)
+   - agenda_interazione  clic dentro l'agenda: sede, giorno, orario (una volta per pagina) → evento chiave
+   - miodottore_click    clic su un link che apre MioDottore
+   - whatsapp_click / telefono_click
+   - agenda_messaggio    messaggi che l'agenda invia alla pagina (un evento per tipo e per pagina): serve a
+                         scoprire se MioDottore segnala la prenotazione confermata; si può togliere dopo la verifica. */
+(function(){
+  function ok(){ return !!(window.famaConsenso&&window.famaConsenso.ha("statistiche")); }
+  function invia(nome,p){
+    if(!ok()) return;
+    window.dataLayer=window.dataLayer||[];
+    (window.gtag||function(){window.dataLayer.push(arguments)})("event",nome,p||{});
+  }
+  var box=document.getElementById("prenota"), posto=location.pathname==="/"?"home":location.pathname.replace(/^\/|\/$/g,"");
+  var fatto={};
+  function una(nome,p){ if(fatto[nome]) return; if(!ok()) return; fatto[nome]=1; invia(nome,p); }
+
+  if(box&&"IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(v){
+      for(var i=0;i<v.length;i++) if(v[i].isIntersecting){
+        una("agenda_vista",{posizione:posto,agenda_caricata:box.querySelector("iframe")?"si":"no"});
+        if(fatto.agenda_vista) io.disconnect();
+      }
+    },{threshold:0.4});
+    io.observe(box);
+  }
+
+  /* Un clic dentro un iframe non arriva alla pagina: la finestra perde il focus e l'elemento attivo diventa l'iframe. */
+  window.addEventListener("blur",function(){
+    setTimeout(function(){
+      var a=document.activeElement;
+      if(a&&a.tagName==="IFRAME"&&box&&box.contains(a)) una("agenda_interazione",{posizione:posto});
+    },0);
+  });
+
+  document.addEventListener("click",function(e){
+    var a=e.target.closest&&e.target.closest("a[href]"); if(!a) return;
+    var h=a.getAttribute("href")||"", t=(a.textContent||"").replace(/\s+/g," ").trim().slice(0,80);
+    if(/^https?:\/\/(www\.)?miodottore\.it\//i.test(h)) invia("miodottore_click",{posizione:posto,link_url:h,link_text:t});
+    else if(/^https?:\/\/(wa\.me|api\.whatsapp\.com)\//i.test(h)) invia("whatsapp_click",{posizione:posto});
+    else if(/^tel:/i.test(h)) invia("telefono_click",{posizione:posto,numero:h.slice(4)});
+  },true);
+
+  window.addEventListener("message",function(e){
+    if(!/(^|\.)(docplanner\.com|miodottore\.it)$/i.test((e.origin||"").replace(/^https?:\/\//,""))) return;
+    var d=e.data, tipo;
+    try{ if(typeof d==="string"&&/^[\[{]/.test(d)) d=JSON.parse(d); }catch(x){}
+    if(d&&typeof d==="object") tipo=d.event||d.type||d.action||d.name||Object.keys(d).slice(0,3).join(",");
+    else tipo=String(d);
+    tipo=String(tipo).replace(/[0-9]+/g,"#").slice(0,60);   /* niente numeri: altezze e id diventano un solo tipo */
+    if(fatto["msg:"+tipo]||(fatto.nmsg||0)>=8||!ok()) return; fatto["msg:"+tipo]=1; fatto.nmsg=(fatto.nmsg||0)+1;
+    invia("agenda_messaggio",{posizione:posto,tipo:tipo});
+  });
+})();
