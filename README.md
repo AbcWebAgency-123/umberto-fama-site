@@ -7,7 +7,7 @@ Sito statico pronto per l'hosting Aruba (Apache + PHP), esportato dalla preview 
 
 | Cartella | Contenuto |
 |---|---|
-| `dist/` | **Il sito da pubblicare**: pagine HTML, versioni Markdown (`index.md`), CSS, JS, font, immagini, `.htaccess`, `robots.txt`, `sitemap.xml`, `llms.txt`, `ai-catalog.json`, `webmcp.js`, `.well-known/mcp/server-card.json`, `mcp.php` |
+| `dist/` | **Il sito da pubblicare**: pagine HTML, versioni Markdown (`index.md`), CSS, JS, font, immagini, `.htaccess`, `robots.txt`, `sitemap_index.xml` (+ `sitemap-pages.xml`, `sitemap-blog.xml`), `sitemap.xml`, `llms.txt`, `ai-catalog.json`, `webmcp.js`, `.well-known/mcp/server-card.json`, `mcp.php` |
 | `tools/esporta_preview.py` | Script che rigenera `dist/` scaricando la preview Railway e sostituendo gli indirizzi con `https://www.dottorfamaumberto.it` |
 | `preview-railway/` | Solo riferimento: codice del server Bun della preview e registro delle modifiche. Non viene pubblicato su Aruba |
 
@@ -33,7 +33,7 @@ Non serve nessuna build: `dist/` va caricata così com'è tramite il workflow `.
   cambiano. Il testo di ogni articolo è in `tools/blog-revisione/<slug>.txt` (intestazione `titolo` / `breve` per il
   title tag / `meta` / `estratto`, poi `---` e il testo con `##`, `- `, `**grassetto**`, link e tabelle con `|`).
   `python3 tools/applica-blog.py [slug ...]` aggiorna pagina HTML e .md, title, meta, Open Graph, JSON-LD,
-  anteprime del blog e della home, link interni, `llms.txt`, `ai-catalog.json` e `sitemap.xml`; poi rigenerare
+  anteprime del blog e della home, link interni, `llms.txt`, `ai-catalog.json` e le sitemap; poi rigenerare
   l'indice di ricerca. Lo script si può rilanciare: se non c'è nulla da cambiare non modifica niente.
   La data di revisione (JSON-LD `dateModified`, «aggiornato il …» sotto l'articolo, `lastmod` della sitemap) cambia
   solo se cambia il testo dell'articolo: link e formattazione non contano.
@@ -47,6 +47,13 @@ Non serve nessuna build: `dist/` va caricata così com'è tramite il workflow `.
   pagina Blog (con estratto, dalla più recente, senza la categoria se è la stessa per tutte); il CSS le mostra come
   indice numerato (01, 02, 03…) con foto ad arco (come in home), titolo, estratto e freccia. Da rilanciare dopo `tools/correlati-trattamenti.py` o dopo
   aver cambiato titoli ed estratti degli articoli.
+- **Sitemap** (1° dicembre 2026): `sitemap_index.xml` → `sitemap-pages.xml` (pagine) e `sitemap-blog.xml` (Blog e
+  articoli), dichiarata in `robots.txt`; la vecchia `sitemap.xml` e le sitemap Yoast fanno redirect 301. Generate da
+  `python3 tools/genera-sitemap.py`, da lanciare dopo ogni modifica alle pagine (`applica-blog.py` lo fa da solo).
+  `lastmod`: per gli articoli il `dateModified`; per le altre pagine la data dell'ultima modifica del contenuto
+  principale, riconosciuta da un'impronta salvata in `tools/sitemap-stato.json` (menu, footer, CSS, meta tag e dati
+  giornalieri di MioDottore non la cambiano). `--storico` ricostruisce le date dalla cronologia git. Niente
+  `changefreq`/`priority`.
 - **Collegamenti interni del blog**: `tools/collega-blog.py` inserisce nei testi di `tools/blog-revisione/` i link
   contestuali verso le pagine trattamento e gli articoli affini (prima occorrenza della frase indicata);
   `tools/correlati-trattamenti.py` aggiunge le schede degli articoli nella sezione «Per approfondire» delle pagine

@@ -21,4 +21,4 @@ User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 
-Sitemap: https://www.dottorfamaumberto.it/sitemap.xml
+Sitemap: https://www.dottorfamaumberto.it/sitemap_index.xml

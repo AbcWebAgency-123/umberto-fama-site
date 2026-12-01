@@ -16,7 +16,7 @@ ai-catalog.json, dati strutturati). Gli indirizzi (URL) non cambiano. Rilanciabi
 aggiornato non cambia nulla.
 Uso: python3 tools/applica-blog.py [slug ...]     poi: python3 tools/genera-indice-ricerca.py
 """
-import html, json, pathlib, re, sys
+import subprocess, html, json, pathlib, re, sys
 
 RADICE = pathlib.Path(__file__).resolve().parent.parent
 DIST = RADICE / "dist"
@@ -139,10 +139,7 @@ def applica(slug):
     scrivi(p, s)
     n_me = sostituisci_ovunque(vecchia_meta, d["meta"], tutti)
     n_es = sostituisci_ovunque(vecchio_estratto, d["estratto"], tutti) if vecchio_estratto else 0
-    # sitemap: data di ultima modifica
-    if sostanziale:
-        p = DIST / "sitemap.xml"; s = leggi(p)
-        s = re.sub(r"(<loc>" + re.escape(url) + r"</loc>\s*<lastmod>)[0-9-]+", r"\g<1>" + OGGI, s); scrivi(p, s)
+    # sitemap: la rigenera tools/genera-sitemap.py (lastmod = dateModified)
     aggiorna_firma(slug)
     print(f"{slug}: titolo in {n_h1} file, breve {n_br}, meta {n_me}, estratto {n_es}")
 
@@ -163,3 +160,4 @@ if __name__ == "__main__":
     slugs = sys.argv[1:] or sorted(p.stem for p in REV.glob("*.txt"))
     for s in slugs:
         applica(s)
+    subprocess.run([sys.executable, str(pathlib.Path(__file__).with_name("genera-sitemap.py"))], check=True)

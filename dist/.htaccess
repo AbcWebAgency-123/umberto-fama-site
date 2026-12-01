@@ -55,6 +55,11 @@ AddDefaultCharset utf-8
   RewriteRule ^rinofiller-roma-aprilia/?$ https://www.dottorfamaumberto.it/rinofiller-roma/ [R=301,L]
   RewriteRule ^(project|servizi)/?$ https://www.dottorfamaumberto.it/ [R=301,L]
 
+  # Sitemap: la vecchia sitemap piatta e quelle di Yoast (vecchio WordPress) -> nuove sitemap
+  RewriteRule ^sitemap\.xml$ https://www.dottorfamaumberto.it/sitemap_index.xml [R=301,L]
+  RewriteRule ^(page|category|author)-sitemap\.xml$ https://www.dottorfamaumberto.it/sitemap-pages.xml [R=301,L]
+  RewriteRule ^post-sitemap\.xml$ https://www.dottorfamaumberto.it/sitemap-blog.xml [R=301,L]
+
   # Pagine senza barra finale -> con barra finale (come sulla preview)
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
@@ -76,7 +81,7 @@ AddDefaultCharset utf-8
   </FilesMatch>
   # Risorse per agenti sulla home
   <If "%{REQUEST_URI} =~ m#^/(index\.(html|md))?$#">
-    Header set Link "</llms.txt>; rel=\"alternate\"; type=\"text/markdown\", </ai-catalog.json>; rel=\"describedby\"; type=\"application/json\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", </.well-known/mcp/server-card.json>; rel=\"service-desc\"; type=\"application/json\""
+    Header set Link "</llms.txt>; rel=\"alternate\"; type=\"text/markdown\", </ai-catalog.json>; rel=\"describedby\"; type=\"application/json\", </sitemap_index.xml>; rel=\"sitemap\"; type=\"application/xml\", </.well-known/mcp/server-card.json>; rel=\"service-desc\"; type=\"application/json\""
   </If>
   <FilesMatch "^(server-card\.json|ai-catalog\.json|llms\.txt)$">
     Header set Access-Control-Allow-Origin "*"
@@ -90,6 +95,10 @@ AddDefaultCharset utf-8
   </FilesMatch>
   <FilesMatch "\.(html|md|txt|json|xml|css|js)$">
     Header set Cache-Control "no-cache"
+  </FilesMatch>
+  # Sitemap: leggibili dai motori di ricerca ma non da mostrare tra i risultati
+  <FilesMatch "^sitemap.*\.xml$">
+    Header set X-Robots-Tag "noindex"
   </FilesMatch>
 </IfModule>
 
