@@ -36,24 +36,33 @@ AddDefaultCharset utf-8
   # Il modulo contatti risponde solo via POST: nessuna riscrittura per invia.php
   RewriteRule ^invia\.php$ - [L]
 
-  # Vecchi indirizzi del sito WordPress -> pagine nuove (da SEO Migration Audit)
+  # Vecchi indirizzi del sito WordPress -> pagine nuove (da SEO Migration Audit), anche con /feed/ finale
   # Confronto esatto (con o senza barra finale), destinazione assoluta: un solo redirect.
   # Paginazione: tutte le pagine successive vanno alla stessa destinazione.
-  RewriteRule ^author/wp-backend/page/[0-9]+/?$ https://www.dottorfamaumberto.it/mappa-del-sito/ [R=301,L]
-  RewriteRule ^category/blog/page/[0-9]+/?$ https://www.dottorfamaumberto.it/blog/ [R=301,L]
-  RewriteRule ^category/chirurgia-estetica/page/[0-9]+/?$ https://www.dottorfamaumberto.it/chirurgia-estetica-roma-aprilia/ [R=301,L]
-  RewriteRule ^category/medicina-estetica/page/[0-9]+/?$ https://www.dottorfamaumberto.it/medicina-estetica-roma-aprilia/ [R=301,L]
-  RewriteRule ^category/trattamenti-laser/page/[0-9]+/?$ https://www.dottorfamaumberto.it/trattamenti-laser-roma-aprilia/ [R=301,L]
-  RewriteRule ^author/wp-backend/?$ https://www.dottorfamaumberto.it/chi-sono/ [R=301,L]
-  RewriteRule ^category/blog/?$ https://www.dottorfamaumberto.it/blog/ [R=301,L]
-  RewriteRule ^category/chirurgia-dermatologica/?$ https://www.dottorfamaumberto.it/chirurgia-dermatologica-roma-aprilia/ [R=301,L]
-  RewriteRule ^category/chirurgia-estetica/?$ https://www.dottorfamaumberto.it/chirurgia-estetica-roma-aprilia/ [R=301,L]
-  RewriteRule ^category/medicina-estetica/?$ https://www.dottorfamaumberto.it/medicina-estetica-roma-aprilia/ [R=301,L]
-  RewriteRule ^category/trattamenti-laser/?$ https://www.dottorfamaumberto.it/trattamenti-laser-roma-aprilia/ [R=301,L]
-  RewriteRule ^chi-siamo/?$ https://www.dottorfamaumberto.it/chi-sono/ [R=301,L]
-  RewriteRule ^filler-labbra-roma-eur-aprilia/?$ https://www.dottorfamaumberto.it/rimodellamento-labbra-roma/ [R=301,L]
-  RewriteRule ^rinofiller-roma-aprilia/?$ https://www.dottorfamaumberto.it/rinofiller-roma/ [R=301,L]
-  RewriteRule ^(project|servizi)/?$ https://www.dottorfamaumberto.it/ [R=301,L]
+  RewriteRule ^author/wp-backend/page/[0-9]+(?:/feed(?:/[a-z0-9]+)?)?/?$ https://www.dottorfamaumberto.it/mappa-del-sito/ [R=301,L]
+  RewriteRule ^category/blog/page/[0-9]+(?:/feed(?:/[a-z0-9]+)?)?/?$ https://www.dottorfamaumberto.it/blog/ [R=301,L]
+  RewriteRule ^category/chirurgia-estetica/page/[0-9]+(?:/feed(?:/[a-z0-9]+)?)?/?$ https://www.dottorfamaumberto.it/chirurgia-estetica-roma-aprilia/ [R=301,L]
+  RewriteRule ^category/medicina-estetica/page/[0-9]+(?:/feed(?:/[a-z0-9]+)?)?/?$ https://www.dottorfamaumberto.it/medicina-estetica-roma-aprilia/ [R=301,L]
+  RewriteRule ^category/trattamenti-laser/page/[0-9]+(?:/feed(?:/[a-z0-9]+)?)?/?$ https://www.dottorfamaumberto.it/trattamenti-laser-roma-aprilia/ [R=301,L]
+  RewriteRule ^author/wp-backend(?:/feed(?:/[a-z0-9]+)?)?/?$ https://www.dottorfamaumberto.it/chi-sono/ [R=301,L]
+  RewriteRule ^category/blog(?:/feed(?:/[a-z0-9]+)?)?/?$ https://www.dottorfamaumberto.it/blog/ [R=301,L]
+  RewriteRule ^category/chirurgia-dermatologica(?:/feed(?:/[a-z0-9]+)?)?/?$ https://www.dottorfamaumberto.it/chirurgia-dermatologica-roma-aprilia/ [R=301,L]
+  RewriteRule ^category/chirurgia-estetica(?:/feed(?:/[a-z0-9]+)?)?/?$ https://www.dottorfamaumberto.it/chirurgia-estetica-roma-aprilia/ [R=301,L]
+  RewriteRule ^category/medicina-estetica(?:/feed(?:/[a-z0-9]+)?)?/?$ https://www.dottorfamaumberto.it/medicina-estetica-roma-aprilia/ [R=301,L]
+  RewriteRule ^category/trattamenti-laser(?:/feed(?:/[a-z0-9]+)?)?/?$ https://www.dottorfamaumberto.it/trattamenti-laser-roma-aprilia/ [R=301,L]
+  RewriteRule ^chi-siamo(?:/feed(?:/[a-z0-9]+)?)?/?$ https://www.dottorfamaumberto.it/chi-sono/ [R=301,L]
+  RewriteRule ^filler-labbra-roma-eur-aprilia(?:/feed(?:/[a-z0-9]+)?)?/?$ https://www.dottorfamaumberto.it/rimodellamento-labbra-roma/ [R=301,L]
+  RewriteRule ^rinofiller-roma-aprilia(?:/feed(?:/[a-z0-9]+)?)?/?$ https://www.dottorfamaumberto.it/rinofiller-roma/ [R=301,L]
+  RewriteRule ^(project|servizi)(?:/feed(?:/[a-z0-9]+)?)?/?$ https://www.dottorfamaumberto.it/ [R=301,L]
+
+  # Feed RSS del vecchio WordPress (/feed/, /feed/rss2/, /comments/feed/, ?feed=rss2):
+  # il feed di una pagina porta alla pagina stessa, il feed generale al Blog. Un solo redirect.
+  # (I feed delle categorie e dei vecchi indirizzi sono gestiti dalle regole sopra.)
+  RewriteCond %{QUERY_STRING} (^|&)feed= [NC]
+  RewriteRule ^$ https://www.dottorfamaumberto.it/blog/? [R=301,L]
+  RewriteRule ^(?:comments/)?feed(?:/[a-z0-9]+)?/?$ https://www.dottorfamaumberto.it/blog/ [R=301,L]
+  RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
+  RewriteRule ^(.+?)(?:/comments)?/feed(?:/[a-z0-9]+)?/?$ https://www.dottorfamaumberto.it/$1/ [R=301,L]
 
   # Sitemap: la vecchia sitemap piatta e quelle di Yoast (vecchio WordPress) -> nuove sitemap
   RewriteRule ^sitemap\.xml$ https://www.dottorfamaumberto.it/sitemap_index.xml [R=301,L]
