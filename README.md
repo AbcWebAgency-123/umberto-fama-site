@@ -7,7 +7,7 @@ Sito statico pronto per l'hosting Aruba (Apache + PHP), esportato dalla preview 
 
 | Cartella | Contenuto |
 |---|---|
-| `dist/` | **Il sito da pubblicare**: pagine HTML, versioni Markdown (`index.md`), CSS, JS, font, immagini, `.htaccess`, `robots.txt`, `sitemap_index.xml` (+ `sitemap-pages.xml`, `sitemap-blog.xml`), `sitemap.xml`, `llms.txt`, `ai-catalog.json`, `webmcp.js`, `.well-known/mcp/server-card.json`, `mcp.php` |
+| `dist/` | **Il sito da pubblicare**: pagine HTML, versioni Markdown (`index.md`), CSS, JS, font, immagini, `.htaccess`, `robots.txt`, `sitemap_index.xml` (+ `sitemap-pages.xml`, `sitemap-blog.xml`), `llms.txt`, `ai-catalog.json`, `webmcp.js`, `.well-known/mcp/server-card.json`, `mcp.php` |
 | `tools/esporta_preview.py` | Script che rigenera `dist/` scaricando la preview Railway e sostituendo gli indirizzi con `https://www.dottorfamaumberto.it` |
 | `preview-railway/` | Solo riferimento: codice del server Bun della preview e registro delle modifiche. Non viene pubblicato su Aruba |
 
