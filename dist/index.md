@@ -252,7 +252,7 @@ Le esperienze dei pazienti
 
 Le recensioni sono consultabili sui portali che le ospitano. Può leggerle integralmente, comprese le osservazioni sul percorso di visita.
 
-- MioDottore **984** recensioni dei pazienti
+- MioDottore **985** recensioni dei pazienti
 - iDoctors **10/10** su 13 recensioni
 
 - Certificato di Eccellenza **6** anni premiati da MioDottore
@@ -260,7 +260,7 @@ tra il 2018 e il 2024
 
 [Recensioni su MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma) [Certificati e riconoscimenti](https://www.dottorfamaumberto.it/recensioni/)
 
-Dati rilevati il 30 novembre 2026 · Certificato: 2018, 2020, 2021, 2022, 2023, 2024
+Dati rilevati il 1 dicembre 2026 · Certificato: 2018, 2020, 2021, 2022, 2023, 2024
 
 Dal blog
 
