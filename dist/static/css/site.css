@@ -1097,3 +1097,8 @@ h1,h2,h3,h4,.faq summary{hyphens:auto;-webkit-hyphens:auto}
   .places .h-split{grid-template-columns:minmax(0,1fr) auto}
   .places .h-split>p{text-align:right;justify-self:end}
 }
+
+/* Blocco con immagine prima/dopo: quadrata e intera, con nota sotto */
+.z1-img.z1-ba{aspect-ratio:auto;overflow:visible;background:none;border-radius:0;margin:0}
+.z1-ba img,.prose .z1-img.z1-ba img{position:static;display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:22px}
+.z1-ba figcaption{margin-top:10px;font-size:.78rem;line-height:1.45;color:var(--muted)}
