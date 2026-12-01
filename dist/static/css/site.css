@@ -1102,3 +1102,9 @@ h1,h2,h3,h4,.faq summary{hyphens:auto;-webkit-hyphens:auto}
 .z1-img.z1-ba{aspect-ratio:auto;overflow:visible;background:none;border-radius:0;margin:0}
 .z1-ba img,.prose .z1-img.z1-ba img{position:static;display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:22px}
 .z1-ba figcaption{margin-top:10px;font-size:.78rem;line-height:1.45;color:var(--muted)}
+
+/* «Dal blog»: link o testo a destra del titolo allineato al bordo destro */
+@media (min-width:47.5625em){
+  .blog-rel .h-split{grid-template-columns:minmax(0,1fr) auto}
+  .blog-rel .h-split>p{text-align:right;justify-self:end}
+}
