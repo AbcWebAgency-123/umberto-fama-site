@@ -1,6 +1,6 @@
 # Dott. Umberto Fama
 
-> Il dott. Fama Umberto è specialista in medicina e chirurgia plastica ed estetica a Roma ed Aprilia: lo contatti per un appuntamento conoscitivo
+> Specialista in chirurgia plastica, ricostruttiva ed estetica. Chirurgia dermatologica, medicina estetica e trattamenti laser a Roma e Aprilia.
 
 Sito del Dott. Umberto Fama, medico chirurgo specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, con sedi a Roma e Aprilia. Ogni pagina è disponibile anche in formato Markdown inviando l’intestazione `Accept: text/markdown`. Catalogo in formato JSON: https://www.dottorfamaumberto.it/ai-catalog.json
 
@@ -8,7 +8,7 @@ Sito del Dott. Umberto Fama, medico chirurgo specialista in Chirurgia Plastica, 
 
 - [Contatti](https://www.dottorfamaumberto.it/contatti/): Prenoti una visita con il Dott. Umberto Fama: agenda online MioDottore, WhatsApp, telefoni e le quattro sedi di Roma e Aprilia.
 - [Domande frequenti](https://www.dottorfamaumberto.it/domande-frequenti/): Le risposte alle domande più frequenti su prenotazione, sedi, visita gratuita di medicina estetica, anestesia, durata e ripresa dei principali trattamenti.
-- [Chirurgo plastico a Roma e Aprilia](https://www.dottorfamaumberto.it/): Il dott. Fama Umberto è specialista in medicina e chirurgia plastica ed estetica a Roma ed Aprilia: lo contatti per un appuntamento conoscitivo
+- [Chirurgo plastico a Roma e Aprilia](https://www.dottorfamaumberto.it/): Specialista in chirurgia plastica, ricostruttiva ed estetica. Chirurgia dermatologica, medicina estetica e trattamenti laser a Roma e Aprilia.
 
 ## Chirurgia estetica
 

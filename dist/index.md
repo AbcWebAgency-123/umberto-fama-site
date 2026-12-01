@@ -1,6 +1,6 @@
 ---
 title: "Chirurgo plastico a Roma e Aprilia"
-description: "Il dott. Fama Umberto è specialista in medicina e chirurgia plastica ed estetica a Roma ed Aprilia: lo contatti per un appuntamento conoscitivo"
+description: "Specialista in chirurgia plastica, ricostruttiva ed estetica. Chirurgia dermatologica, medicina estetica e trattamenti laser a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/"
 canonical: "https://www.dottorfamaumberto.it/"
 ---
