@@ -53,7 +53,10 @@ Non serve nessuna build: `dist/` va caricata così com'è tramite il workflow `.
 - **Sitemap** (1° dicembre 2026): `sitemap_index.xml` → `sitemap-pages.xml` (pagine) e `sitemap-blog.xml` (Blog e
   articoli), dichiarata in `robots.txt`; la vecchia `sitemap.xml` e le sitemap Yoast fanno redirect 301. Generate da
   `python3 tools/genera-sitemap.py`, da lanciare dopo ogni modifica alle pagine (`applica-blog.py` lo fa da solo).
-  Lo stesso comando rigenera anche `llms-full.txt` (`tools/genera-llms-full.py`): testo completo delle pagine elencate
+  Lo stesso comando aggiorna anche `llms.txt` e `ai-catalog.json` (`tools/genera-indici-ai.py`: stesse pagine della
+  sitemap, titolo e descrizione dal front matter di `index.md`; una pagina nuova va in fondo alla sezione della sua
+  pagina madre nel percorso di navigazione, un articolo in Blog, le pagine tolte spariscono) e rigenera
+  `llms-full.txt` (`tools/genera-llms-full.py`): testo completo delle pagine elencate
   in `llms.txt`, dalle versioni `index.md`, senza briciole di pane e senza il riquadro «Prenotazione» ripetuto.
   `lastmod`: per gli articoli il `dateModified`; per le altre pagine la data dell'ultima modifica del contenuto
   principale, riconosciuta da un'impronta salvata in `tools/sitemap-stato.json` (menu, footer, CSS, meta tag e dati

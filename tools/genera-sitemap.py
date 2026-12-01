@@ -134,4 +134,5 @@ def main():
 
 if __name__ == "__main__":
     main()
-    subprocess.run([sys.executable, str(RADICE / "tools" / "genera-llms-full.py")], check=True)
+    for script in ("genera-indici-ai.py", "genera-llms-full.py"):
+        subprocess.run([sys.executable, str(RADICE / "tools" / script)], check=True)
