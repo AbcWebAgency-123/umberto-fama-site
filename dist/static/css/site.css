@@ -1089,5 +1089,5 @@ h1,h2,h3,h4,.faq summary{hyphens:auto;-webkit-hyphens:auto}
   .blog-rel .art:hover .art-img img,.blog-rel .arts-grid .art.art:hover::after{transform:none}
 }
 
-/* Contatti: sezione «Dove ricevo» su fondo bianco */
-.places.places-bianco{background:#fff}
+/* Contatti: intestazione su fondo bianco */
+.ph.ph-bianco{background:#fff}
