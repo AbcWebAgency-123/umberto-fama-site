@@ -19,7 +19,7 @@ Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/pa
 
 [Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Chirurgia%20micrografica%20di%20Mohs) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
-![Chirurgia micrografica di Mohs: esame della pelle del viso con il dermatoscopio](https://www.dottorfamaumberto.it/static/img/mohs.webp)
+![Chirurgia micrografica di Mohs: esame della pelle del viso con il dermatoscopio](https://www.dottorfamaumberto.it/static/img/mohs-esame-720.webp)
 
 01
 
