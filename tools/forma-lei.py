@@ -6,6 +6,9 @@ S = [  # (vecchio, nuovo) in ordine: le frasi più lunghe prima
  # Prenotazione
  # il pulsante in alto (header) resta «Prenota una visita gratuita», su richiesta (1° dicembre 2026)
  ('<a class="btn sm" href="/contatti/">Prenota una visita gratuita', '<a class="btn sm" href="/contatti/">\x00PVG'),
+ # pulsanti del primo blocco della home in seconda persona, su richiesta (1° dicembre 2026)
+ ('<a class="btn" href="/contatti/">Prenota una visita gratuita</a>\n      <a class="btn ghost" href="#percorso">Trova il trattamento', '\x00HERO'),
+ ('[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/)\nTrova il trattamento', '\x00HEROMD'),
  ("Prenota una visita gratuita", "Prenoti una visita gratuita"),
  ("Prenota una visita", "Prenoti una visita"),
  ("Prenota su MioDottore", "Prenoti su MioDottore"),
@@ -70,12 +73,14 @@ S = [  # (vecchio, nuovo) in ordine: le frasi più lunghe prima
   "Il mio obiettivo è accompagnare ogni paziente con professionalità nel suo percorso."),
  # ripristino del pulsante in alto (deve restare l’ultima sostituzione)
  ("\x00PVG", "Prenota una visita gratuita"),
+ ("\x00HEROMD", '[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/)\nTrova il trattamento'),
+ ("\x00HERO", '<a class="btn" href="/contatti/">Prenota una visita gratuita</a>\n      <a class="btn ghost" href="#percorso">Trova il trattamento'),
 ]
 def file():
     for p in (RADICE / "dist").rglob("*"):
         if p.parent.name == "dove-siamo" or p.parent.parent.name == "sedi":  # pulsanti in seconda persona su richiesta (1° dicembre 2026)
             continue
-        if p.is_file() and p.suffix in (".html", ".md", ".js", ".txt", ".json") and p.name != "cerca-indice.json":
+        if p.is_file() and p.suffix in (".html", ".md", ".js", ".txt", ".json") and p.name not in ("cerca-indice.json", "llms-full.txt"):
             yield p
     for n in ("prenota-gratuita.py", "correlati-trattamenti.py"):
         yield RADICE / "tools" / n
