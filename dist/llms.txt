@@ -2,7 +2,7 @@
 
 > Specialista in chirurgia plastica, ricostruttiva ed estetica. Chirurgia dermatologica, medicina estetica e trattamenti laser a Roma e Aprilia.
 
-Sito del Dott. Umberto Fama, medico chirurgo specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, con sedi a Roma e Aprilia. Ogni pagina è disponibile anche in formato Markdown inviando l’intestazione `Accept: text/markdown`. Catalogo in formato JSON: https://www.dottorfamaumberto.it/ai-catalog.json
+Sito del Dott. Umberto Fama, medico chirurgo specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, con sedi a Roma e Aprilia. Ogni pagina è disponibile anche in formato Markdown inviando l’intestazione `Accept: text/markdown`. Testo completo di tutte le pagine in un solo file: https://www.dottorfamaumberto.it/llms-full.txt. Catalogo in formato JSON: https://www.dottorfamaumberto.it/ai-catalog.json
 
 ## Pagine principali
 

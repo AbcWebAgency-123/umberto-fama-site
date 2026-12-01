@@ -106,6 +106,13 @@
       "description": "Elenco ragionato delle pagine del sito in formato llms.txt"
     },
     {
+      "uri": "https://www.dottorfamaumberto.it/llms-full.txt",
+      "name": "llms-full.txt",
+      "title": "Testo completo del sito",
+      "mimeType": "text/plain",
+      "description": "Testo integrale di tutte le pagine del sito in un solo file Markdown"
+    },
+    {
       "uri": "https://www.dottorfamaumberto.it/ai-catalog.json",
       "name": "ai-catalog",
       "title": "Catalogo del sito",

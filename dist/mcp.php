@@ -1,6 +1,6 @@
 <?php
 /* Endpoint MCP in sola lettura (JSON-RPC 2.0 su HTTP) per il sito del Dott. Umberto Fama.
-   Strumenti: cerca_pagine, leggi_pagina, elenco_sezioni. Risorse: llms.txt, ai-catalog.json.
+   Strumenti: cerca_pagine, leggi_pagina, elenco_sezioni. Risorse: llms.txt, llms-full.txt, ai-catalog.json.
    Usa solo i file statici del sito (ai-catalog.json e i file index.md delle pagine). */
 declare(strict_types=1);
 const MCP_VER = '2025-06-18';
@@ -65,6 +65,7 @@ function chiama(string $nome, array $a): ?array {
 function risorse(): array {
   return [
     ['uri' => BASE . '/llms.txt', 'name' => 'llms.txt', 'title' => 'Indice del sito per agenti', 'mimeType' => 'text/plain', 'description' => 'Elenco ragionato delle pagine del sito in formato llms.txt'],
+    ['uri' => BASE . '/llms-full.txt', 'name' => 'llms-full.txt', 'title' => 'Testo completo del sito', 'mimeType' => 'text/plain', 'description' => 'Testo integrale di tutte le pagine del sito in un solo file Markdown'],
     ['uri' => BASE . '/ai-catalog.json', 'name' => 'ai-catalog', 'title' => 'Catalogo del sito', 'mimeType' => 'application/json', 'description' => 'Sezioni e pagine del sito in formato JSON'],
   ];
 }
@@ -84,7 +85,7 @@ function gestisci($m) {
     case 'prompts/list': return $ok(['prompts' => []]);
     case 'resources/read':
       $uri = (string)($par['uri'] ?? '');
-      $map = [BASE . '/llms.txt' => ['llms.txt', 'text/plain'], BASE . '/ai-catalog.json' => ['ai-catalog.json', 'application/json']];
+      $map = [BASE . '/llms.txt' => ['llms.txt', 'text/plain'], BASE . '/llms-full.txt' => ['llms-full.txt', 'text/plain'], BASE . '/ai-catalog.json' => ['ai-catalog.json', 'application/json']];
       return isset($map[$uri]) ? $ok(['contents' => [['uri' => $uri, 'mimeType' => $map[$uri][1], 'text' => (string)file_get_contents(__DIR__ . '/' . $map[$uri][0])]]]) : $ko(-32002, 'Risorsa non trovata: ' . $uri);
     default: return $ko(-32601, 'Metodo non supportato: ' . $m['method']);
   }

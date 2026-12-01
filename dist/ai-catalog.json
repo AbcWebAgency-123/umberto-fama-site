@@ -6,7 +6,8 @@
   "language": "it",
   "resources": {
     "llms_txt": "https://www.dottorfamaumberto.it/llms.txt",
-    "sitemap": "https://www.dottorfamaumberto.it/sitemap.xml",
+    "llms_full_txt": "https://www.dottorfamaumberto.it/llms-full.txt",
+    "sitemap": "https://www.dottorfamaumberto.it/sitemap_index.xml",
     "robots": "https://www.dottorfamaumberto.it/robots.txt",
     "markdown": {
       "how": "Richiedere qualsiasi pagina con l’intestazione Accept: text/markdown",

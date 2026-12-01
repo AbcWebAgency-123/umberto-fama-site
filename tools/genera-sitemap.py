@@ -134,3 +134,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    subprocess.run([sys.executable, str(RADICE / "tools" / "genera-llms-full.py")], check=True)

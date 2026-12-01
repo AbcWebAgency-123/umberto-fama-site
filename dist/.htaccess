@@ -83,7 +83,7 @@ AddDefaultCharset utf-8
   <If "%{REQUEST_URI} =~ m#^/(index\.(html|md))?$#">
     Header set Link "</llms.txt>; rel=\"alternate\"; type=\"text/markdown\", </ai-catalog.json>; rel=\"describedby\"; type=\"application/json\", </sitemap_index.xml>; rel=\"sitemap\"; type=\"application/xml\", </.well-known/mcp/server-card.json>; rel=\"service-desc\"; type=\"application/json\""
   </If>
-  <FilesMatch "^(server-card\.json|ai-catalog\.json|llms\.txt)$">
+  <FilesMatch "^(server-card\.json|ai-catalog\.json|llms(-full)?\.txt)$">
     Header set Access-Control-Allow-Origin "*"
   </FilesMatch>
   # Sicurezza di base
