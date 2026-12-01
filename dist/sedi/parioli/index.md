@@ -15,7 +15,7 @@ Sede I · Flaminio · Parioli
 
 Il Dott. Umberto Fama riceve a Roma, in Piazzale delle Belle Arti 2, presso l’ambulatorio Skin Laser, nell’area Flaminio e nelle vicinanze del quartiere Parioli. In questa sede può prenotare una prima visita per qualsiasi area della sua attività: chirurgia plastica, medicina estetica, chirurgia dermatologica, trattamenti laser e medicina rigenerativa. Durante la valutazione specialistica vengono esaminati il problema, le possibili indicazioni e le eventuali alternative. Quando è necessario programmare una procedura, la struttura di esecuzione viene concordata successivamente.
 
-[Prenoti in questa sede](https://www.dottorfamaumberto.it/contatti/?sede=Parioli) [Scheda su Google Maps (si apre in una nuova scheda)](https://www.google.com/maps/place/Dott.+Umberto+Fama+specialista+in+Chirurgia+Plastica+Ricostruttiva+ed+Estetica,+Medicina+Estetica,+Laserterapia/@41.9187251,12.4697566,17z/data=!3m1!4b1!4m6!3m5!1s0x132f60f000ef01d9:0xc7e795ce540412ca!8m2!3d41.9187211!4d12.4723315!16s%2Fg%2F11c5spmcd0)
+[Prenota in questa sede](https://www.dottorfamaumberto.it/contatti/?sede=Parioli) [Scheda su Google Maps (si apre in una nuova scheda)](https://www.google.com/maps/place/Dott.+Umberto+Fama+specialista+in+Chirurgia+Plastica+Ricostruttiva+ed+Estetica,+Medicina+Estetica,+Laserterapia/@41.9187251,12.4697566,17z/data=!3m1!4b1!4m6!3m5!1s0x132f60f000ef01d9:0xc7e795ce540412ca!8m2!3d41.9187211!4d12.4723315!16s%2Fg%2F11c5spmcd0)
 
 Indirizzo
 
@@ -34,8 +34,8 @@ Orari di ricevimento
 
 Prenotazione
 
-[Prenoti online su MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
-[Ci scriva su WhatsApp (si apre in una nuova scheda)](https://wa.me/393205676353)
+[Prenota online su MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Contattaci su WhatsApp (si apre in una nuova scheda)](https://wa.me/393205676353)
 
 ## Fotografie della sede
 

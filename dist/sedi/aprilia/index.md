@@ -15,7 +15,7 @@ Sede IV · Aprilia (LT)
 
 Ad Aprilia, in Via degli Olivi 31, il Dott. Umberto Fama riceve per prime visite specialistiche e valutazioni personalizzate. Il paziente può scegliere questa sede per qualsiasi motivo di consultazione nelle aree di chirurgia plastica, medicina estetica, chirurgia dermatologica, laserterapia e medicina rigenerativa. La visita permette di valutare indicazioni, alternative e tempi del percorso; l’eventuale trattamento sarà poi organizzato nella struttura clinicamente più appropriata, senza vincolare la scelta iniziale dello studio.
 
-[Prenoti in questa sede](https://www.dottorfamaumberto.it/contatti/?sede=Aprilia) [Scheda su Google Maps (si apre in una nuova scheda)](https://www.google.com/maps/place/Dott.+Umberto+Fama+Chirurgo+Plastico+esperto+in+Medicina+Estetica+e+Laserterapia/@41.5926152,12.6466819,17z/data=!3m1!4b1!4m6!3m5!1s0x132599b8b32d915f:0x54bb7b6f3b51d847!8m2!3d41.5926112!4d12.6492568!16s%2Fg%2F1typqkk_)
+[Prenota in questa sede](https://www.dottorfamaumberto.it/contatti/?sede=Aprilia) [Scheda su Google Maps (si apre in una nuova scheda)](https://www.google.com/maps/place/Dott.+Umberto+Fama+Chirurgo+Plastico+esperto+in+Medicina+Estetica+e+Laserterapia/@41.5926152,12.6466819,17z/data=!3m1!4b1!4m6!3m5!1s0x132599b8b32d915f:0x54bb7b6f3b51d847!8m2!3d41.5926112!4d12.6492568!16s%2Fg%2F1typqkk_)
 
 Indirizzo
 
@@ -31,8 +31,8 @@ Orari di ricevimento
 
 Prenotazione
 
-[Prenoti online su MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
-[Ci scriva su WhatsApp (si apre in una nuova scheda)](https://wa.me/393205676353)
+[Prenota online su MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Contattaci su WhatsApp (si apre in una nuova scheda)](https://wa.me/393205676353)
 
 ## Fotografie della sede
 
