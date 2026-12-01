@@ -37,6 +37,9 @@ jobs:
       - name: Aggiorna numero e data nelle pagine
         run: python3 tools/applica-recensioni.py
 
+      - name: Aggiorna il testo completo per gli assistenti AI
+        run: python3 tools/genera-llms-full.py
+
       - name: Salva il file se è cambiato
         id: salva
         run: |
