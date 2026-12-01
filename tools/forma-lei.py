@@ -78,7 +78,8 @@ S = [  # (vecchio, nuovo) in ordine: le frasi più lunghe prima
 ]
 def file():
     for p in (RADICE / "dist").rglob("*"):
-        if p.parent.name == "dove-siamo" or p.parent.parent.name == "sedi":  # pulsanti in seconda persona su richiesta (1° dicembre 2026)
+        if p.parent.name == "dove-siamo" or p.parent.parent.name == "sedi" or p.parent.name == "dist" and p.stem == "index":  # anche la home: pulsanti in seconda persona (1° dicembre 2026)
+             # pulsanti in seconda persona su richiesta (1° dicembre 2026)
             continue
         if p.is_file() and p.suffix in (".html", ".md", ".js", ".txt", ".json") and p.name not in ("cerca-indice.json", "llms-full.txt"):
             yield p

@@ -42,7 +42,7 @@ I · 17 trattamenti
 Ogni percorso inizia con una visita: il Dottore valuta il Suo caso e Le spiega indicazioni, tempi e limiti.
 
 [Tutti i trattamenti](https://www.dottorfamaumberto.it/chirurgia-estetica-roma-aprilia/)
-[Chieda una visita](https://www.dottorfamaumberto.it/contatti/)
+[Richiedi una visita](https://www.dottorfamaumberto.it/contatti/)
 
 - [01 Mastoplastica additiva](https://www.dottorfamaumberto.it/mastoplastica-additiva-roma-parioli-aprilia/)
 - [02 Mastoplastica riduttiva](https://www.dottorfamaumberto.it/mastoplastica-riduttiva-aprilia-roma/)
@@ -71,7 +71,7 @@ II · 12 trattamenti
 Ogni percorso inizia con una visita: il Dottore valuta il Suo caso e Le spiega indicazioni, tempi e limiti.
 
 [Tutti i trattamenti](https://www.dottorfamaumberto.it/medicina-estetica-roma-aprilia/)
-[Chieda una visita](https://www.dottorfamaumberto.it/contatti/)
+[Richiedi una visita](https://www.dottorfamaumberto.it/contatti/)
 
 - [01 Tossina botulinica](https://www.dottorfamaumberto.it/tossina-botulinica-roma-aprilia/)
 - [02 Filler riassorbibili](https://www.dottorfamaumberto.it/specialista-trattamento-fillers-riassorbibili-roma-aprilia/)
@@ -95,7 +95,7 @@ III · 11 trattamenti
 Ogni percorso inizia con una visita: il Dottore valuta il Suo caso e Le spiega indicazioni, tempi e limiti.
 
 [Tutti i trattamenti](https://www.dottorfamaumberto.it/trattamenti-laser-roma-aprilia/)
-[Chieda una visita](https://www.dottorfamaumberto.it/contatti/)
+[Richiedi una visita](https://www.dottorfamaumberto.it/contatti/)
 
 - [01 Laser frazionato](https://www.dottorfamaumberto.it/laser-frazionato-roma-aprilia/)
 - [02 Rughe e skin resurfacing](https://www.dottorfamaumberto.it/rughe-ringiovanimento-cutaneo-laser-skin-resurfacing-roma-aprilia/)
@@ -118,7 +118,7 @@ IV · 5 trattamenti
 Ogni percorso inizia con una visita: il Dottore valuta il Suo caso e Le spiega indicazioni, tempi e limiti.
 
 [Tutti i trattamenti](https://www.dottorfamaumberto.it/chirurgia-dermatologica-roma-aprilia/)
-[Chieda una visita](https://www.dottorfamaumberto.it/contatti/)
+[Richiedi una visita](https://www.dottorfamaumberto.it/contatti/)
 
 - [01 Asportazione cisti](https://www.dottorfamaumberto.it/asportazione-cisti-roma-aprilia/)
 - [02 Asportazione nevi](https://www.dottorfamaumberto.it/asportazione-nevi-roma-aprilia/)
@@ -135,7 +135,7 @@ V · 2 trattamenti
 Ogni percorso inizia con una visita: il Dottore valuta il Suo caso e Le spiega indicazioni, tempi e limiti.
 
 [Tutti i trattamenti](https://www.dottorfamaumberto.it/medicina-rigenerativa/)
-[Chieda una visita](https://www.dottorfamaumberto.it/contatti/)
+[Richiedi una visita](https://www.dottorfamaumberto.it/contatti/)
 
 - [01 PRP cuoio capelluto (alopecia)](https://www.dottorfamaumberto.it/trattamento-prp-roma-cuoio-capelluto-terapia-alopecia/)
 - [02 PRP crono e fotoaging](https://www.dottorfamaumberto.it/prp-per-la-prevenzione-e-il-trattamento-del-crono-e-fotoaging/)
@@ -332,8 +332,8 @@ La visita con il Dott. Umberto Fama è **gratuita** in tutte le sedi, ad eccezio
 
 Scelga la modalità più adatta alle Sue esigenze.
 
-- [Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/#prenota): scelga la sede, il giorno e l’orario disponibili.
-- [Mi scriva su WhatsApp](https://wa.me/393205676353): per informazioni organizzative e sulle prenotazioni.
-- [Mi contatti telefonicamente](tel:+393205676353): 320 5676353, per informazioni e appuntamenti.
+- [Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/#prenota): scegli la sede, il giorno e l’orario disponibili.
+- [Scrivimi su WhatsApp](https://wa.me/393205676353): per informazioni organizzative e sulle prenotazioni.
+- [Contattami telefonicamente](tel:+393205676353): 320 5676353, per informazioni e appuntamenti.
 
 I canali di contatto non sono destinati alle emergenze sanitarie.
