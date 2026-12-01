@@ -1092,7 +1092,8 @@ h1,h2,h3,h4,.faq summary{hyphens:auto;-webkit-hyphens:auto}
 /* Contatti: intestazione su fondo bianco */
 .ph.ph-bianco{background:#fff}
 
-/* «Dove ricevo»: il link «Tutte le sedi» parte dal bordo sinistro del riquadro delle sedi */
+/* «Dove ricevo»: il link «Tutte le sedi» allineato al bordo destro del riquadro delle sedi */
 @media (min-width:47.5625em){
-  .places .h-split{grid-template-columns:minmax(0,6fr) minmax(0,7fr);gap:20px clamp(24px,4.4vw,64px)}
+  .places .h-split{grid-template-columns:minmax(0,1fr) auto}
+  .places .h-split>p{text-align:right;justify-self:end}
 }
