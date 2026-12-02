@@ -303,7 +303,7 @@ La visita per la chirurgia dermatologica è gratuita (prenotare visita di Medici
 
 **Chirurgia del melanoma: durata e ripresa?**
 
-Durata: 10 - 30 minuti. Ripresa delle attività: immediata.
+Durata e ripresa: variabili in funzione della procedura chirurgica e del decorso postoperatorio.
 
 [La scheda di Chirurgia del melanoma](https://www.dottorfamaumberto.it/chirurgia-del-melanoma/)
 

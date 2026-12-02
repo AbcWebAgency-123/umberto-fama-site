@@ -21,13 +21,9 @@ Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/pa
 
 Scheda sintetica
 
-Durata procedura
+Durata e ripresa
 
-10 - 30 minuti
-
-Ripresa attività
-
-immediata
+Variabile in funzione della procedura chirurgica e del decorso postoperatorio
 
 - [Fascicolo informativo dell'intervento, documento PDF, si apre in una nuova scheda](https://www.dottorfamaumberto.it/wp-content/uploads/2024/01/NEOFORMAZIONI-CUTANEE-E-SOTTOCUTANEE_compressed.pdf)
 

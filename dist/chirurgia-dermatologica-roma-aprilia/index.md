@@ -44,7 +44,7 @@ La chirurgia micrografica di Mohs è una tecnica di trattamento di specifici tum
 
 [Scheda del trattamento: Chirurgia micrografica di Mohs](https://www.dottorfamaumberto.it/chirurgia-micrografica-di-mohs/)
 
-- **Chirurgia del melanoma 10 - 30 minuti · ripresa immediata**
+- **Chirurgia del melanoma Variabile in funzione della procedura chirurgica e del decorso postoperatorio**
 
 Il melanoma cutaneo è una neoplasia che richiede diagnosi istologica accurata, valutazione dello stadio e un percorso terapeutico proporzionato al rischio. La chirurgia riveste un ruolo centrale nelle forme localizzate, ma la gestione non si esaurisce nell’asportazione iniziale della lesione.
 
