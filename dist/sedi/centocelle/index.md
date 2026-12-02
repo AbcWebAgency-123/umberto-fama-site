@@ -15,7 +15,7 @@ Sede II · Centocelle · Prenestina
 
 Lo studio di Via Giacomo Bresadola 26 è il riferimento del Dott. Umberto Fama nell’area di Centocelle e Prenestina, a Roma est. Qui è possibile richiedere una prima visita per tutte le aree della sua attività: dalla valutazione delle lesioni cutanee alla chirurgia plastica, dalla medicina estetica ai percorsi laser e PRP. La visita consente di esaminare la situazione individuale, chiarire le possibili indicazioni e definire, quando necessario, gli approfondimenti o i successivi appuntamenti.
 
-[Prenota in questa sede](https://www.dottorfamaumberto.it/contatti/?sede=Centocelle) [Scheda su Google Maps (si apre in una nuova scheda)](https://www.google.com/maps/place/Dott.+Umberto+Fama+Specialista+in+Chirurgia+Plastica+Ricostruttiva+ed+Estetica+Medicina+Estetica+Laserterapia/@41.893496,12.5586236,17z/data=!3m1!4b1!4m6!3m5!1s0x132f624e82ff11b5:0x342b396d7a9ed50a!8m2!3d41.893492!4d12.5611985!16s%2Fg%2F11fzvd3tr6)
+[Prenoti in questa sede](https://www.dottorfamaumberto.it/contatti/?sede=Centocelle) [Scheda su Google Maps (si apre in una nuova scheda)](https://www.google.com/maps/place/Dott.+Umberto+Fama+Specialista+in+Chirurgia+Plastica+Ricostruttiva+ed+Estetica+Medicina+Estetica+Laserterapia/@41.893496,12.5586236,17z/data=!3m1!4b1!4m6!3m5!1s0x132f624e82ff11b5:0x342b396d7a9ed50a!8m2!3d41.893492!4d12.5611985!16s%2Fg%2F11fzvd3tr6)
 
 Indirizzo
 
@@ -33,8 +33,8 @@ Orari di ricevimento
 
 Prenotazione
 
-[Prenota online su MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
-[Contattaci su WhatsApp (si apre in una nuova scheda)](https://wa.me/393205676353)
+[Prenoti online su MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Ci scriva su WhatsApp (si apre in una nuova scheda)](https://wa.me/393205676353)
 
 ## Fotografie della sede
 

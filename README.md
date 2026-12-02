@@ -40,6 +40,7 @@ Non serve nessuna build: `dist/` va caricata così com'è tramite il workflow `.
 - **Forma di cortesia** (30 novembre 2026): il sito si rivolge al visitatore con il «Lei» o con etichette neutre, mai con
   il «tu». `tools/forma-lei.py` contiene tutte le sostituzioni delle etichette (pulsanti, barra mobile, ricerca, menu,
   banner dei cookie: «Rifiuto · Accetto tutti · Preferenze») ed è rilanciabile dopo qualunque script che rigeneri pagine.
+  Nessuna eccezione, pulsanti compresi (header, home, Sedi, pagine delle sedi): indicazione del Dottore del 2 dicembre 2026.
   `tools/applica-meta-trattamenti.py` gestisce title e meta description delle pagine trattamento.
 - **Blog in home**: la sezione «Dal blog» mostra i 3 articoli più recenti per data di pubblicazione (il primo grande,
   con l'estratto). Dopo aver aggiunto un articolo alla pagina Blog: `python3 tools/home-blog.py`.

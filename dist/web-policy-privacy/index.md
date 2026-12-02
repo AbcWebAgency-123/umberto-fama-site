@@ -50,7 +50,7 @@ Nelle pagine delle sedi la mappa di Google Maps non viene caricata automaticamen
 
 Al primo accesso un banner Le consente di accettare tutto, rifiutare o scegliere le singole categorie. Chiudendo il banner con la «×» vengono mantenuti solo i cookie necessari. La scelta viene ricordata per 6 mesi; trascorso questo periodo, o se cambiano gli strumenti utilizzati, il banner verrà mostrato di nuovo.
 
-Può modificare o revocare la scelta in qualsiasi momento dal collegamento «Preferenze cookie» in fondo a ogni pagina, oppure da qui: apri le preferenze cookie. Il rifiuto non impedisce di consultare il sito, le informazioni sulle sedi e i recapiti.
+Può modificare o revocare la scelta in qualsiasi momento dal collegamento «Preferenze cookie» in fondo a ogni pagina, oppure da qui: apra le preferenze cookie. Il rifiuto non impedisce di consultare il sito, le informazioni sulle sedi e i recapiti.
 
 Può inoltre cancellare o bloccare i cookie dalle impostazioni del browser: [Chrome](https://support.google.com/chrome/answer/95647?hl=it), [Firefox](https://support.mozilla.org/it/kb/protezione-antitracciamento-avanzata-firefox-desktop), [Safari](https://support.apple.com/it-it/guide/safari/sfri11471/mac), [Safari su iPhone](https://support.apple.com/it-it/105082), [Microsoft Edge](https://support.microsoft.com/it-it/microsoft-edge/eliminare-i-cookie-in-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09).
 

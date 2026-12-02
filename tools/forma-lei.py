@@ -4,14 +4,20 @@ import pathlib, re
 RADICE = pathlib.Path(__file__).resolve().parent.parent
 S = [  # (vecchio, nuovo) in ordine: le frasi più lunghe prima
  # Prenotazione
- # il pulsante in alto (header) resta «Prenota una visita gratuita», su richiesta (1° dicembre 2026)
- ('<a class="btn sm" href="/contatti/">Prenota una visita gratuita', '<a class="btn sm" href="/contatti/">\x00PVG'),
- # pulsanti del primo blocco della home in seconda persona, su richiesta (1° dicembre 2026)
- ('<a class="btn" href="/contatti/">Prenota una visita gratuita</a>\n      <a class="btn ghost" href="#percorso">Trova il trattamento', '\x00HERO'),
- ('[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/)\nTrova il trattamento', '\x00HEROMD'),
  ("Prenota una visita gratuita", "Prenoti una visita gratuita"),
  ("Prenota una visita", "Prenoti una visita"),
  ("Prenota su MioDottore", "Prenoti su MioDottore"),
+ ("Prenota online su MioDottore", "Prenoti online su MioDottore"),
+ ("Contattaci su WhatsApp", "Ci scriva su WhatsApp"),
+ ("Scrivimi su WhatsApp", "Mi scriva su WhatsApp"),
+ ("Contattami telefonicamente", "Mi contatti telefonicamente"),
+ (">Richiedi una visita</a>", ">Chieda una visita</a>"),
+ ("[Richiedi una visita]", "[Chieda una visita]"),
+ ("Richiedi una prima visita in una qualsiasi", "Richieda una prima visita in una qualsiasi"),
+ ("<small>Scegli la sede, il giorno", "<small>Scelga la sede, il giorno"),
+ ("#prenota): scegli la sede", "#prenota): scelga la sede"),
+ ("Visualizza l’agenda di MioDottore", "Visualizzi l’agenda di MioDottore"),
+ (">Visualizza la mappa</button>", ">Visualizzi la mappa</button>"),
  ('<p class="eye">Prenota</p>', '<p class="eye">Prenotazione</p>'),
  ("\nPrenota\n\n## Chieda una", "\nPrenotazione\n\n## Chieda una"),
  ("</svg>Prenota</a>", "</svg>Prenotazione</a>"),
@@ -42,6 +48,7 @@ S = [  # (vecchio, nuovo) in ordine: le frasi più lunghe prima
  ('<p class="eye">Vedi anche</p>', '<p class="eye">Trattamenti correlati</p>'),
  ("\nVedi anche\n", "\nTrattamenti correlati\n"),
  ('>Apri il profilo<span class="sr-only"> su ', '>Profilo<span class="sr-only"> su '),
+ ("[Apri il profilo su ", "[Profilo su "),
  ("Scarica il fascicolo informativo", "Fascicolo informativo"),
  ("Scarica fascicolo informativo", "Fascicolo informativo"),
  # Video, immagini, contenuti esterni
@@ -71,15 +78,10 @@ S = [  # (vecchio, nuovo) in ordine: le frasi più lunghe prima
  # Testo della home
  ("Sono qui per guidarti con professionalità nel tuo percorso estetico.",
   "Il mio obiettivo è accompagnare ogni paziente con professionalità nel suo percorso."),
- # ripristino del pulsante in alto (deve restare l’ultima sostituzione)
- ("\x00PVG", "Prenota una visita gratuita"),
- ("\x00HEROMD", '[Prenota una visita gratuita](https://www.dottorfamaumberto.it/contatti/)\nTrova il trattamento'),
- ("\x00HERO", '<a class="btn" href="/contatti/">Prenota una visita gratuita</a>\n      <a class="btn ghost" href="#percorso">Trova il trattamento'),
 ]
 def file():
     for p in (RADICE / "dist").rglob("*"):
-        if p.parent.name == "dove-siamo" or p.parent.parent.name == "sedi" or p.parent.name == "dist" and p.stem == "index":  # anche la home: pulsanti in seconda persona (1° dicembre 2026)
-             # pulsanti in seconda persona su richiesta (1° dicembre 2026)
+        if False:  # nessuna eccezione: «Lei» ovunque, pulsanti compresi (indicazione del Dottore, 2 dicembre 2026)
             continue
         if p.is_file() and p.suffix in (".html", ".md", ".js", ".txt", ".json") and p.name not in ("cerca-indice.json", "llms-full.txt"):
             yield p

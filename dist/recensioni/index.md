@@ -24,7 +24,7 @@ recensioni dei pazienti sul profilo MioDottoreDato aggiornato al 1 dicembre 2026
 - MioDottore **Eccellenza** Certificato 2018, 2020–2024 [Recensioni su MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 - iDoctors **10/10** su 13 recensioni
 
-- TopDoctors **Scheda** del Dottore sul portale [Apri il profilo su TopDoctors (si apre in una nuova scheda)](https://www.topdoctors.it/dottor/umberto-fama)
+- TopDoctors **Scheda** del Dottore sul portale [Profilo su TopDoctors (si apre in una nuova scheda)](https://www.topdoctors.it/dottor/umberto-fama)
 
 Riconoscimenti
 

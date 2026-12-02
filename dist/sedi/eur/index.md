@@ -15,7 +15,7 @@ Sede III · EUR
 
 Il Dott. Umberto Fama riceve anche nel quartiere EUR, presso lo studio medico polispecialistico FisioEuropa, in Viale dell’Umanesimo 308. Questa sede offre un punto di accesso a Roma sud per una prima valutazione specialistica in chirurgia plastica e ricostruttiva, medicina estetica, chirurgia dermatologica, trattamenti laser e medicina rigenerativa. Il motivo della visita non limita la scelta dell’EUR: qualora sia indicata una procedura, le modalità e la struttura appropriata saranno definite dal medico dopo la valutazione.
 
-[Prenota in questa sede](https://www.dottorfamaumberto.it/contatti/?sede=EUR) [Scheda su Google Maps (si apre in una nuova scheda)](https://www.google.com/maps/place/Dott.+Umberto+Fama,+Chirurgo+plastico/@41.8277316,12.4588183,17z/data=!3m1!5s0x13258b1f5749ac1f:0x58344229081b30bb!4m10!1m2!2m1!1sViale+dell%27Umanesimo+308,+00144+Roma+fama!3m6!1s0x13258bde438ec3c7:0xc900a73485cccbfc!8m2!3d41.8277702!4d12.4613904!15sCilWaWFsZSBkZWxsJ1VtYW5lc2ltbyAzMDgsIDAwMTQ0IFJvbWEgZmFtYZIBD3BsYXN0aWNfc3VyZ2VvbuABAA!16s%2Fg%2F11fshfs_8h)
+[Prenoti in questa sede](https://www.dottorfamaumberto.it/contatti/?sede=EUR) [Scheda su Google Maps (si apre in una nuova scheda)](https://www.google.com/maps/place/Dott.+Umberto+Fama,+Chirurgo+plastico/@41.8277316,12.4588183,17z/data=!3m1!5s0x13258b1f5749ac1f:0x58344229081b30bb!4m10!1m2!2m1!1sViale+dell%27Umanesimo+308,+00144+Roma+fama!3m6!1s0x13258bde438ec3c7:0xc900a73485cccbfc!8m2!3d41.8277702!4d12.4613904!15sCilWaWFsZSBkZWxsJ1VtYW5lc2ltbyAzMDgsIDAwMTQ0IFJvbWEgZmFtYZIBD3BsYXN0aWNfc3VyZ2VvbuABAA!16s%2Fg%2F11fshfs_8h)
 
 Indirizzo
 
@@ -32,8 +32,8 @@ Orari di ricevimento
 
 Prenotazione
 
-[Prenota online su MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
-[Contattaci su WhatsApp (si apre in una nuova scheda)](https://wa.me/393205676353)
+[Prenoti online su MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Ci scriva su WhatsApp (si apre in una nuova scheda)](https://wa.me/393205676353)
 
 ## Fotografie della sede
 

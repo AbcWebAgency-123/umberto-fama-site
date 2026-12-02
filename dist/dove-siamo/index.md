@@ -12,11 +12,11 @@ Le sedi
 
 # Le quattro sedi a Roma e Aprilia
 
-Richiedi una prima visita in una qualsiasi delle quattro sedi, indipendentemente dalla prestazione di interesse. La disponibilità dipende dalle agende. La sede dell’eventuale trattamento viene concordata successivamente con il medico.
+Richieda una prima visita in una qualsiasi delle quattro sedi, indipendentemente dalla prestazione di interesse. La disponibilità dipende dalle agende. La sede dell’eventuale trattamento viene concordata successivamente con il medico.
 
 La prenotazione on-line dell’appuntamento avviene sull’agenda digitale di Mio Dottore.
 
-[Prenota su MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma) [Scrivi al Dottore](https://www.dottorfamaumberto.it/contatti/)
+[Prenoti su MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma) [Scriva al Dottore](https://www.dottorfamaumberto.it/contatti/)
 
 ## Elenco delle sedi
 
