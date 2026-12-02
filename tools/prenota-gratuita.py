@@ -4,7 +4,7 @@ Idempotente: si può rilanciare senza duplicare nulla. Uso: python3 tools/prenot
 import pathlib, re, sys
 
 DIST = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else pathlib.Path(__file__).resolve().parent.parent / "dist")
-NUTRIZIONE = {"dietologia-percorsi-detox-roma-aprilia"}  # la visita nutrizionale non è gratuita
+NUTRIZIONE = {"dietologia-percorsi-detox-roma-aprilia", "specialista-trattamento-cellulite-roma-aprilia"}  # visita nutrizionale e percorsi per la cellulite: non gratuiti
 
 SVG = 'viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"'
 I_CAL = f'<svg {SVG}><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17M9 15.2l2 2 4-4"/></svg>'
@@ -29,7 +29,7 @@ def scelte(tag_h: str) -> str:
     )
 
 GRATUITA = ("La visita con il Dott. Umberto Fama è <strong>gratuita</strong> in tutte le sedi, "
-            "ad eccezione della visita nutrizionale. Può prenotarla direttamente sull’agenda online di MioDottore, "
+            "ad eccezione della visita nutrizionale e dei percorsi clinici specifici per la cellulite. Può prenotarla direttamente sull’agenda online di MioDottore, "
             "scrivere su WhatsApp o chiamare la segreteria.")
 GRATUITA_MD = GRATUITA.replace("<strong>", "**").replace("</strong>", "**")
 
@@ -68,7 +68,7 @@ if 'class="scelte"' not in s:
     s, k = re.subn(r'\n  <p class="ph-cta">.*?</p>\n', '\n' + scelte("h2") + '\n', s, count=1, flags=re.S); assert k == 1
     s = s.replace('<title>Contatti | Dott. Umberto Fama</title>', '<title>Prenoti una visita gratuita | Dott. Umberto Fama</title>')
     s = s.replace('content="Prenoti una visita con il Dott. Umberto Fama: agenda online MioDottore, WhatsApp, telefoni e le quattro sedi di Roma e Aprilia."',
-                  'content="Prenoti una visita gratuita con il Dott. Umberto Fama (esclusa la visita nutrizionale): agenda online MioDottore, WhatsApp, telefono e le quattro sedi di Roma e Aprilia."')
+                  'content="Prenoti una visita gratuita con il Dott. Umberto Fama (escluse la visita nutrizionale e i percorsi clinici per la cellulite): agenda online MioDottore, WhatsApp, telefono e le quattro sedi di Roma e Aprilia."')
     p.write_text(s, encoding="utf-8")
 
 # --- Home: sezione prenotazioni ---

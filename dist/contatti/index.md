@@ -12,7 +12,7 @@ Contatti e prenotazioni
 
 # Prenoti una visita gratuita
 
-La visita con il Dott. Umberto Fama è **gratuita** in tutte le sedi, ad eccezione della visita nutrizionale. Può prenotarla direttamente sull’agenda online di MioDottore, scrivere su WhatsApp o chiamare la segreteria.
+La visita con il Dott. Umberto Fama è **gratuita** in tutte le sedi, ad eccezione della visita nutrizionale e dei percorsi clinici specifici per la cellulite. Può prenotarla direttamente sull’agenda online di MioDottore, scrivere su WhatsApp o chiamare la segreteria.
 
 ### Come desidera contattarmi?
 

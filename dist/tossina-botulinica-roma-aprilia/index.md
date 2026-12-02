@@ -82,7 +82,7 @@ Raramente possono verificarsi effetti indesiderati sistemici.
 
 Il Dott. Umberto Fama riceve nelle sedi di Roma (Centocelle/Prenestina, Flaminio/Parioli, EUR) e Aprilia, secondo le disponibilità aggiornate. È possibile richiedere la valutazione scegliendo la sede dall’agenda o contattando la segreteria. La procedura, qualora indicata, viene programmata nella sede appropriata e con le modalità concordate.
 
-Le visite preliminari per chirurgia plastica ed estetica, chirurgia dermatologica, medicina estetica, trattamenti laser e PRP sono gratuite. Fanno eccezione le valutazioni per nutrizione e gli specifici percorsi clinici per la cellulite: la segreteria fornisce le informazioni prima della prenotazione. La prima visita non comprende automaticamente un trattamento.
+Le visite preliminari per chirurgia plastica ed estetica, chirurgia dermatologica, medicina estetica, trattamenti laser e PRP sono gratuite. Fanno eccezione la visita nutrizionale e i percorsi clinici specifici per la cellulite: la segreteria fornisce le informazioni prima della prenotazione. La prima visita non comprende automaticamente un trattamento.
 
 Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 5 marzo 2024
 
@@ -128,7 +128,7 @@ No. Agiscono in modo diverso e hanno indicazioni distinte.
 
 **La visita iniziale è gratuita?**
 
-La valutazione iniziale in medicina estetica è generalmente gratuita secondo le condizioni dello studio; la prestazione terapeutica non è inclusa automaticamente.
+Sì. La visita di medicina estetica è gratuita; il trattamento non è incluso.
 
 Dal blog
 

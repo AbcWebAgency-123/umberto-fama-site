@@ -75,7 +75,7 @@ Alimentazione, composizione corporea, adiposità localizzata e struttura del sot
 
 ## Costi, durata e figure coinvolte
 
-La prima visita nutrizionale non rientra nelle visite gratuite generali dello studio. Prima della prenotazione la segreteria indica le modalità di valutazione, il costo o le modalità di preventivo e la qualifica del professionista che segue il percorso.
+La visita nutrizionale non rientra nelle visite gratuite. Prima della prenotazione la segreteria indica le modalità di valutazione, il costo o le modalità di preventivo e la qualifica del professionista che segue il percorso.
 
 06
 
@@ -92,7 +92,7 @@ La visita chiarisce anche quali interventi sono di competenza di altre figure pr
 
 Il Dott. Umberto Fama riceve nelle sedi di Roma (Centocelle/Prenestina, Flaminio/Parioli, EUR) e Aprilia, secondo le disponibilità aggiornate. È possibile richiedere la valutazione scegliendo la sede dall’agenda o contattando la segreteria. La procedura, qualora indicata, viene programmata nella sede appropriata e con le modalità concordate.
 
-Le visite preliminari per chirurgia plastica ed estetica, chirurgia dermatologica, medicina estetica, trattamenti laser e PRP sono gratuite. Fanno eccezione le valutazioni per nutrizione e gli specifici percorsi clinici per la cellulite: la segreteria fornisce le informazioni prima della prenotazione. La prima visita non comprende automaticamente un trattamento.
+Le visite preliminari per chirurgia plastica ed estetica, chirurgia dermatologica, medicina estetica, trattamenti laser e PRP sono gratuite. Fanno eccezione la visita nutrizionale e i percorsi clinici specifici per la cellulite: la segreteria fornisce le informazioni prima della prenotazione. La prima visita non comprende automaticamente un trattamento.
 
 Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 16 febbraio 2024
 
@@ -130,7 +130,7 @@ Non necessariamente: cellulite e peso corporeo non coincidono.
 
 **La consulenza nutrizionale è gratuita?**
 
-No. Va comunicato preventivamente il costo della consulenza o il criterio per ricevere il preventivo.
+No. La visita nutrizionale non rientra nelle visite gratuite: la segreteria fornisce le informazioni sul costo prima della prenotazione.
 
 **Il percorso è uguale per tutti?**
 

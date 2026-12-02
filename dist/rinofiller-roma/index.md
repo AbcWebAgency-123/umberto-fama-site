@@ -75,7 +75,7 @@ L’effetto è temporaneo e non universalmente prevedibile. La rinoplastica agis
 
 Il Dott. Umberto Fama riceve nelle sedi di Roma (Centocelle/Prenestina, Flaminio/Parioli, EUR) e Aprilia, secondo le disponibilità aggiornate. È possibile richiedere la valutazione scegliendo la sede dall’agenda o contattando la segreteria. La procedura, qualora indicata, viene programmata nella sede appropriata e con le modalità concordate.
 
-Le visite preliminari per chirurgia plastica ed estetica, chirurgia dermatologica, medicina estetica, trattamenti laser e PRP sono gratuite. Fanno eccezione le valutazioni per nutrizione e gli specifici percorsi clinici per la cellulite: la segreteria fornisce le informazioni prima della prenotazione. La prima visita non comprende automaticamente un trattamento.
+Le visite preliminari per chirurgia plastica ed estetica, chirurgia dermatologica, medicina estetica, trattamenti laser e PRP sono gratuite. Fanno eccezione la visita nutrizionale e i percorsi clinici specifici per la cellulite: la segreteria fornisce le informazioni prima della prenotazione. La prima visita non comprende automaticamente un trattamento.
 
 Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 5 marzo 2024
 

@@ -308,7 +308,7 @@ Può scegliere la sede e contattare la segreteria per telefono o WhatsApp, oppur
 
 **La prima visita è gratuita?**
 
-Le visite preliminari per chirurgia plastica ed estetica, chirurgia dermatologica, medicina estetica, trattamenti laser e PRP sono gratuite. Fanno eccezione le valutazioni per nutrizione e gli specifici percorsi clinici per la cellulite: la segreteria fornisce le informazioni prima della prenotazione. La prima visita non comprende automaticamente un trattamento.
+Le visite preliminari per chirurgia plastica ed estetica, chirurgia dermatologica, medicina estetica, trattamenti laser e PRP sono gratuite. Fanno eccezione la visita nutrizionale e i percorsi clinici specifici per la cellulite: la segreteria fornisce le informazioni prima della prenotazione. La prima visita non comprende automaticamente un trattamento.
 
 **Posso scegliere fra tutte e quattro le sedi?**
 
@@ -326,7 +326,7 @@ Prenotazione
 
 ## Prenoti una visita gratuita
 
-La visita con il Dott. Umberto Fama è **gratuita** in tutte le sedi, ad eccezione della visita nutrizionale. Può prenotarla direttamente sull’agenda online di MioDottore, scrivere su WhatsApp o chiamare la segreteria.
+La visita con il Dott. Umberto Fama è **gratuita** in tutte le sedi, ad eccezione della visita nutrizionale e dei percorsi clinici specifici per la cellulite. Può prenotarla direttamente sull’agenda online di MioDottore, scrivere su WhatsApp o chiamare la segreteria.
 
 ### Come desidera contattarmi?
 

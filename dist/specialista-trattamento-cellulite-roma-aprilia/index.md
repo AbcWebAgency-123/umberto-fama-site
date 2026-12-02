@@ -17,7 +17,7 @@ La cellulite, o panniculopatia edemato-fibro-sclerotica nel linguaggio clinico t
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenoti una visita gratuita](https://www.dottorfamaumberto.it/contatti/?trattamento=Cellulite%20e%20onde%20d%E2%80%99urto) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita](https://www.dottorfamaumberto.it/contatti/?trattamento=Cellulite%20e%20onde%20d%E2%80%99urto) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -77,7 +77,7 @@ Ogni metodica comporta inoltre rischi specifici.
 
 Il Dott. Umberto Fama riceve nelle sedi di Roma (Centocelle/Prenestina, Flaminio/Parioli, EUR) e Aprilia, secondo le disponibilità aggiornate. È possibile richiedere la valutazione scegliendo la sede dall’agenda o contattando la segreteria. La procedura, qualora indicata, viene programmata nella sede appropriata e con le modalità concordate.
 
-Le visite preliminari per chirurgia plastica ed estetica, chirurgia dermatologica, medicina estetica, trattamenti laser e PRP sono gratuite. Fanno eccezione le valutazioni per nutrizione e gli specifici percorsi clinici per la cellulite: la segreteria fornisce le informazioni prima della prenotazione. La prima visita non comprende automaticamente un trattamento.
+Le visite preliminari per chirurgia plastica ed estetica, chirurgia dermatologica, medicina estetica, trattamenti laser e PRP sono gratuite. Fanno eccezione la visita nutrizionale e i percorsi clinici specifici per la cellulite: la segreteria fornisce le informazioni prima della prenotazione. La prima visita non comprende automaticamente un trattamento.
 
 Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 5 marzo 2024
 
@@ -119,7 +119,7 @@ Il numero dipende da metodica e valutazione individuale.
 
 **La visita per cellulite è gratuita?**
 
-I percorsi clinici specifici per la cellulite rientrano fra le eccezioni da chiarire anticipatamente con la segreteria.
+No. I percorsi clinici specifici per la cellulite non rientrano nelle visite gratuite: la segreteria fornisce le informazioni sul costo prima della prenotazione.
 
 **Quali trattamenti vengono realmente proposti?**
 
