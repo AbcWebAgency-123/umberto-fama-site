@@ -542,7 +542,7 @@ main#contenuto,a,button,input,select,textarea,summary,[tabindex]{scroll-margin-t
 .faq-cols h2{font-size:clamp(1.8rem,3vw,2.6rem);margin-bottom:18px}
 @media (max-width:53.75em){ .faq-body{grid-template-columns:1fr} .faq-toc{position:static} .faq-toc ul{display:flex;flex-wrap:wrap;gap:6px;border:0} .faq-toc a{padding:6px 12px;border:1px solid var(--stone);border-radius:999px;font-size:.82rem} }
 
-/* ---------- Contatti e modulo ---------- */
+/* ---------- Contatti ---------- */
 .contact{background:var(--ink);color:#fff;overflow:clip}
 .contact::before{content:"";position:absolute;bottom:0;left:calc(50% + 130px);width:640px;height:calc(100% - 44px);border-radius:320px 320px 0 0;background:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,.03));pointer-events:none}
 .contact::after{content:"";position:absolute;bottom:0;left:calc(50% + 100px);width:700px;height:calc(100% - 14px);border:1px solid rgba(255,255,255,.2);border-bottom:0;border-radius:350px 350px 0 0;pointer-events:none}

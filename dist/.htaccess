@@ -33,8 +33,8 @@ AddDefaultCharset utf-8
   RewriteCond %{HTTP_HOST} ^dottorfamaumberto\.it$ [NC]
   RewriteRule ^ https://www.dottorfamaumberto.it%{REQUEST_URI} [R=301,L,NE]
 
-  # Il modulo contatti risponde solo via POST: nessuna riscrittura per invia.php
-  RewriteRule ^invia\.php$ - [L]
+  # Pagina di ringraziamento del vecchio modulo contatti (rimosso): rimanda a Contatti
+  RewriteRule ^grazie/?$ https://www.dottorfamaumberto.it/contatti/ [R=301,L]
 
   # Vecchi indirizzi del sito WordPress -> pagine nuove (da SEO Migration Audit), anche con /feed/ finale
   # Confronto esatto (con o senza barra finale), destinazione assoluta: un solo redirect.

@@ -31,7 +31,7 @@ def prod(txt):
 pagine, asset, viste = [], set(), set()
 st, _, sm = get("/sitemap.xml")
 coda = ["/"] + [urllib.parse.urlparse(u).path for u in re.findall(r"<loc>([^<]+)</loc>", sm.decode())]
-coda += ["/grazie/", "/404.html"]
+coda += ["/404.html"]
 while coda:
     p = coda.pop(0)
     if p in viste: continue

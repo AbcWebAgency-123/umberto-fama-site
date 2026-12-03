@@ -125,4 +125,4 @@ Sito del Dott. Umberto Fama, medico chirurgo specialista in Chirurgia Plastica, 
 ## Optional
 
 - [Mappa del sito](https://www.dottorfamaumberto.it/mappa-del-sito/): Tutte le pagine del sito del Dott. Umberto Fama: aree, trattamenti, sedi, blog e pagine di servizio.
-- [Privacy](https://www.dottorfamaumberto.it/privacy/): Come vengono trattati i dati personali di chi visita il sito e di chi usa il modulo di contatto del Dott. Umberto Fama.
+- [Privacy](https://www.dottorfamaumberto.it/privacy/): Come vengono trattati i dati personali di chi visita il sito e di chi contatta lo studio del Dott. Umberto Fama.

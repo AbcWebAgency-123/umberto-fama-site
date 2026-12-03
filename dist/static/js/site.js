@@ -1,6 +1,6 @@
 /* Sito del Dott. Umberto Fama — JS vanilla, senza librerie.
    Tutto funziona anche senza script: qui solo menu, percorso guidato, mappa delle sedi, filtri del blog,
-   video al clic, accordion, ingressi allo scorrimento e precompilazione del modulo. */
+   video al clic, accordion e ingressi allo scorrimento. */
 (function(){
   "use strict";
   var $=function(s,r){return (r||document).querySelector(s)};
@@ -107,94 +107,6 @@
   $$("[data-acc]").forEach(function(b){ b.addEventListener("click",function(){ var open=b.getAttribute("data-acc")==="open"; $$("details.acc").forEach(function(d){ d.open=open }); }); });
   /* apertura della sezione indicata nell'URL (#cv-3) */
   if(location.hash){ var d=document.getElementById(location.hash.slice(1)); if(d&&d.tagName==="DETAILS") d.open=true; }
-
-  /* ---------- Modulo: convalida leggera, precompilazione da ?trattamento= / ?sede= ---------- */
-  var q={}; try{ location.search.slice(1).split("&").forEach(function(p){ if(!p) return; var kv=p.split("="); q[decodeURIComponent(kv[0])]=decodeURIComponent((kv[1]||"").replace(/\+/g," ")); }); }catch(e){}
-  /* aggiunge o toglie un id da aria-describedby senza perdere gli altri (es. l'aiuto del telefono) */
-  function desc(el,id,on){
-    var ids=(el.getAttribute("aria-describedby")||"").split(/\s+/).filter(function(x){ return x&&x!==id });
-    if(on) ids.unshift(id);
-    if(ids.length) el.setAttribute("aria-describedby",ids.join(" ")); else el.removeAttribute("aria-describedby");
-  }
-  $$("form.form").forEach(function(form){
-    var tr=$("select[name=trattamento]",form), se=$("select[name=sede]",form);
-    if(tr&&q.trattamento){
-      var scelto=null;
-      $$("option",tr).forEach(function(o){ if(o.value&&(o.value===q.trattamento||o.textContent===q.trattamento)){ tr.value=o.value; scelto=o.textContent; } });
-      /* riga di conferma sopra i campi: «Richiesta per: <b>…</b> — può cambiarlo qui sotto» */
-      var fh=$(".form-h",form);
-      if(scelto&&fh){ var conf=document.createElement("p"); conf.appendChild(document.createTextNode("Richiesta per: ")); var bb=document.createElement("b"); bb.textContent=scelto; conf.appendChild(bb); conf.appendChild(document.createTextNode(" — può cambiarlo qui sotto")); fh.appendChild(conf); }
-    }
-    if(se&&q.sede){ $$("option",se).forEach(function(o){ if(o.value===q.sede) se.value=o.value; }); }
-
-    var sum=$("p.err[role=alert]",form);
-    /* regole: campo → messaggio se non valido, altrimenti "" */
-    var regole=[
-      ["nome",function(el){ return el.value.trim().length<2?"Inserisca il nome.":"" }],
-      ["cognome",function(el){ return el.value.trim().length<2?"Inserisca il cognome.":"" }],
-      ["telefono",function(el){ return el.value.replace(/\D/g,"").length<6?"Inserisca un numero valido: almeno 6 cifre.":"" }],
-      ["email",function(el){ return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value.trim())?"":"Inserisca un’e-mail valida (es. nome@esempio.it)." }],
-      ["consenso",function(el){ return el.checked?"":"Per inviare la richiesta serve il consenso al trattamento dei dati." }]
-    ].map(function(r){ var el=$("[name="+r[0]+"]",form); return el?{el:el,test:r[1],box:document.getElementById(el.id+"-err")}:null }).filter(Boolean);
-
-    function mostra(r,msg){
-      if(msg){ r.el.setAttribute("aria-invalid","true"); }
-      else r.el.removeAttribute("aria-invalid");
-      if(r.box){ r.box.textContent=msg; r.box.hidden=!msg; desc(r.el,r.box.id,!!msg); }
-    }
-    function riepilogo(){
-      var n=regole.filter(function(r){ return r.el.getAttribute("aria-invalid")==="true" }).length;
-      if(!n){ sum.hidden=true; sum.textContent=""; }
-      return n;
-    }
-    /* il campo corretto perde subito aria-invalid (durante la digitazione e all'uscita); gli errori nuovi compaiono solo all'invio */
-    regole.forEach(function(r){
-      function ricontrolla(){ if(r.el.getAttribute("aria-invalid")==="true"&&!r.test(r.el)){ mostra(r,""); riepilogo(); } }
-      r.el.addEventListener("input",ricontrolla); r.el.addEventListener("change",ricontrolla); r.el.addEventListener("blur",ricontrolla);
-    });
-
-    function conferma(html){
-      /* il riquadro entra nel modulo, poi si riempie (role=status già presente) e riceve il focus */
-      var box=document.createElement("div"); box.className="ok"; box.setAttribute("role","status"); box.tabIndex=-1;
-      form.replaceChildren(box);
-      box.innerHTML=html;
-      box.focus();
-    }
-
-    form.addEventListener("submit",function(e){
-      var errati=[];
-      regole.forEach(function(r){ var msg=r.test(r.el); mostra(r,msg); if(msg) errati.push(r); });
-      if(errati.length){
-        e.preventDefault();
-        /* testo senza conteggio: resta vero mentre i campi vengono corretti; sparisce quando sono tutti a posto */
-        sum.textContent=errati.length===1?"C’è un campo da correggere: "+errati[0].box.textContent:"Alcuni campi sono da correggere: trova l’indicazione sotto ciascun campo.";
-
-        sum.hidden=false;
-        errati[0].el.focus();
-        return;
-      }
-      sum.hidden=true; sum.textContent="";
-      var action=form.getAttribute("action")||"#", grazie=form.getAttribute("data-grazie");
-      if(action==="#"){
-        /* endpoint non ancora configurato (site.yaml: modulo.endpoint): mostra la conferma senza inviare */
-        e.preventDefault();
-        conferma("<b>Grazie per averci contattato.</b><span>Le risponderemo al più presto. (Modulo in configurazione: nessun invio effettuato.)</span>");
-        return;
-      }
-      /* endpoint reale: invio in background e poi pagina di ringraziamento (data-grazie).
-         Senza fetch/FormData il modulo parte nel modo classico verso l'endpoint. */
-      if(!window.fetch||!window.FormData) return;
-      e.preventDefault();
-      var btn=$("button[type=submit]",form); if(btn) btn.disabled=true;
-      fetch(action,{method:(form.getAttribute("method")||"POST").toUpperCase(),body:new FormData(form),headers:{"Accept":"application/json"}})
-        .then(function(r){ if(!r.ok) throw new Error("HTTP "+r.status); if(grazie) location.href=grazie; else conferma("<b>Grazie per averci contattato.</b><span>Le risponderemo al più presto.</span>"); })
-        .catch(function(){
-          if(btn) btn.disabled=false;
-          sum.textContent="Invio non riuscito. Riprovi tra poco oppure chiami la segreteria.";
-          sum.hidden=false;
-        });
-    });
-  });
 
   /* ---------- Ingressi allo scorrimento e numeri che contano ---------- */
   function count(el,dur){

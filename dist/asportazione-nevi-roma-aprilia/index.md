@@ -73,7 +73,7 @@ La valutazione clinica può essere richiesta nelle sedi di Roma e Aprilia in bas
 
 ## Informazioni e prenotazione
 
-Se ha una lesione cutanea che desidera far valutare, può richiedere un appuntamento selezionando la sede più comoda. Non invii fotografie cliniche o referti tramite il modulo generico; la segreteria potrà indicare un canale appropriato qualora servano documenti. In presenza di un sospetto urgente già segnalato da un medico, segua prioritariamente le indicazioni cliniche ricevute.
+Se ha una lesione cutanea che desidera far valutare, può richiedere un appuntamento selezionando la sede più comoda. Non invii fotografie cliniche o referti tramite WhatsApp o e-mail; la segreteria potrà indicare un canale appropriato qualora servano documenti. In presenza di un sospetto urgente già segnalato da un medico, segua prioritariamente le indicazioni cliniche ricevute.
 
 [Video su YouTube: Video: Asportazione nevi (si apre in una nuova scheda)](https://www.youtube.com/watch?v=zF7zS4SG6hY)
 

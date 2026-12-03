@@ -83,9 +83,8 @@ Non serve nessuna build: `dist/` va caricata così com'è tramite il workflow `.
   voto, stelle, numero e data nelle pagine HTML (elementi `data-md="voto|stelle|recensioni|data"`) e in `index.md` e
   `recensioni/index.md`. Se qualcosa cambia, il workflow fa il commit e pubblica con il deploy.
   `static/js/site.js` legge comunque il JSON, per le pagine rimaste in cache nel browser.
-- **Modulo contatti**: `dist/invia.php` riceve il modulo della pagina Contatti e lo invia con `mail()` a
-  `segreteria@dottorfamaumberto.it`, con mittente `noreply@dottorfamaumberto.it` e risposta diretta al paziente (Reply-To).
-  Indirizzi e limite anti-spam (5 invii/ora per IP, più un campo trappola `sito_web`) si cambiano in cima al file.
+- **Modulo contatti**: rimosso (3 dicembre 2026) insieme a `invia.php`, alla pagina `/grazie/` (ora 301 verso `/contatti/`)
+  e al relativo codice in `site.js`. I contatti passano da MioDottore, WhatsApp, telefono ed e-mail; l'informativa privacy è stata aggiornata di conseguenza.
 - **Immagini del vecchio WordPress** (`/wp-content/uploads/...`): la cartella viene caricata a parte sul server;
   il deploy non la tocca.
 - **https e www**: `dist/.htaccess` reindirizza `http://` e `dottorfamaumberto.it` a `https://www.dottorfamaumberto.it`.
@@ -93,13 +92,13 @@ Non serve nessuna build: `dist/` va caricata così com'è tramite il workflow `.
   con `type="text/plain" data-cc="statistiche"`. Il banner lo attiva solo dopo il consenso alle Statistiche
   (anche senza ricaricare la pagina); al dataLayer arriva anche l'evento `fama_consenso` con le scelte del visitatore.
   La cookie policy (`web-policy-privacy/`) elenca Google Analytics.
-- **PHP**: su Aruba è attivo PHP 8.3 (servono almeno 8.1 per `mcp.php` e `invia.php`).
+- **PHP**: su Aruba è attivo PHP 8.3 (servono almeno 8.1 per `mcp.php`).
 
 ## Rigenerare dist/
 
 ```bash
 python3 tools/esporta_preview.py https://sito-production-fc43.up.railway.app dist
 ```
-Dopo l'esportazione vanno ripristinati i file specifici di produzione (`.htaccess`, `robots.txt`, `mcp.php`, `invia.php`, immagini in `static/img/`)
+Dopo l'esportazione vanno ripristinati i file specifici di produzione (`.htaccess`, `robots.txt`, `mcp.php`, immagini in `static/img/`)
 lo snippet GTM in tutte le pagine con il testo aggiornato del banner e della cookie policy,
-gli attributi `data-md` sui numeri delle recensioni, e la pagina `contatti/index.html` con il widget di MioDottore, il modulo semplificato, senza la nota «Versione di anteprima» e con il campo trappola `sito_web`.
+gli attributi `data-md` sui numeri delle recensioni, e la pagina `contatti/index.html` con il widget di MioDottore e senza la nota «Versione di anteprima».
