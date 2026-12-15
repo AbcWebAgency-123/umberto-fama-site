@@ -1,6 +1,6 @@
 ---
 title: "Rinoplastica a Roma e Aprilia"
-description: "La rinoplastica è un intervento chirurgico che consente la correzione del profilo e della morfologia del naso."
+description: "Rinoplastica: obiettivi estetici e funzionali, pianificazione, tecniche, decorso, stabilizzazione del risultato e possibili rischi. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/rinoplastica-aprilia-roma/"
 canonical: "https://www.dottorfamaumberto.it/rinoplastica-aprilia-roma/"
 ---

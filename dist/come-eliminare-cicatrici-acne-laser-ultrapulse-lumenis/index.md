@@ -1,5 +1,5 @@
 ---
-title: "Cicatrici da acne e laser CO₂ Ultrapulse"
+title: "Cicatrici da acne e laser CO₂"
 description: "Come agisce il resurfacing frazionato con laser CO₂ Ultrapulse Lumenis® sulle cicatrici da acne: indicazioni, sedute, decorso e risultati attesi."
 url: "https://www.dottorfamaumberto.it/come-eliminare-cicatrici-acne-laser-ultrapulse-lumenis/"
 canonical: "https://www.dottorfamaumberto.it/come-eliminare-cicatrici-acne-laser-ultrapulse-lumenis/"

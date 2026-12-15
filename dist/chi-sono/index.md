@@ -1,6 +1,6 @@
 ---
-title: "Chi sono"
-description: "Il Dott. Umberto Fama, specialista in Chirurgia Plastica Ricostruttiva ed Estetica, dal 2009 si dedica a chirurgia e medicina estetica, laser terapia e chirurgia dermatologica a Roma e Aprilia."
+title: "Chi sono: chirurgo plastico a Roma"
+description: "Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica: formazione, attività e ambiti di cura a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/chi-sono/"
 canonical: "https://www.dottorfamaumberto.it/chi-sono/"
 ---

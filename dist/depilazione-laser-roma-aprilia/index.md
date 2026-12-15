@@ -1,6 +1,6 @@
 ---
 title: "Depilazione laser a Roma e Aprilia"
-description: "Epilazione laser: valutazione di fototipo e tipo di pelo, numero di sedute, riduzione duratura dei peli, limiti ed effetti indesiderati. Visita a Roma e Aprilia."
+description: "Epilazione laser: fototipo e tipo di pelo, numero di sedute, riduzione duratura dei peli, limiti ed effetti indesiderati. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/depilazione-laser-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/depilazione-laser-roma-aprilia/"
 ---

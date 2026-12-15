@@ -1,6 +1,6 @@
 ---
 title: "Chirurgia estetica a Roma e Aprilia"
-description: "Il dottor Umberto Fama è specializzato in chirurgia estetica e riceve nei suoi studi di Roma e Aprilia: lo contatti per un appuntamento."
+description: "Chirurgia estetica del seno, del viso, del corpo e dei genitali esterni femminili: interventi, indicazioni e domande frequenti. Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/chirurgia-estetica-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/chirurgia-estetica-roma-aprilia/"
 ---

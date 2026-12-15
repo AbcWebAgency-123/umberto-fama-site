@@ -1,6 +1,6 @@
 ---
-title: "PRP e alopecia"
-description: "Il plasma ricco di piastrine (PRP) nella caduta dei capelli: per quali forme di alopecia può essere indicato, protocollo, risultati attesi, controindicazioni e limiti."
+title: "PRP e alopecia: indicazioni e limiti"
+description: "Il plasma ricco di piastrine (PRP) nella caduta dei capelli: per quali forme di alopecia può essere indicato, protocollo, risultati attesi e limiti."
 url: "https://www.dottorfamaumberto.it/trattamento-prp-roma-soluzione-alopecia/"
 canonical: "https://www.dottorfamaumberto.it/trattamento-prp-roma-soluzione-alopecia/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Lipofilling a Roma e Aprilia"
-description: "L’intervento di lipofilling si svolge in anestesia locale o generale, a seconda dei casi e delle preferenze del paziente."
+description: "Lipofilling: aree trattabili, prelievo e trasferimento del grasso, decorso, limiti, eventuali sedute aggiuntive e rischi. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/lipofilling/"
 canonical: "https://www.dottorfamaumberto.it/lipofilling/"
 ---

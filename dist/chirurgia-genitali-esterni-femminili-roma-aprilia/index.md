@@ -1,6 +1,6 @@
 ---
-title: "Labioplastica e chirurgia dei genitali esterni femminili a Roma e Aprilia"
-description: "Labioplastica riduttiva delle piccole labbra a Roma e Aprilia: normale variabilità anatomica, visita, alternative, intervento, recupero e rischi. Prima visita gratuita."
+title: "Labioplastica a Roma e Aprilia"
+description: "Labioplastica riduttiva delle piccole labbra: variabilità anatomica, visita, alternative, intervento, recupero e rischi. Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/chirurgia-genitali-esterni-femminili-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/chirurgia-genitali-esterni-femminili-roma-aprilia/"
 ---

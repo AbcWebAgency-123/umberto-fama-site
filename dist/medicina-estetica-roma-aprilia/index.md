@@ -1,6 +1,6 @@
 ---
 title: "Medicina estetica a Roma e Aprilia"
-description: "Il dottor Umberto Fama è specializzato in medicina estetica e riceve nei suoi studi di Roma e Aprilia: lo contatti per un appuntamento."
+description: "Medicina estetica per viso e corpo: tossina botulinica, filler, labbra, biostimolazione, cellulite, adiposità localizzate e iperidrosi. Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/medicina-estetica-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/medicina-estetica-roma-aprilia/"
 ---

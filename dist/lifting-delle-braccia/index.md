@@ -1,6 +1,6 @@
 ---
 title: "Brachioplastica a Roma e Aprilia"
-description: "Brachioplastica o lifting delle braccia: indicazioni dopo un dimagrimento o in caso di rilassamento cutaneo, cicatrici, decorso e rischi. Visita a Roma e Aprilia."
+description: "Brachioplastica o lifting delle braccia: indicazioni dopo un dimagrimento o per rilassamento cutaneo, cicatrici, decorso e rischi. Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/lifting-delle-braccia/"
 canonical: "https://www.dottorfamaumberto.it/lifting-delle-braccia/"
 ---

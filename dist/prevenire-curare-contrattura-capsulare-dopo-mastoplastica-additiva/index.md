@@ -1,6 +1,6 @@
 ---
-title: "Contrattura capsulare: prevenzione e cura"
-description: "La contrattura capsulare dopo mastoplastica additiva: come si manifesta, classificazione di Baker, fattori di rischio, esami, prevenzione e trattamento chirurgico."
+title: "Contrattura capsulare: cause e cura"
+description: "Contrattura capsulare dopo mastoplastica additiva: come si manifesta, classificazione di Baker, fattori di rischio, esami, prevenzione e trattamento."
 url: "https://www.dottorfamaumberto.it/prevenire-curare-contrattura-capsulare-dopo-mastoplastica-additiva/"
 canonical: "https://www.dottorfamaumberto.it/prevenire-curare-contrattura-capsulare-dopo-mastoplastica-additiva/"
 ---

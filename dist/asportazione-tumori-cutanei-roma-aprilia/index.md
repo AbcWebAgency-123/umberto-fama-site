@@ -1,5 +1,5 @@
 ---
-title: "Asportazione tumori cutanei a Roma e Aprilia"
+title: "Asportazione tumori cutanei Roma Aprilia"
 description: "Carcinoma basocellulare, squamocellulare e melanoma: diagnosi, asportazione chirurgica con controllo dei margini e ricostruzione. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/asportazione-tumori-cutanei-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/asportazione-tumori-cutanei-roma-aprilia/"

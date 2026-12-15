@@ -1,6 +1,6 @@
 ---
-title: "Dismorfofobia: riconoscerla e affrontarla"
-description: "La dismorfofobia è un disturbo in cui un difetto fisico lieve o inesistente diventa un’ossessione: come si riconosce, cause, cure e ruolo del chirurgo plastico."
+title: "Dismorfofobia: come riconoscerla"
+description: "La dismorfofobia, quando un difetto lieve o inesistente diventa un’ossessione: come si riconosce, cause, cure e ruolo del chirurgo plastico."
 url: "https://www.dottorfamaumberto.it/dismorfofobia-corpo-ossessione/"
 canonical: "https://www.dottorfamaumberto.it/dismorfofobia-corpo-ossessione/"
 ---

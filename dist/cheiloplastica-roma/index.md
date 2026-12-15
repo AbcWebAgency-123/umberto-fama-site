@@ -1,6 +1,6 @@
 ---
 title: "Cheiloplastica a Roma e Aprilia"
-description: "La cheiloplastica è un intervento di chirurgia estetica che migliora l’aspetto delle labbra, correggendo eventuali difetti di forma, dimensione o simmetria."
+description: "Cheiloplastica, la chirurgia del labbro: quando valutarla, valutazione funzionale, tecnica, cicatrici, decorso e rischi. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/cheiloplastica-roma/"
 canonical: "https://www.dottorfamaumberto.it/cheiloplastica-roma/"
 ---

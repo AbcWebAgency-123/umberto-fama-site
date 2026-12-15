@@ -1,6 +1,6 @@
 ---
 title: "Trattamenti laser a Roma e Aprilia"
-description: "Il dottor Umberto Fama è specializzato in trattamenti laser estetici e riceve nei suoi studi di Roma e Aprilia: lo contatti per un appuntamento."
+description: "Trattamenti laser per macchie, capillari, cicatrici, rughe, smagliature, tatuaggi ed epilazione: indicazioni e limiti. Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/trattamenti-laser-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/trattamenti-laser-roma-aprilia/"
 ---

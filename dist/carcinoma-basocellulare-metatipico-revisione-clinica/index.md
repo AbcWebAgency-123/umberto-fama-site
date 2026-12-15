@@ -1,6 +1,6 @@
 ---
-title: "Carcinoma basocellulare metatipico: revisione clinica"
-description: "Sintesi della revisione clinica sul carcinoma basocellulare metatipico pubblicata nel 2008 sul Journal of Experimental & Clinical Cancer Research, tra i cui autori figura il Dott. Umberto Fama."
+title: "Carcinoma basocellulare metatipico"
+description: "Sintesi della revisione clinica sul carcinoma basocellulare metatipico pubblicata nel 2008, tra i cui autori figura il Dott. Umberto Fama."
 url: "https://www.dottorfamaumberto.it/carcinoma-basocellulare-metatipico-revisione-clinica/"
 canonical: "https://www.dottorfamaumberto.it/carcinoma-basocellulare-metatipico-revisione-clinica/"
 ---

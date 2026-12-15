@@ -1,5 +1,5 @@
 ---
-title: "Chirurgo plastico Roma Centocelle / Prenestina"
+title: "Chirurgo plastico Roma Centocelle"
 description: "Prima visita con il Dott. Umberto Fama in Via Giacomo Bresadola 26, Roma est: chirurgia plastica, medicina estetica, chirurgia dermatologica, laser e PRP."
 url: "https://www.dottorfamaumberto.it/sedi/centocelle/"
 canonical: "https://www.dottorfamaumberto.it/sedi/centocelle/"

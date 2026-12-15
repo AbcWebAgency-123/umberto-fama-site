@@ -1,6 +1,6 @@
 ---
 title: "Iperidrosi e tossina botulinica"
-description: "L’iperidrosi primaria e secondaria: cause, opzioni di trattamento e infiltrazioni di tossina botulinica per la sudorazione eccessiva, con durata, effetti indesiderati e limiti."
+description: "Iperidrosi primaria e secondaria: cause, opzioni di trattamento e tossina botulinica per la sudorazione eccessiva, con durata, effetti indesiderati e limiti."
 url: "https://www.dottorfamaumberto.it/trattamento-iperidrosi-roma-cura-tossina-botulinica/"
 canonical: "https://www.dottorfamaumberto.it/trattamento-iperidrosi-roma-cura-tossina-botulinica/"
 ---

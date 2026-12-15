@@ -1,5 +1,5 @@
 ---
-title: "Neoformazioni benigne e laser chirurgici"
+title: "Neoformazioni benigne e laser"
 description: "Fibromi, cheratosi e altre neoformazioni cutanee benigne: quando è indicata la rimozione con i laser chirurgici CO₂ ed Erbium, vantaggi e limiti."
 url: "https://www.dottorfamaumberto.it/come-eliminare-imperfezioni-pelle-laser-chirurgici/"
 canonical: "https://www.dottorfamaumberto.it/come-eliminare-imperfezioni-pelle-laser-chirurgici/"

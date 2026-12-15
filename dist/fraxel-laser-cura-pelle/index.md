@@ -1,6 +1,6 @@
 ---
-title: "Fraxel: il laser frazionato non ablativo"
-description: "Dalla storia dei laser in dermatologia alla fototermolisi frazionata: come agisce il laser Fraxel, per quali problemi della pelle è indicato e quali sono i limiti."
+title: "Fraxel: laser frazionato non ablativo"
+description: "La fototermolisi frazionata: come agisce il laser Fraxel, per quali problemi della pelle è indicato e quali sono i suoi limiti."
 url: "https://www.dottorfamaumberto.it/fraxel-laser-cura-pelle/"
 canonical: "https://www.dottorfamaumberto.it/fraxel-laser-cura-pelle/"
 ---

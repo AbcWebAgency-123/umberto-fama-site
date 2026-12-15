@@ -1,6 +1,6 @@
 ---
-title: "Laser resurfacing della palpebra inferiore"
-description: "Il laser resurfacing della palpebra inferiore per rughe sottili e qualità della pelle: come funziona, per chi è indicato, limiti, rischi e differenze con la blefaroplastica."
+title: "Laser resurfacing palpebra inferiore"
+description: "Laser resurfacing della palpebra inferiore per rughe sottili e qualità della pelle: come agisce, indicazioni, limiti e differenze con la blefaroplastica."
 url: "https://www.dottorfamaumberto.it/ringiovanire-sguardo-senza-bisturi-il-laser-resurfacing-palpebra-inferiore/"
 canonical: "https://www.dottorfamaumberto.it/ringiovanire-sguardo-senza-bisturi-il-laser-resurfacing-palpebra-inferiore/"
 ---

@@ -88,7 +88,7 @@
     var doppie=labs.some(function(l,i){ return labs.indexOf(l)!==i });
     if(doppie) vids.forEach(function(v,i){
       var b=$(".video-play",v), sr=$(".video-ext .sr-only",v), n=(i+1)+" di "+vids.length, t=v.getAttribute("data-titolo")||"";
-      if(b) b.setAttribute("aria-label",b.getAttribute("aria-label").replace(/^Riproduci il video( \d+)?/,"Riproduci il video "+n));
+      if(b) b.setAttribute("aria-label",b.getAttribute("aria-label").replace(/^Riproduc[ai] il video( \d+)?/,"Riproduca il video "+n));
       if(sr) sr.textContent=": "+t+" (video "+n+") (si apre in una nuova scheda)";
     });
   }

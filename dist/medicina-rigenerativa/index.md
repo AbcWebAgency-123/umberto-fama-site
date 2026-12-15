@@ -1,5 +1,5 @@
 ---
-title: "Medicina rigenerativa e PRP a Roma e Aprilia"
+title: "Medicina rigenerativa e PRP Roma Aprilia"
 description: "PRP e medicina rigenerativa in estetica: indicazioni con evidenze, preparazione, svolgimento e limiti del trattamento. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/medicina-rigenerativa/"
 canonical: "https://www.dottorfamaumberto.it/medicina-rigenerativa/"

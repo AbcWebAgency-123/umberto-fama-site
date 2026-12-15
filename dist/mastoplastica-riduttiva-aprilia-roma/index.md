@@ -1,6 +1,6 @@
 ---
 title: "Mastoplastica riduttiva Roma e Aprilia"
-description: "L’intervento di mastoplastica riduttiva si esegue per ridurre le dimensioni e correggere la forma di mammelle eccessivamente sviluppate e cadenti"
+description: "Mastoplastica riduttiva: quando valutarla, in cosa consiste, cicatrici e sensibilità, preparazione, decorso e rischi. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/mastoplastica-riduttiva-aprilia-roma/"
 canonical: "https://www.dottorfamaumberto.it/mastoplastica-riduttiva-aprilia-roma/"
 ---

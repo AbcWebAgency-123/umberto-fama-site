@@ -1,5 +1,5 @@
 ---
-title: "Blog"
+title: "Blog: chirurgia e medicina estetica"
 description: "Gli articoli del Dott. Umberto Fama su chirurgia estetica, medicina estetica, laser, chirurgia dermatologica e medicina rigenerativa."
 url: "https://www.dottorfamaumberto.it/blog/"
 canonical: "https://www.dottorfamaumberto.it/blog/"

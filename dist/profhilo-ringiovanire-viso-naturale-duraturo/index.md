@@ -1,5 +1,5 @@
 ---
-title: "Profhilo® e bioristrutturazione del viso"
+title: "Profhilo® e bioristrutturazione"
 description: "Profhilo® e bioristrutturazione cutanea con acido ialuronico: come agisce, tecnica BAP, per chi può essere indicato, durata, effetti indesiderati e limiti."
 url: "https://www.dottorfamaumberto.it/profhilo-ringiovanire-viso-naturale-duraturo/"
 canonical: "https://www.dottorfamaumberto.it/profhilo-ringiovanire-viso-naturale-duraturo/"

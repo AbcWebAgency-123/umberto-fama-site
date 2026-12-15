@@ -1,6 +1,6 @@
 ---
-title: "Le cicatrici patologiche e il loro trattamento"
-description: "Cicatrici cheloidee, ipertrofiche, atrofiche e retraenti: come si formano, quali disturbi possono dare e quali trattamenti medici, laser e chirurgici esistono."
+title: "Cicatrici patologiche e trattamento"
+description: "Cicatrici cheloidee, ipertrofiche, atrofiche e retraenti: come si formano, quali disturbi danno e quali trattamenti medici, laser e chirurgici esistono."
 url: "https://www.dottorfamaumberto.it/come-curare-cicatrici-patologiche/"
 canonical: "https://www.dottorfamaumberto.it/come-curare-cicatrici-patologiche/"
 ---

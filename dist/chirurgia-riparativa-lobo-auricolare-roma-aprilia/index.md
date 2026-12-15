@@ -1,5 +1,5 @@
 ---
-title: "Chirurgia riparativa del lobo auricolare a Roma e Aprilia"
+title: "Riparazione lobo orecchio Roma Aprilia"
 description: "Riparazione del lobo dell’orecchio a Roma e Aprilia: schisi del lobo, foro dell’orecchino allargato, esiti di lacerazioni, nuovo foro. Prima visita gratuita."
 url: "https://www.dottorfamaumberto.it/chirurgia-riparativa-lobo-auricolare-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/chirurgia-riparativa-lobo-auricolare-roma-aprilia/"

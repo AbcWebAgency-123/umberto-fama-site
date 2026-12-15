@@ -1,6 +1,6 @@
 ---
-title: "Trattamento dell’iperidrosi a Roma e Aprilia"
-description: "Iperidrosi: valutazione della sudorazione eccessiva e opzioni di trattamento, tra cui la tossina botulinica, durata ed effetti indesiderati. Visita a Roma e Aprilia."
+title: "Cura dell’iperidrosi a Roma e Aprilia"
+description: "Iperidrosi: valutazione della sudorazione eccessiva e opzioni di trattamento, tra cui la tossina botulinica, durata ed effetti indesiderati. Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/trattamento-iperidrosi-roma-sudorazione-eccessiva/"
 canonical: "https://www.dottorfamaumberto.it/trattamento-iperidrosi-roma-sudorazione-eccessiva/"
 ---

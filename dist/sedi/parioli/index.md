@@ -1,6 +1,6 @@
 ---
-title: "Chirurgo plastico Roma Flaminio / Parioli"
-description: "Prima visita con il Dott. Umberto Fama all’ambulatorio Skin Laser, Piazzale delle Belle Arti 2, Roma: chirurgia plastica, medicina estetica, chirurgia dermatologica, laser e PRP."
+title: "Chirurgo plastico Roma Flaminio Parioli"
+description: "Prima visita con il Dott. Umberto Fama all’ambulatorio Skin Laser, Piazzale delle Belle Arti 2, Roma: chirurgia plastica, medicina estetica, laser e PRP."
 url: "https://www.dottorfamaumberto.it/sedi/parioli/"
 canonical: "https://www.dottorfamaumberto.it/sedi/parioli/"
 ---

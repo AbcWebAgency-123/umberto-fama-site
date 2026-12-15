@@ -1,6 +1,6 @@
 ---
 title: "Melanoma: come riconoscerlo in tempo"
-description: "Come riconoscere un neo sospetto con la regola ABCDE, quando rivolgersi al medico e come si tratta chirurgicamente il melanoma: margini, linfonodo sentinella e terapie."
+description: "Come riconoscere un neo sospetto con la regola ABCDE, quando rivolgersi al medico e come si tratta il melanoma: margini, linfonodo sentinella."
 url: "https://www.dottorfamaumberto.it/melanoma-riconoscerlo-curarlo-in-tempo/"
 canonical: "https://www.dottorfamaumberto.it/melanoma-riconoscerlo-curarlo-in-tempo/"
 ---

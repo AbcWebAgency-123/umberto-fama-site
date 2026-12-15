@@ -7,6 +7,7 @@ S = [  # (vecchio, nuovo) in ordine: le frasi più lunghe prima
  ("Prenota una visita gratuita", "Prenoti una visita gratuita"),
  ("Prenota una visita", "Prenoti una visita"),
  ("Prenota su MioDottore", "Prenoti su MioDottore"),
+ ("aria-label=\"Riproduci il video", "aria-label=\"Riproduca il video"),
  ("Prenota online su MioDottore", "Prenoti online su MioDottore"),
  ("Contattaci su WhatsApp", "Ci scriva su WhatsApp"),
  ("Scrivimi su WhatsApp", "Mi scriva su WhatsApp"),

@@ -1,5 +1,5 @@
 ---
-title: "PRP per la calvizie: indicazioni e requisiti"
+title: "PRP per la calvizie: requisiti"
 description: "Il PRP nella calvizie androgenetica: come funziona, come si svolge la seduta, risultati attesi e quali requisiti deve avere la struttura che lo esegue."
 url: "https://www.dottorfamaumberto.it/come-scegliere-centro-giusto-trattamento-prp-calvizie/"
 canonical: "https://www.dottorfamaumberto.it/come-scegliere-centro-giusto-trattamento-prp-calvizie/"

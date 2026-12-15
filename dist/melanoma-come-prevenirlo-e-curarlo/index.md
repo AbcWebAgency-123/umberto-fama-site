@@ -1,6 +1,6 @@
 ---
 title: "Melanoma: prevenzione e cura"
-description: "I fattori di rischio del melanoma, le regole di protezione dal sole, i controlli della pelle e le principali opzioni di cura: chirurgia, immunoterapia e terapie mirate."
+description: "Fattori di rischio del melanoma, protezione dal sole, controlli della pelle e principali opzioni di cura: chirurgia, immunoterapia e terapie mirate."
 url: "https://www.dottorfamaumberto.it/melanoma-come-prevenirlo-e-curarlo/"
 canonical: "https://www.dottorfamaumberto.it/melanoma-come-prevenirlo-e-curarlo/"
 ---

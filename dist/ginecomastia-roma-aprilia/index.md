@@ -1,6 +1,6 @@
 ---
 title: "Ginecomastia a Roma e Aprilia"
-description: "L’intervento per la ginecomastia viene eseguito per correggere le deformità o gli inestetismi delle regioni mammarie dell'uomo."
+description: "Ginecomastia: distinguerla dall’adiposità, inquadramento, trattamenti possibili, cicatrici, recupero e quando non operare. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/ginecomastia-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/ginecomastia-roma-aprilia/"
 ---

@@ -1,6 +1,6 @@
 ---
-title: "Chirurgia dermatologica ricostruttiva Roma e Aprilia"
-description: "Una lesione cutanea deve essere valutata clinicamente prima di decidere se e come rimuoverla. Quando indicato, il percorso comprende esame istologico, definizione dei margini, scelta della tecnica e controlli successivi."
+title: "Chirurgia dermatologica a Roma e Aprilia"
+description: "Nei, cisti, tumori cutanei e melanoma: valutazione clinica, asportazione con esame istologico, controllo dei margini e ricostruzione. Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/chirurgia-dermatologica-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/chirurgia-dermatologica-roma-aprilia/"
 ---

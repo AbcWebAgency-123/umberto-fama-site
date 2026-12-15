@@ -1,6 +1,6 @@
 ---
-title: "Liposcultura non chirurgica a Roma e Aprilia"
-description: "Adiposità localizzate e intralipoterapia: per chi può essere indicata, numero di sedute, effetti indesiderati e limiti rispetto alla liposuzione. Roma e Aprilia."
+title: "Liposcultura non chirurgica Roma Aprilia"
+description: "Adiposità localizzate e intralipoterapia: per chi è indicata, numero di sedute, effetti indesiderati e limiti rispetto alla liposuzione. Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/liposcultura-non-chirurgica-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/liposcultura-non-chirurgica-roma-aprilia/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "PRP per crono e fotoaging Roma Aprilia"
-description: "Il PRP (plasma ricco di piastrine) per la prevenzione e il trattamento del crono e fotoaging: come funziona, durata della seduta e ripresa immediata. Dott. Umberto Fama."
+description: "PRP, plasma ricco di piastrine, per prevenire e trattare il crono e fotoaging: come funziona, durata della seduta e ripresa. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/prp-per-la-prevenzione-e-il-trattamento-del-crono-e-fotoaging/"
 canonical: "https://www.dottorfamaumberto.it/prp-per-la-prevenzione-e-il-trattamento-del-crono-e-fotoaging/"
 ---

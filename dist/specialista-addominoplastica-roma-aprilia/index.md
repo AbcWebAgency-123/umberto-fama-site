@@ -1,6 +1,6 @@
 ---
 title: "Addominoplastica a Roma e Aprilia"
-description: "L’intervento di addominoplastica consiste nell’asportazione dell’eccesso di pelle e conferisce all’addome un aspetto più gradevole e naturale"
+description: "Addominoplastica: quando è indicata, diastasi dei retti, pianificazione, decorso, risultati, limiti e possibili complicanze. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/specialista-addominoplastica-roma-aprilia/"
 canonical: "https://www.dottorfamaumberto.it/specialista-addominoplastica-roma-aprilia/"
 ---

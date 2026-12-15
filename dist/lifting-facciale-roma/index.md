@@ -1,6 +1,6 @@
 ---
 title: "Lifting facciale a Roma e Aprilia"
-description: "L’intervento di lifting facciale si svolge in anestesia generale o locale con sedazione, a seconda dei casi e delle preferenze del paziente."
+description: "Lifting facciale: quali problemi affronta, scelta della tecnica, alternative non chirurgiche, recupero, risultato e rischi. Visita a Roma e Aprilia."
 url: "https://www.dottorfamaumberto.it/lifting-facciale-roma/"
 canonical: "https://www.dottorfamaumberto.it/lifting-facciale-roma/"
 ---

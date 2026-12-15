@@ -1,6 +1,6 @@
 ---
-title: "Medicina rigenerativa: PRP e cellule staminali"
-description: "PRP, innesto di tessuto adiposo e cellule staminali in medicina estetica: che cosa sono, applicazioni con evidenze, limiti, norme di riferimento e ruolo del medico."
+title: "PRP e cellule staminali in estetica"
+description: "PRP, innesto di tessuto adiposo e cellule staminali in medicina estetica: che cosa sono, applicazioni con evidenze, limiti e ruolo del medico."
 url: "https://www.dottorfamaumberto.it/medicina-rigenerativa-prp-cellule-staminali-ringiovanire-corpo/"
 canonical: "https://www.dottorfamaumberto.it/medicina-rigenerativa-prp-cellule-staminali-ringiovanire-corpo/"
 ---

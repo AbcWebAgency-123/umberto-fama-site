@@ -1,6 +1,6 @@
 ---
 title: "Chirurgo plastico Roma EUR"
-description: "Prima visita con il Dott. Umberto Fama presso FisioEuropa, Viale dell'Umanesimo 308, Roma EUR: chirurgia plastica, medicina estetica, chirurgia dermatologica, laser e PRP."
+description: "Prima visita con il Dott. Umberto Fama presso FisioEuropa, Viale dell’Umanesimo 308, Roma EUR: chirurgia plastica, medicina estetica, laser e PRP."
 url: "https://www.dottorfamaumberto.it/sedi/eur/"
 canonical: "https://www.dottorfamaumberto.it/sedi/eur/"
 ---
