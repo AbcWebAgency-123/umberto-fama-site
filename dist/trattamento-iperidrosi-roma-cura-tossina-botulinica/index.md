@@ -51,7 +51,15 @@ Il trattamento non è indicato in gravidanza e allattamento, in presenza di alcu
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, valuta i pazienti con iperidrosi ed esegue il trattamento con tossina botulinica nelle sedi di Roma e Aprilia.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Heckmann M, Ceballos-Baumann AO, Plewig G. Botulinum toxin A for axillary hyperhidrosis (excessive sweating). *New England Journal of Medicine*, 2001. [PubMed](https://pubmed.ncbi.nlm.nih.gov/11172190/)
+- Naumann M, Lowe NJ. Botulinum toxin type A in treatment of bilateral primary axillary hyperhidrosis: randomised, parallel group, double blind, placebo controlled trial. *BMJ*, 2001. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC55572/)
+- Lowe NJ, et al. Efficacy and safety of botulinum toxin type A in the treatment of primary axillary hyperhidrosis: a 52-week multicenter double-blind study. *Journal of the American Academy of Dermatology*, 2007. [PubMed](https://pubmed.ncbi.nlm.nih.gov/17306417/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

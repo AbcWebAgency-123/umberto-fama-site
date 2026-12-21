@@ -1,6 +1,6 @@
 titolo: Medicina rigenerativa in estetica: PRP, tessuto adiposo e cellule staminali
-breve: Medicina rigenerativa: PRP e cellule staminali
-meta: PRP, innesto di tessuto adiposo e cellule staminali in medicina estetica: che cosa sono, applicazioni con evidenze, limiti, norme di riferimento e ruolo del medico.
+breve: PRP e cellule staminali in estetica
+meta: PRP, innesto di tessuto adiposo e cellule staminali in medicina estetica: che cosa sono, applicazioni con evidenze, limiti e ruolo del medico.
 estratto: La medicina rigenerativa utilizza componenti biologiche del paziente, come il plasma ricco di piastrine e il tessuto adiposo. Che cosa sono, quali applicazioni hanno evidenze in estetica, quali limiti e norme.
 ---
 La medicina rigenerativa è la branca della medicina che studia come riparare o sostituire tessuti danneggiati da malattie, traumi o invecchiamento, sfruttando le capacità di riparazione dell’organismo. In medicina estetica le applicazioni più diffuse sono il [plasma ricco di piastrine (PRP)](/medicina-rigenerativa/) e l’innesto di tessuto adiposo autologo. Di seguito sono riassunti che cosa sono, per quali indicazioni vengono utilizzati e quali sono i limiti e le regole che ne disciplinano l’impiego.
@@ -40,3 +40,12 @@ Per ogni trattamento sono necessari un’informazione completa sui benefici atte
 Le procedure di medicina rigenerativa richiedono una valutazione clinica accurata, l’indicazione appropriata, l’uso di dispositivi e protocolli conformi alle norme e un controllo nel tempo dei risultati e di eventuali effetti indesiderati. Non sostituiscono le terapie mediche o chirurgiche quando queste sono indicate.
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, utilizza il PRP e il lipofilling nelle sedi di Roma e Aprilia, dopo una valutazione del singolo caso.
+
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Procedure, applications, and outcomes of autologous fat grafting. *Annals of Medicine and Surgery*, 2017. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC5491488/)
+- Adipose-Derived Stem Cell, Stromal Vascular Fraction, and Regenerative Cell Enrichment in Fat Grafting: A Systematic Review of Safety and Functional Outcomes. *Cureus*, 2025. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC12812246/)
+- Role of mesenchymal cells in enhancing cosmetic outcomes for autologous augmented fat transfers for facial rejuvenation and reconstructive surgery. *Frontiers in Medicine*, 2024. [DOI 10.3389/fmed.2024.1466939](https://doi.org/10.3389/fmed.2024.1466939)
+- Li M, et al. Effectiveness of Platelet-Rich Plasma in the Treatment of Androgenic Alopecia: A Meta-Analysis. *Aesthetic Plastic Surgery*, 2023. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC10980625/)

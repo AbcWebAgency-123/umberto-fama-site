@@ -55,7 +55,15 @@ Il Dott. Umberto Fama è specialista in Chirurgia Plastica, Ricostruttiva ed Est
 
 La prevenzione e la diagnosi precoce restano gli strumenti più efficaci: proteggere la pelle dal sole, controllare periodicamente i nei e rivolgersi al medico in caso di dubbi o cambiamenti.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 14 febbraio 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Abbasi NR, et al. Early diagnosis of cutaneous melanoma: revisiting the ABCD criteria. *JAMA*, 2004. [PubMed](https://pubmed.ncbi.nlm.nih.gov/15585738/)
+- Early detection of melanoma: reviewing the ABCDEs. *Journal of the American Academy of Dermatology*, 2015. [PubMed](https://pubmed.ncbi.nlm.nih.gov/25698455/)
+- Garbe C, et al. European consensus-based interdisciplinary guideline for melanoma. Part 2: Treatment – Update 2024. *European Journal of Cancer*, 2025. [DOI 10.1016/j.ejca.2024.115153](https://doi.org/10.1016/j.ejca.2024.115153)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 14 febbraio 2024 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

@@ -1,6 +1,6 @@
 titolo: Cicatrici patologiche: tipi, cause e possibili trattamenti
-breve: Le cicatrici patologiche e il loro trattamento
-meta: Cicatrici cheloidee, ipertrofiche, atrofiche e retraenti: come si formano, quali disturbi possono dare e quali trattamenti medici, laser e chirurgici esistono.
+breve: Cicatrici patologiche e trattamento
+meta: Cicatrici cheloidee, ipertrofiche, atrofiche e retraenti: come si formano, quali disturbi danno e quali trattamenti medici, laser e chirurgici esistono.
 estratto: Cheloidi, cicatrici ipertrofiche, atrofiche e retraenti hanno cause e caratteristiche diverse. Come si riconoscono e quali trattamenti medici, strumentali e chirurgici possono essere indicati.
 ---
 Le cicatrici sono il risultato del processo con cui la pelle ripara una lesione, causata ad esempio da un trauma, un’ustione, un intervento chirurgico o un piercing. In genere il tessuto connettivo sostituisce quello danneggiato e ripristina la continuità della pelle. A volte però il processo di cicatrizzazione è alterato e si formano cicatrici patologiche, che differiscono dalla pelle normale per aspetto, consistenza o funzione.
@@ -24,3 +24,12 @@ Le cicatrici patologiche possono rappresentare un problema estetico, ma anche fu
 Spesso si ottiene il risultato migliore combinando più trattamenti. Una cicatrice non può essere cancellata: l’obiettivo è renderla meno evidente e migliorarne i sintomi e la funzione.
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, si occupa della valutazione e del trattamento delle cicatrici patologiche nelle sedi di Roma e Aprilia.
+
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Gold MH, et al. Updated international clinical recommendations on scar management: Part 1 – Evaluating the evidence. *Dermatologic Surgery*, 2014.
+- Gold MH, et al. Updated international clinical recommendations on scar management: Part 2 – Algorithms for scar prevention and treatment. *Dermatologic Surgery*, 2014.
+- Monstrey S, et al. Updated scar management practical guidelines: non-invasive and invasive measures. *Journal of Plastic, Reconstructive & Aesthetic Surgery*, 2014. [PubMed](https://pubmed.ncbi.nlm.nih.gov/24888226/)
+- Management of scars: updated practical guidelines and use of silicones. *European Journal of Dermatology*, 2014. [PubMed](https://pubmed.ncbi.nlm.nih.gov/25141160/)

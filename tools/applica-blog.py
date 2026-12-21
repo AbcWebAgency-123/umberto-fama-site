@@ -46,7 +46,13 @@ def parse(path):
 def inline_html(t):
     t = html.escape(t, quote=False)
     t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
-    t = re.sub(r"\[(.+?)\]\((.+?)\)", r'<a href="\2">\1</a>', t)
+    t = re.sub(r"(?<![*\w])\*([^*\n]+?)\*(?![*\w])", r"<em>\1</em>", t)   # *Rivista* -> corsivo
+    def link(m):
+        testo, url = m.group(1), m.group(2)
+        if url.startswith("http"):   # link esterno: nuova scheda, avviso per i lettori di schermo
+            return f'<a href="{url}" target="_blank" rel="noopener">{testo}<span class="sr-only"> (si apre in una nuova scheda)</span></a>'
+        return f'<a href="{url}">{testo}</a>'
+    t = re.sub(r"\[(.+?)\]\((.+?)\)", link, t)
     return t
 
 def corpo_html(corpo):

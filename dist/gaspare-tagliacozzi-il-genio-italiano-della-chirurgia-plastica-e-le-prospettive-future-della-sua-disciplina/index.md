@@ -43,7 +43,15 @@ L’imaging tridimensionale, con scanner e software di simulazione, consente di 
 
 Le nuove tecnologie possono contribuire alla qualità e alla sicurezza degli interventi, ma non sostituiscono i principi che hanno guidato i pionieri della disciplina: la conoscenza dell’anatomia, il rispetto della persona e l’attenzione alla funzione, oltre che all’aspetto.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 22 maggio 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Tagliacozzi G. *De Curtorum Chirurgia per Insitionem*. Venezia, Gaspare Bindoni il Giovane, 1597.
+- Gaspare Tagliacozzi, pioneer of plastic surgery and the spread of his technique throughout Europe in «De Curtorum Chirurgia per Insitionem». *European Review for Medical and Pharmacological Sciences*, 2014. [PubMed](https://pubmed.ncbi.nlm.nih.gov/24610608/)
+- Zimbler MS. Gaspare Tagliacozzi (1545–1599): renaissance surgeon. *Archives of Facial Plastic Surgery*, 2001. [PubMed](https://pubmed.ncbi.nlm.nih.gov/11710869/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 22 maggio 2024 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

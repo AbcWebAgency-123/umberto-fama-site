@@ -54,7 +54,15 @@ Il melanoma richiede la collaborazione di diversi specialisti, tra cui dermatolo
 
 Per orientarsi è utile rivolgersi al proprio medico di famiglia o al dermatologo e, nei casi che lo richiedono, ai centri di riferimento per la diagnosi e la cura dei tumori cutanei.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 27 marzo 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Garbe C, et al. European consensus-based interdisciplinary guideline for melanoma. Part 1: Diagnostics – Update 2024. *European Journal of Cancer*, 2025. [DOI 10.1016/j.ejca.2024.115152](https://doi.org/10.1016/j.ejca.2024.115152)
+- Garbe C, et al. European consensus-based interdisciplinary guideline for melanoma. Part 2: Treatment – Update 2024. *European Journal of Cancer*, 2025. [DOI 10.1016/j.ejca.2024.115153](https://doi.org/10.1016/j.ejca.2024.115153)
+- Green AC, Williams GM, Logan V, Strutton GM. Reduced melanoma after regular sunscreen use: randomized trial follow-up. *Journal of Clinical Oncology*, 2011. [PubMed](https://pubmed.ncbi.nlm.nih.gov/21135266/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 27 marzo 2024 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

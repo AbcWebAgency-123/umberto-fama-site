@@ -45,7 +45,15 @@ Il trattamento non è indicato, o richiede una valutazione specifica, in caso di
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, esegue il trattamento con PRP nelle sedi di Roma e Aprilia, dopo una valutazione della forma di alopecia e delle possibili alternative.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Platelet-Rich Plasma for Androgenetic Alopecia: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. *Journal of Cutaneous Medicine and Surgery*, 2023. [PubMed](https://pubmed.ncbi.nlm.nih.gov/37533146/)
+- Li M, et al. Effectiveness of Platelet-Rich Plasma in the Treatment of Androgenic Alopecia: A Meta-Analysis. *Aesthetic Plastic Surgery*, 2023. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC10980625/)
+- Kieling L, et al. Is autologous platelet-rich plasma capable of increasing hair density in patients with androgenic alopecia? A systematic review and meta-analysis of randomized clinical trials. 2024. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC11551241/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

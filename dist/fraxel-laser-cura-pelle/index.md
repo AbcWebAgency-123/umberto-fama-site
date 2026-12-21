@@ -57,7 +57,14 @@ La scelta del laser e dei parametri richiede la conoscenza della fisica dei lase
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, utilizza il laser frazionato nelle sedi di Roma e Aprilia, dopo una valutazione del singolo caso.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 24 luglio 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Manstein D, Herron GS, Sink RK, Tanner H, Anderson RR. Fractional photothermolysis: a new concept for cutaneous remodeling using microscopic patterns of thermal injury. *Lasers in Surgery and Medicine*, 2004. [PubMed](https://pubmed.ncbi.nlm.nih.gov/15216537/)
+- Fractional photothermolysis: current and future applications. *Lasers in Surgery and Medicine*, 2006. [PubMed](https://pubmed.ncbi.nlm.nih.gov/16532440/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 24 luglio 2024 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

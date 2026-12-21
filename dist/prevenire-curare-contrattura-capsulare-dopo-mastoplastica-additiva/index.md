@@ -73,7 +73,15 @@ Nei gradi III e IV, o quando la contrattura causa dolore o una deformità signif
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, esegue interventi di mastoplastica additiva e di revisione protesica e valuta le pazienti con contrattura capsulare nelle sedi di Roma e Aprilia.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 4 settembre 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Capsular Contracture After Breast Augmentation: A Systematic Review and Meta-Analysis. *Aesthetic Surgery Journal Open Forum*, 2025. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC11842228/)
+- Headon H, Kasem A, Mokbel K. Capsular Contracture after Breast Augmentation: An Update for Clinical Practice. *Archives of Plastic Surgery*, 2015. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC4579163/)
+- Overview of Risk Factors and Prevention of Capsular Contracture Following Implant-Based Breast Reconstruction and Cosmetic Surgery: A Systematic Review. 2020. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC7549852/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 4 settembre 2024 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

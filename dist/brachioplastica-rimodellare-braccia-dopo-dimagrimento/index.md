@@ -65,7 +65,15 @@ La brachioplastica richiede una conoscenza approfondita dell’anatomia del brac
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, si occupa di chirurgia plastica dopo grandi dimagrimenti, compresa la brachioplastica, e segue il paziente dalla prima visita fino alla conclusione del decorso post-operatorio.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 11 dicembre 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Complications associated with brachioplasty: a literature review. *Acta Biomedica*, 2017. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC6166161/)
+- Knoetgen J, Moran SL. Long-term outcomes and complications associated with brachioplasty. *Plastic and Reconstructive Surgery*, 2006. [PubMed](https://pubmed.ncbi.nlm.nih.gov/16772920/)
+- Brachioplasty. *StatPearls*, NCBI Bookshelf. [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK585115/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 11 dicembre 2024 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

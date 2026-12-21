@@ -43,7 +43,16 @@ In alcuni casi possono essere associate ad altri trattamenti, come l’[intralip
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, valuta la cellulite e le adiposità localizzate nelle sedi di Roma e Aprilia e propone, quando indicato, il trattamento più appropriato.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 24 aprile 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Knobloch K, Kraemer R. Extracorporeal shock wave therapy (ESWT) for the treatment of cellulite – A current metaanalysis. 2015. [Università di Lubecca](https://research.uni-luebeck.de/en/publications/extracorporeal-shock-wave-therapy-eswt-for-the-treatment-of-cellu/)
+- Placebo controlled, prospectively randomized, double-blinded study for the investigation of the effectiveness and safety of the acoustic wave therapy (AWT) for cellulite treatment. 2013. [PubMed](https://pubmed.ncbi.nlm.nih.gov/23688206/)
+- Wigley CH, Janssen TJ, Mosahebi A. Shock Wave Therapy in Plastic Surgery: A Review of the Current Indications. *Aesthetic Surgery Journal*, 2023. [DOI 10.1093/asj/sjac262](https://doi.org/10.1093/asj/sjac262)
+- Luebberding S, Krueger N, Sadick NS. Cellulite: an evidence-based review. *American Journal of Clinical Dermatology*, 2015. [PubMed](https://pubmed.ncbi.nlm.nih.gov/25940753/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 24 aprile 2024 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

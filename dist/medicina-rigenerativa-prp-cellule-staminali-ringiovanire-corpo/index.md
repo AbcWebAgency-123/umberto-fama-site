@@ -57,7 +57,16 @@ Le procedure di medicina rigenerativa richiedono una valutazione clinica accurat
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, utilizza il PRP e il lipofilling nelle sedi di Roma e Aprilia, dopo una valutazione del singolo caso.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 27 febbraio 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Procedure, applications, and outcomes of autologous fat grafting. *Annals of Medicine and Surgery*, 2017. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC5491488/)
+- Adipose-Derived Stem Cell, Stromal Vascular Fraction, and Regenerative Cell Enrichment in Fat Grafting: A Systematic Review of Safety and Functional Outcomes. *Cureus*, 2025. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC12812246/)
+- Role of mesenchymal cells in enhancing cosmetic outcomes for autologous augmented fat transfers for facial rejuvenation and reconstructive surgery. *Frontiers in Medicine*, 2024. [DOI 10.3389/fmed.2024.1466939](https://doi.org/10.3389/fmed.2024.1466939)
+- Li M, et al. Effectiveness of Platelet-Rich Plasma in the Treatment of Androgenic Alopecia: A Meta-Analysis. *Aesthetic Plastic Surgery*, 2023. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC10980625/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 27 febbraio 2024 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

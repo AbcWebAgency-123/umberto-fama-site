@@ -43,7 +43,15 @@ Il laser non è indicato in presenza di acne in fase attiva, di infezioni cutane
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, valuta le cicatrici da acne nelle sedi di Roma e Aprilia e indica il percorso più appropriato, che può comprendere il laser CO₂ Ultrapulse Lumenis® da solo o associato ad altri trattamenti.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 22 gennaio 2025 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- A systematic review and meta-analysis on the effects of the ultra-pulse CO2 fractional laser in the treatment of depressed acne scars. *Annals of Palliative Medicine*, 2022. [PubMed](https://pubmed.ncbi.nlm.nih.gov/35249351/)
+- Xu Y, Deng Y. Ablative Fractional CO2 Laser for Facial Atrophic Acne Scars. *Facial Plastic Surgery*, 2018. [DOI 10.1055/s-0037-1606096](https://doi.org/10.1055/s-0037-1606096)
+- The efficacy of fractional CO2 laser in acne scar treatment: a meta-analysis. *Dermatologic Therapy*, 2021. [PubMed](https://pubmed.ncbi.nlm.nih.gov/33190373/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 22 gennaio 2025 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

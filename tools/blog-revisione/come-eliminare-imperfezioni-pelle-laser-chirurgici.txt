@@ -1,5 +1,5 @@
 titolo: Neoformazioni cutanee benigne: rimozione mirata con i laser chirurgici
-breve: Neoformazioni benigne e laser chirurgici
+breve: Neoformazioni benigne e laser
 meta: Fibromi, cheratosi e altre neoformazioni cutanee benigne: quando è indicata la rimozione con i laser chirurgici CO₂ ed Erbium, vantaggi e limiti.
 estratto: Fibromi, cheratosi e alcune neoformazioni cutanee benigne possono essere rimosse ambulatorialmente mediante laser chirurgici, dopo un’accurata valutazione diagnostica e in presenza di un’appropriata indicazione clinica.
 ---
@@ -28,3 +28,11 @@ I laser CO₂ ed Erbium ablativo emettono una luce assorbita in modo intenso dal
 ## La valutazione del medico
 
 La scelta tra laser, chirurgia tradizionale o altre metodiche spetta al medico, dopo la visita e, quando serve, la dermatoscopia. Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, utilizza i laser chirurgici CO₂ ed Erbium per il trattamento delle neoformazioni cutanee benigne nelle sedi di Roma e Aprilia.
+
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- The Role of the CO2 Laser and Fractional CO2 Laser in Dermatology. *Laser Therapy*, 2014. [PubMed](https://pubmed.ncbi.nlm.nih.gov/24771971/)
+- Laser thermal therapy of benign skin tumours: review and update. *International Journal of Hyperthermia*, 2011. [Taylor & Francis](https://informahealthcare.com/doi/full/10.3109/02656736.2011.599049)
+- Garbe C, et al. European consensus-based interdisciplinary guideline for melanoma. Part 1: Diagnostics – Update 2024. *European Journal of Cancer*, 2025. [DOI 10.1016/j.ejca.2024.115152](https://doi.org/10.1016/j.ejca.2024.115152)

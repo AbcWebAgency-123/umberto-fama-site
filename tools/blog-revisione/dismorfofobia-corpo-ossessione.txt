@@ -1,6 +1,6 @@
 titolo: Dismorfofobia: quando la preoccupazione per il proprio aspetto diventa un disturbo
-breve: Dismorfofobia: riconoscerla e affrontarla
-meta: La dismorfofobia è un disturbo in cui un difetto fisico lieve o inesistente diventa un’ossessione: come si riconosce, cause, cure e ruolo del chirurgo plastico.
+breve: Dismorfofobia: come riconoscerla
+meta: La dismorfofobia, quando un difetto lieve o inesistente diventa un’ossessione: come si riconosce, cause, cure e ruolo del chirurgo plastico.
 estratto: Nella dismorfofobia un difetto fisico lieve o inesistente diventa causa di grave disagio. Come si riconosce, quali sono le cure efficaci e perché chirurgia e medicina estetica non sono la risposta.
 ---
 La dismorfofobia, o disturbo da dismorfismo corporeo, è una condizione psichiatrica caratterizzata da una preoccupazione eccessiva per un presunto difetto fisico, spesso lieve o non percepibile dagli altri. Chi ne soffre è profondamente insoddisfatto del proprio aspetto e cerca in ogni modo di nascondere o correggere il difetto, con conseguenze sulla qualità della vita, sulle relazioni e sulla salute mentale.
@@ -38,3 +38,12 @@ Chirurgia e medicina estetica non sono una cura per la dismorfofobia e possono p
 Riconoscere precocemente i segnali e chiedere aiuto a un professionista qualificato è il passo più importante. Possono essere utili anche alcune abitudini: limitare il tempo dedicato allo specchio e ai social network, scegliere fonti che offrano una visione realistica del corpo, coltivare interessi non legati all’aspetto, curare sonno, alimentazione e attività fisica, e cercare il sostegno di familiari, amici o gruppi di auto-aiuto.
 
 La dismorfofobia può avere ripercussioni importanti, ma può essere affrontata con un percorso di cura adeguato.
+
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- NICE. Obsessive-compulsive disorder and body dysmorphic disorder: treatment (CG31). [nice.org.uk](https://www.nice.org.uk/guidance/CG31)
+- Veale D, et al. Body dysmorphic disorder in different settings: a systematic review and estimated weighted prevalence. *Body Image*, 2016. [PubMed](https://pubmed.ncbi.nlm.nih.gov/27498379/)
+- Prevalence of Body Dysmorphic Disorder in Plastic Surgery and Dermatology Patients: A Systematic Review with Meta-Analysis. *Aesthetic Plastic Surgery*, 2017. [PubMed](https://pubmed.ncbi.nlm.nih.gov/28411353/)
+- Kaleeny JD, Janis JE. Body Dysmorphic Disorder in Aesthetic and Reconstructive Plastic Surgery: A Systematic Review and Meta-Analysis. *Healthcare*, 2024. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC11241264/)

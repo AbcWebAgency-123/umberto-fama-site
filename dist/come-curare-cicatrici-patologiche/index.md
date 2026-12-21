@@ -41,7 +41,16 @@ Spesso si ottiene il risultato migliore combinando più trattamenti. Una cicatri
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, si occupa della valutazione e del trattamento delle cicatrici patologiche nelle sedi di Roma e Aprilia.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 20 novembre 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Gold MH, et al. Updated international clinical recommendations on scar management: Part 1 – Evaluating the evidence. *Dermatologic Surgery*, 2014.
+- Gold MH, et al. Updated international clinical recommendations on scar management: Part 2 – Algorithms for scar prevention and treatment. *Dermatologic Surgery*, 2014.
+- Monstrey S, et al. Updated scar management practical guidelines: non-invasive and invasive measures. *Journal of Plastic, Reconstructive & Aesthetic Surgery*, 2014. [PubMed](https://pubmed.ncbi.nlm.nih.gov/24888226/)
+- Management of scars: updated practical guidelines and use of silicones. *European Journal of Dermatology*, 2014. [PubMed](https://pubmed.ncbi.nlm.nih.gov/25141160/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 20 novembre 2024 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

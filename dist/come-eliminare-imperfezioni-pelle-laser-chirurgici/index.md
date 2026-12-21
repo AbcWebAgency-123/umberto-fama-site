@@ -45,7 +45,15 @@ I laser CO₂ ed Erbium ablativo emettono una luce assorbita in modo intenso dal
 
 La scelta tra laser, chirurgia tradizionale o altre metodiche spetta al medico, dopo la visita e, quando serve, la dermatoscopia. Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, utilizza i laser chirurgici CO₂ ed Erbium per il trattamento delle neoformazioni cutanee benigne nelle sedi di Roma e Aprilia.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 8 gennaio 2025 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- The Role of the CO2 Laser and Fractional CO2 Laser in Dermatology. *Laser Therapy*, 2014. [PubMed](https://pubmed.ncbi.nlm.nih.gov/24771971/)
+- Laser thermal therapy of benign skin tumours: review and update. *International Journal of Hyperthermia*, 2011. [Taylor & Francis](https://informahealthcare.com/doi/full/10.3109/02656736.2011.599049)
+- Garbe C, et al. European consensus-based interdisciplinary guideline for melanoma. Part 1: Diagnostics – Update 2024. *European Journal of Cancer*, 2025. [DOI 10.1016/j.ejca.2024.115152](https://doi.org/10.1016/j.ejca.2024.115152)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 8 gennaio 2025 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

@@ -41,7 +41,15 @@ La [chirurgia di Mohs](https://www.dottorfamaumberto.it/chirurgia-micrografica-d
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica con esperienza in chirurgia dermatologica, valuta le lesioni cutanee del volto e indica il trattamento più appropriato, compresa, quando indicata, la chirurgia micrografica di Mohs e la successiva ricostruzione.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Connolly SM, et al. AAD/ACMS/ASDSA/ASMS 2012 Appropriate Use Criteria for Mohs Micrographic Surgery. *Journal of the American Academy of Dermatology*, 2012. [PubMed](https://pubmed.ncbi.nlm.nih.gov/22959232/)
+- Mosterd K, et al. Surgical excision versus Mohs’ micrographic surgery for primary and recurrent basal-cell carcinoma of the face: a prospective randomised controlled trial with 5-years’ follow-up. *Lancet Oncology*, 2008. [PubMed](https://pubmed.ncbi.nlm.nih.gov/19010733/)
+- van Loo E, et al. Surgical excision versus Mohs’ micrographic surgery for basal cell carcinoma of the face: a randomised clinical trial with 10 year follow-up. *European Journal of Cancer*, 2014. [PubMed](https://pubmed.ncbi.nlm.nih.gov/25262378/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

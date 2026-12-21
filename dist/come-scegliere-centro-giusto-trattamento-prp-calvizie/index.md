@@ -40,7 +40,15 @@ La seduta si svolge in ambulatorio e dura circa un’ora. Si preleva una piccola
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, esegue il trattamento con PRP a Roma, dopo una visita per inquadrare il [tipo di alopecia](https://www.dottorfamaumberto.it/trattamento-prp-roma-soluzione-alopecia/) e valutare l’indicazione.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 22 giugno 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Platelet-rich plasma preparation: recommendations for dermatological indications. IADVL Academy of Dermatology. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC8664176/)
+- Dhurat R, Sukesh M. Principles and Methods of Preparation of Platelet-Rich Plasma: A Review and Author’s Perspective. *Journal of Cutaneous and Aesthetic Surgery*, 2014. [PubMed](https://pubmed.ncbi.nlm.nih.gov/25722595/)
+- Platelet-Rich Plasma in Androgenetic Alopecia. [PubMed](https://pubmed.ncbi.nlm.nih.gov/34976879/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 22 giugno 2024 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

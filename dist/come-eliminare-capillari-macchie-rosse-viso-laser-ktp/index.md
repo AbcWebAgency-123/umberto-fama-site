@@ -41,7 +41,15 @@ Prima del trattamento è necessaria una visita, per inquadrare correttamente la 
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, esegue il trattamento con laser KTP nelle sedi di Roma e Aprilia, dopo una valutazione del singolo caso.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 5 febbraio 2025 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- A split-face comparison study of pulsed 532-nm KTP laser and 595-nm pulsed dye laser in the treatment of facial telangiectasias and diffuse telangiectatic facial erythema. *Dermatologic Surgery*, 2007. [PubMed](https://pubmed.ncbi.nlm.nih.gov/17430378/)
+- Laser and energy-based devices for treating rosacea: a systematic review and network meta-analysis. *Journal der Deutschen Dermatologischen Gesellschaft*, 2025. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC12800891/)
+- Schaller M, et al. Recommendations for rosacea diagnosis, classification and management: update from the global ROSacea COnsensus 2019 panel. *British Journal of Dermatology*, 2020. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC7317217/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 5 febbraio 2025 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

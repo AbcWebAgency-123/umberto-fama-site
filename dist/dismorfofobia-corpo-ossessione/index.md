@@ -53,7 +53,16 @@ Riconoscere precocemente i segnali e chiedere aiuto a un professionista qualific
 
 La dismorfofobia può avere ripercussioni importanti, ma può essere affrontata con un percorso di cura adeguato.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 7 agosto 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- NICE. Obsessive-compulsive disorder and body dysmorphic disorder: treatment (CG31). [nice.org.uk](https://www.nice.org.uk/guidance/CG31)
+- Veale D, et al. Body dysmorphic disorder in different settings: a systematic review and estimated weighted prevalence. *Body Image*, 2016. [PubMed](https://pubmed.ncbi.nlm.nih.gov/27498379/)
+- Prevalence of Body Dysmorphic Disorder in Plastic Surgery and Dermatology Patients: A Systematic Review with Meta-Analysis. *Aesthetic Plastic Surgery*, 2017. [PubMed](https://pubmed.ncbi.nlm.nih.gov/28411353/)
+- Kaleeny JD, Janis JE. Body Dysmorphic Disorder in Aesthetic and Reconstructive Plastic Surgery: A Systematic Review and Meta-Analysis. *Healthcare*, 2024. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC11241264/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 7 agosto 2024 · aggiornato il 21 dicembre 2026
 
 Prenotazione
 

@@ -1,5 +1,5 @@
 titolo: Cicatrici da acne: indicazioni e trattamento con il laser CO₂ Ultrapulse Lumenis®
-breve: Cicatrici da acne e laser CO₂ Ultrapulse
+breve: Cicatrici da acne e laser CO₂
 meta: Come agisce il resurfacing frazionato con laser CO₂ Ultrapulse Lumenis® sulle cicatrici da acne: indicazioni, sedute, decorso e risultati attesi.
 estratto: Il resurfacing frazionato con laser CO₂ Ultrapulse Lumenis® stimola il rimodellamento del tessuto cutaneo con l’obiettivo di attenuare gli esiti cicatriziali dell’acne.
 ---
@@ -26,3 +26,11 @@ Il trattamento può attenuare in modo apprezzabile gli esiti cicatriziali, ma di
 Il laser non è indicato in presenza di acne in fase attiva, di infezioni cutanee in corso o di altre controindicazioni che il medico valuta durante la visita; nei fototipi più scuri è necessaria particolare cautela.
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, valuta le cicatrici da acne nelle sedi di Roma e Aprilia e indica il percorso più appropriato, che può comprendere il laser CO₂ Ultrapulse Lumenis® da solo o associato ad altri trattamenti.
+
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- A systematic review and meta-analysis on the effects of the ultra-pulse CO2 fractional laser in the treatment of depressed acne scars. *Annals of Palliative Medicine*, 2022. [PubMed](https://pubmed.ncbi.nlm.nih.gov/35249351/)
+- Xu Y, Deng Y. Ablative Fractional CO2 Laser for Facial Atrophic Acne Scars. *Facial Plastic Surgery*, 2018. [DOI 10.1055/s-0037-1606096](https://doi.org/10.1055/s-0037-1606096)
+- The efficacy of fractional CO2 laser in acne scar treatment: a meta-analysis. *Dermatologic Therapy*, 2021. [PubMed](https://pubmed.ncbi.nlm.nih.gov/33190373/)

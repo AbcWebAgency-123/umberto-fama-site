@@ -1,6 +1,6 @@
 titolo: PRP e alopecia: per quali forme può essere indicato, risultati e limiti
-breve: PRP e alopecia
-meta: Il plasma ricco di piastrine (PRP) nella caduta dei capelli: per quali forme di alopecia può essere indicato, protocollo, risultati attesi, controindicazioni e limiti.
+breve: PRP e alopecia: indicazioni e limiti
+meta: Il plasma ricco di piastrine (PRP) nella caduta dei capelli: per quali forme di alopecia può essere indicato, protocollo, risultati attesi e limiti.
 estratto: Il PRP è utilizzato soprattutto nell’alopecia androgenetica, in associazione o in alternativa alle terapie farmacologiche. Per quali forme può essere indicato, come si svolge, che cosa ci si può attendere e quali sono i limiti.
 ---
 Con il termine alopecia si indica la perdita, parziale o totale, dei capelli o dei peli. Non si tratta di una singola malattia: esistono forme diverse per cause, andamento e trattamento, e può avere un impatto significativo sul benessere psicologico e sulla vita di relazione. Le più comuni sono:
@@ -28,3 +28,11 @@ Il PRP non è utile nelle alopecie cicatriziali né nelle aree in cui i follicol
 Il trattamento non è indicato, o richiede una valutazione specifica, in caso di malattie del sangue o della coagulazione, piastrine basse, terapie anticoagulanti, infezioni in atto, tumori in corso di trattamento, gravidanza e allattamento e in altre condizioni valutate durante la visita.
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, esegue il trattamento con PRP nelle sedi di Roma e Aprilia, dopo una valutazione della forma di alopecia e delle possibili alternative.
+
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Platelet-Rich Plasma for Androgenetic Alopecia: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. *Journal of Cutaneous Medicine and Surgery*, 2023. [PubMed](https://pubmed.ncbi.nlm.nih.gov/37533146/)
+- Li M, et al. Effectiveness of Platelet-Rich Plasma in the Treatment of Androgenic Alopecia: A Meta-Analysis. *Aesthetic Plastic Surgery*, 2023. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC10980625/)
+- Kieling L, et al. Is autologous platelet-rich plasma capable of increasing hair density in patients with androgenic alopecia? A systematic review and meta-analysis of randomized clinical trials. 2024. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC11551241/)

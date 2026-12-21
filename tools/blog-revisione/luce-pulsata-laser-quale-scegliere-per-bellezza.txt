@@ -29,3 +29,11 @@ Entrambe le tecnologie si basano sul principio della fototermolisi selettiva: l�
 La scelta dipende dal problema da trattare, dal fototipo e dalle caratteristiche della pelle. In linea generale, la luce pulsata è utile per i trattamenti superficiali e diffusi, come il fotoringiovanimento, alcune discromie e i capillari sottili, soprattutto nelle pelli chiare. Il laser è preferibile quando occorre maggiore selettività o profondità, come per tatuaggi, cicatrici, smagliature, alcune lesioni vascolari e neoformazioni benigne. Nelle pelli scure o abbronzate entrambe le tecnologie richiedono cautela e, per alcune indicazioni come l’epilazione, si preferiscono laser con lunghezze d’onda più adatte.
 
 Le due tecnologie sono spesso complementari. La scelta spetta al medico, dopo la visita, in base al singolo caso.
+
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Husain Z, Alster TS. The role of lasers and intense pulsed light technology in dermatology. *Clinical, Cosmetic and Investigational Dermatology*, 2016. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC4745852/)
+- Babilas P, et al. Intense pulsed light (IPL): a review. *Lasers in Surgery and Medicine*, 2010. [PubMed](https://pubmed.ncbi.nlm.nih.gov/20166155/)
+- Goldberg DJ. Current trends in intense pulsed light. *Journal of Clinical and Aesthetic Dermatology*, 2012. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC3390232/)

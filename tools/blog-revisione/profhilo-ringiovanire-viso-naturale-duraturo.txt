@@ -1,5 +1,5 @@
 titolo: Profhilo® e bioristrutturazione cutanea: come agisce, indicazioni e limiti
-breve: Profhilo® e bioristrutturazione del viso
+breve: Profhilo® e bioristrutturazione
 meta: Profhilo® e bioristrutturazione cutanea con acido ialuronico: come agisce, tecnica BAP, per chi può essere indicato, durata, effetti indesiderati e limiti.
 estratto: Profhilo® è un dispositivo a base di acido ialuronico utilizzato per migliorare idratazione ed elasticità della pelle. Come agisce, come si esegue con la tecnica BAP, per chi può essere indicato e con quali limiti.
 ---
@@ -24,3 +24,11 @@ Il miglioramento è graduale e di entità variabile da persona a persona; la dur
 Il trattamento non è indicato in gravidanza e allattamento, in presenza di infezioni o infiammazioni nella zona da trattare e in altre condizioni valutate dal medico.
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, esegue trattamenti di bioristrutturazione cutanea nelle sedi di Roma e Aprilia, dopo una valutazione del singolo caso.
+
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Efficacy and Tolerability of Hybrid Complexes of High- and Low-Molecular-Weight Hyaluronan Intradermal Injections for the Treatment of Skin Roughness and Laxity of the Neck. 2022. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC9509274/)
+- Hyaluronic Acid Hybrid Cooperative Complexes Nearing 10 Years of Use: Update on Safety Assessment Based on Post-Marketing Surveillance Data. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC12257262/)
+- Hyaluronan Hybrid Cooperative Complexes as a Novel Frontier for Cellular Bioprocesses Re-Activation. *PLoS One*, 2016. [PubMed](https://pubmed.ncbi.nlm.nih.gov/27723763/)

@@ -45,7 +45,15 @@ Anche il tipo di protesi incide sul risultato e sul decorso:
 
 Seguire queste indicazioni aiuta a ridurre il rischio di complicanze e a favorire un decorso regolare. Per qualsiasi dubbio nel periodo post-operatorio il riferimento resta il chirurgo che ha eseguito l’intervento.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 18 dicembre 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- U.S. Food and Drug Administration. Risks and Complications of Breast Implants, 2023. [fda.gov](https://www.fda.gov/medical-devices/breast-implants/risks-and-complications-breast-implants)
+- Wound drainage after plastic and reconstructive surgery of the breast. *Cochrane Database of Systematic Reviews*, 2013. [PubMed](https://pubmed.ncbi.nlm.nih.gov/23543550/)
+- Breast massage, implant displacement, and prevention of capsular contracture after breast augmentation: a review of the literature. *Eplasty*, 2017. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC5749369/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 18 dicembre 2024 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

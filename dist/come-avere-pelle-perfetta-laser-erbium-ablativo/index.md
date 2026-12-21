@@ -51,7 +51,15 @@ Tra i vantaggi vi sono il controllo preciso della profondità di ablazione, la p
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, utilizza il laser Erbium ablativo BURANE®, dotato di raffreddamento integrato e scansione automatica, nelle sedi di Roma e Aprilia, dopo una visita per valutare indicazioni, aspettative e possibili alternative.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 6 novembre 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Laser Erbium-YAG Resurfacing. *StatPearls*, NCBI Bookshelf. [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK560931/)
+- Efficacy, safety, and guidelines of application of the fractional ablative laser erbium YAG 2940 nm and non-ablative laser erbium glass in rejuvenation, skin spots, and acne in different skin phototypes: a systematic review. *Lasers in Medical Science*, 2020. [PubMed](https://pubmed.ncbi.nlm.nih.gov/32472427/)
+- Ablative Laser Resurfacing. *StatPearls*, NCBI Bookshelf. [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK557474/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 6 novembre 2024 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

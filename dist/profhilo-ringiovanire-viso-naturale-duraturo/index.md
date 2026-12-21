@@ -41,7 +41,15 @@ Il trattamento non è indicato in gravidanza e allattamento, in presenza di infe
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, esegue trattamenti di bioristrutturazione cutanea nelle sedi di Roma e Aprilia, dopo una valutazione del singolo caso.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 10 aprile 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Efficacy and Tolerability of Hybrid Complexes of High- and Low-Molecular-Weight Hyaluronan Intradermal Injections for the Treatment of Skin Roughness and Laxity of the Neck. 2022. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC9509274/)
+- Hyaluronic Acid Hybrid Cooperative Complexes Nearing 10 Years of Use: Update on Safety Assessment Based on Post-Marketing Surveillance Data. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC12257262/)
+- Hyaluronan Hybrid Cooperative Complexes as a Novel Frontier for Cellular Bioprocesses Re-Activation. *PLoS One*, 2016. [PubMed](https://pubmed.ncbi.nlm.nih.gov/27723763/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 10 aprile 2024 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

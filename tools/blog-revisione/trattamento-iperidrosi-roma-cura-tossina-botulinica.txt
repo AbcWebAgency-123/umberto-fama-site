@@ -1,6 +1,6 @@
 titolo: Iperidrosi: cause, opzioni di cura e trattamento con tossina botulinica
 breve: Iperidrosi e tossina botulinica
-meta: L’iperidrosi primaria e secondaria: cause, opzioni di trattamento e infiltrazioni di tossina botulinica per la sudorazione eccessiva, con durata, effetti indesiderati e limiti.
+meta: Iperidrosi primaria e secondaria: cause, opzioni di trattamento e tossina botulinica per la sudorazione eccessiva, con durata, effetti indesiderati e limiti.
 estratto: L’iperidrosi è una sudorazione superiore al necessario che può incidere sulla vita quotidiana. Le cause, le opzioni di cura e il trattamento con tossina botulinica, con durata ed effetti indesiderati.
 ---
 L’[iperidrosi](/trattamento-iperidrosi-roma-sudorazione-eccessiva/) è una condizione caratterizzata da una sudorazione superiore a quella necessaria alla regolazione della temperatura corporea. Può interessare ascelle, mani, piedi, viso e altre zone e può avere ripercussioni importanti sulla vita quotidiana, sociale e lavorativa, oltre a favorire macerazione e infezioni della pelle.
@@ -34,3 +34,11 @@ L’effetto compare in genere entro una o due settimane e dura alcuni mesi, con 
 Il trattamento non è indicato in gravidanza e allattamento, in presenza di alcune malattie neuromuscolari, di infezioni nella zona da trattare o di allergia ai componenti del prodotto.
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, valuta i pazienti con iperidrosi ed esegue il trattamento con tossina botulinica nelle sedi di Roma e Aprilia.
+
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Heckmann M, Ceballos-Baumann AO, Plewig G. Botulinum toxin A for axillary hyperhidrosis (excessive sweating). *New England Journal of Medicine*, 2001. [PubMed](https://pubmed.ncbi.nlm.nih.gov/11172190/)
+- Naumann M, Lowe NJ. Botulinum toxin type A in treatment of bilateral primary axillary hyperhidrosis: randomised, parallel group, double blind, placebo controlled trial. *BMJ*, 2001. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC55572/)
+- Lowe NJ, et al. Efficacy and safety of botulinum toxin type A in the treatment of primary axillary hyperhidrosis: a 52-week multicenter double-blind study. *Journal of the American Academy of Dermatology*, 2007. [PubMed](https://pubmed.ncbi.nlm.nih.gov/17306417/)

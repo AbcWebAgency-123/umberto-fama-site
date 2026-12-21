@@ -45,7 +45,15 @@ La luce pulsata non agisce in modo significativo sulle papule e sulle pustole, c
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, valuta i pazienti con rosacea nelle sedi di Roma e Aprilia e indica, quando appropriato, il trattamento con luce pulsata o laser vascolare, in coordinamento con le terapie mediche in corso.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Meta-analysis of the efficacy of intense pulsed light and pulsed-dye laser therapy in the management of rosacea. *Journal of Cosmetic Dermatology*, 2024. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC11626304/)
+- Efficacy and safety of intense pulsed light in rosacea: a systematic review. *Indian Journal of Dermatology, Venereology and Leprology*, 2024. [IJDVL](https://ijdvl.com/efficacy-and-safety-of-intense-pulsed-light-in-rosacea-a-systematic-review/)
+- Schaller M, et al. Recommendations for rosacea diagnosis, classification and management: update from the global ROSacea COnsensus 2019 panel. *British Journal of Dermatology*, 2020. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC7317217/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

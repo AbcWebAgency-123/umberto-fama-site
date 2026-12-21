@@ -46,7 +46,15 @@ La scelta dipende dal problema da trattare, dal fototipo e dalle caratteristiche
 
 Le due tecnologie sono spesso complementari. La scelta spetta al medico, dopo la visita, in base al singolo caso.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 14 marzo 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Husain Z, Alster TS. The role of lasers and intense pulsed light technology in dermatology. *Clinical, Cosmetic and Investigational Dermatology*, 2016. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC4745852/)
+- Babilas P, et al. Intense pulsed light (IPL): a review. *Lasers in Surgery and Medicine*, 2010. [PubMed](https://pubmed.ncbi.nlm.nih.gov/20166155/)
+- Goldberg DJ. Current trends in intense pulsed light. *Journal of Clinical and Aesthetic Dermatology*, 2012. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC3390232/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 14 marzo 2024 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

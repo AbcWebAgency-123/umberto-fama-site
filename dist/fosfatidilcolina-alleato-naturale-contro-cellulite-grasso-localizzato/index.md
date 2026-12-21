@@ -41,7 +41,15 @@ La fosfatidilcolina non è un trattamento per dimagrire e non sostituisce la [li
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, valuta le adiposità localizzate e indica il trattamento più appropriato tra le opzioni mediche e chirurgiche.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- American Society of Plastic Surgeons. Policy Statement on Mesotherapy/Injection Lipolysis, 2019. [plasticsurgery.org](https://www.plasticsurgery.org/documents/Health-Policy/Resources/2019-mesotherapy-injection-lipolysis.pdf)
+- Phosphatidylcholine and sodium deoxycholate in the treatment of localized fat: a double-blind, randomized study. *Dermatologic Surgery*, 2008. [PubMed](https://pubmed.ncbi.nlm.nih.gov/18053049/)
+- Injection Lipolysis: A Systematic Review of Literature and Our Experience with a Combination of Phosphatidylcholine and Deoxycholate over a Period of 14 Years in 1269 Patients. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC6371720/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

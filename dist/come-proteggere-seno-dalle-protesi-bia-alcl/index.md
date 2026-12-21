@@ -42,7 +42,16 @@ Il Ministero ha inoltre previsto l’obbligo di segnalare ogni caso di BIA-ALCL 
 
 Il BIA-ALCL è raro e, se diagnosticato precocemente, ha in genere una prognosi favorevole. Non è indicata la rimozione preventiva delle protesi in assenza di sintomi, ma è importante eseguire i controlli raccomandati e rivolgersi al proprio chirurgo in caso di gonfiore, dolore o modifiche del seno, soprattutto se compaiono a distanza di tempo dall’intervento. Informazioni aggiornate sono disponibili sul sito del Ministero della Salute.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- U.S. Food and Drug Administration. Questions and Answers about Breast Implant-Associated Anaplastic Large Cell Lymphoma (BIA-ALCL). [fda.gov](https://www.fda.gov/medical-devices/breast-implants/breast-implant-associated-anaplastic-large-cell-lymphoma-bia-alcl)
+- Clemens MW, Horwitz SM. NCCN Consensus Guidelines for the Diagnosis and Management of BIA-ALCL. *Aesthetic Surgery Journal*, 2017. [PubMed](https://pubmed.ncbi.nlm.nih.gov/28184418/)
+- 2019 NCCN Consensus Guidelines on the Diagnosis and Treatment of BIA-ALCL. *Aesthetic Surgery Journal*, 2019. [PubMed](https://pubmed.ncbi.nlm.nih.gov/30715173/)
+- Jaffe ES, et al. Best practices guideline for the pathologic diagnosis of BIA-ALCL. *American Journal of Surgical Pathology*, 2020. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC7106983/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 26 gennaio 2024 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

@@ -1,6 +1,6 @@
 titolo: Melanoma: riconoscere i segni sospetti e il ruolo della chirurgia
 breve: Melanoma: come riconoscerlo in tempo
-meta: Come riconoscere un neo sospetto con la regola ABCDE, quando rivolgersi al medico e come si tratta chirurgicamente il melanoma: margini, linfonodo sentinella e terapie.
+meta: Come riconoscere un neo sospetto con la regola ABCDE, quando rivolgersi al medico e come si tratta il melanoma: margini, linfonodo sentinella.
 estratto: Il melanoma, se diagnosticato nelle fasi iniziali, ha in genere una prognosi favorevole. I segni da osservare nei nei con la regola ABCDE, quando rivolgersi al medico e il ruolo della chirurgia.
 ---
 Il melanoma è un tumore maligno che origina dai melanociti, le cellule che producono il pigmento della pelle. Può comparire in qualsiasi parte del corpo, più spesso nelle zone esposte al sole, sia su pelle apparentemente sana sia su un neo preesistente che cambia aspetto.
@@ -38,3 +38,11 @@ Negli stadi più avanzati la chirurgia può essere affiancata da terapie mediche
 Il Dott. Umberto Fama è specialista in Chirurgia Plastica, Ricostruttiva ed Estetica presso l’Università di Roma «La Sapienza» e ha svolto un internato formativo presso l’U.O.C. di Chirurgia Plastica dell’IFO-San Gallicano di Roma, con attività di chirurgia oncologica e ricostruttiva. Si occupa dell’[asportazione chirurgica dei tumori cutanei](/asportazione-tumori-cutanei-roma-aprilia/) e della ricostruzione dopo l’asportazione, nelle sedi di Roma e Aprilia.
 
 La prevenzione e la diagnosi precoce restano gli strumenti più efficaci: proteggere la pelle dal sole, controllare periodicamente i nei e rivolgersi al medico in caso di dubbi o cambiamenti.
+
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Abbasi NR, et al. Early diagnosis of cutaneous melanoma: revisiting the ABCD criteria. *JAMA*, 2004. [PubMed](https://pubmed.ncbi.nlm.nih.gov/15585738/)
+- Early detection of melanoma: reviewing the ABCDEs. *Journal of the American Academy of Dermatology*, 2015. [PubMed](https://pubmed.ncbi.nlm.nih.gov/25698455/)
+- Garbe C, et al. European consensus-based interdisciplinary guideline for melanoma. Part 2: Treatment – Update 2024. *European Journal of Cancer*, 2025. [DOI 10.1016/j.ejca.2024.115153](https://doi.org/10.1016/j.ejca.2024.115153)

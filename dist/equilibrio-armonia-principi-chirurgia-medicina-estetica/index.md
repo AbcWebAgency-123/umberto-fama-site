@@ -37,7 +37,15 @@ Questi strumenti hanno valore orientativo, non normativo: i volti percepiti come
 
 L’obiettivo della chirurgia e della medicina estetica è migliorare l’armonia di volto e corpo senza alterare l’identità della persona. Richiede competenza tecnica, ma anche etica e sensibilità: il medico deve informare con chiarezza su possibilità e limiti di ciascun trattamento, sconsigliare gli interventi non indicati e privilegiare risultati proporzionati e coerenti con le caratteristiche del paziente.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 10 luglio 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Naini FB. The golden ratio: dispelling the myth. *Maxillofacial Plastic and Reconstructive Surgery*, 2024. [PubMed](https://pubmed.ncbi.nlm.nih.gov/38228978/)
+- Quantitative facial measurements in assessing beauty: a review. *Aesthetic Plastic Surgery*, 2018. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC5786654/)
+- Arian H, et al. Cosmetic Surgery and the Diversity of Cultural and Ethnic Perceptions of Facial, Breast, and Gluteal Aesthetics in Women: A Comprehensive Review. 2023. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC10258039/)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 10 luglio 2024 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 

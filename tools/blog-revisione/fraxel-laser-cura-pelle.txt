@@ -1,6 +1,6 @@
 titolo: Fraxel e fototermolisi frazionata: come funziona, indicazioni e limiti
-breve: Fraxel: il laser frazionato non ablativo
-meta: Dalla storia dei laser in dermatologia alla fototermolisi frazionata: come agisce il laser Fraxel, per quali problemi della pelle è indicato e quali sono i limiti.
+breve: Fraxel: laser frazionato non ablativo
+meta: La fototermolisi frazionata: come agisce il laser Fraxel, per quali problemi della pelle è indicato e quali sono i suoi limiti.
 estratto: La fototermolisi frazionata ha cambiato il modo di trattare rughe, cicatrici e discromie. Come agisce il laser Fraxel, per quali problemi può essere indicato e con quali limiti.
 ---
 Il laser è una delle innovazioni scientifiche più rilevanti del Novecento e ha trovato numerose applicazioni in medicina. In dermatologia e in medicina estetica viene utilizzato per trattare, tra l’altro, rughe, discromie, cicatrici e alcuni segni dell’invecchiamento cutaneo.
@@ -40,3 +40,10 @@ Come ogni procedura laser, può comportare effetti indesiderati, come alterazion
 La scelta del laser e dei parametri richiede la conoscenza della fisica dei laser e della patologia cutanea. Prima del trattamento è opportuna una visita, per valutare indicazioni, controindicazioni e aspettative.
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, utilizza il laser frazionato nelle sedi di Roma e Aprilia, dopo una valutazione del singolo caso.
+
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Manstein D, Herron GS, Sink RK, Tanner H, Anderson RR. Fractional photothermolysis: a new concept for cutaneous remodeling using microscopic patterns of thermal injury. *Lasers in Surgery and Medicine*, 2004. [PubMed](https://pubmed.ncbi.nlm.nih.gov/15216537/)
+- Fractional photothermolysis: current and future applications. *Lasers in Surgery and Medicine*, 2006. [PubMed](https://pubmed.ncbi.nlm.nih.gov/16532440/)

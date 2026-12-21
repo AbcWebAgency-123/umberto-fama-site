@@ -1,5 +1,5 @@
 titolo: PRP nella calvizie androgenetica: come funziona e quali requisiti verificare
-breve: PRP per la calvizie: indicazioni e requisiti
+breve: PRP per la calvizie: requisiti
 meta: Il PRP nella calvizie androgenetica: come funziona, come si svolge la seduta, risultati attesi e quali requisiti deve avere la struttura che lo esegue.
 estratto: Il PRP è una delle opzioni di supporto nella calvizie androgenetica. Come funziona, come si svolge la seduta, che cosa ci si può attendere e quali requisiti di sicurezza verificare.
 ---
@@ -23,3 +23,11 @@ La seduta si svolge in ambulatorio e dura circa un’ora. Si preleva una piccola
 - **L’informazione**: il paziente deve ricevere informazioni chiare su indicazioni, numero di sedute, costi, possibili effetti indesiderati e risultati realisticamente attesi.
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, esegue il trattamento con PRP a Roma, dopo una visita per inquadrare il [tipo di alopecia](/trattamento-prp-roma-soluzione-alopecia/) e valutare l’indicazione.
+
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Platelet-rich plasma preparation: recommendations for dermatological indications. IADVL Academy of Dermatology. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC8664176/)
+- Dhurat R, Sukesh M. Principles and Methods of Preparation of Platelet-Rich Plasma: A Review and Author’s Perspective. *Journal of Cutaneous and Aesthetic Surgery*, 2014. [PubMed](https://pubmed.ncbi.nlm.nih.gov/25722595/)
+- Platelet-Rich Plasma in Androgenetic Alopecia. [PubMed](https://pubmed.ncbi.nlm.nih.gov/34976879/)

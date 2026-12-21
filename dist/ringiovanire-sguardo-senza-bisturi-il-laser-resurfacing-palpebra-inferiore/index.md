@@ -46,7 +46,15 @@ La scelta tra laser, chirurgia o associazione delle due tecniche richiede una vi
 
 Il Dott. Umberto Fama, specialista in Chirurgia Plastica, Ricostruttiva ed Estetica, esegue la blefaroplastica e il laser resurfacing presso l’ambulatorio chirurgico Skin Laser di Roma e nelle altre sedi in cui riceve.
 
-Articolo a cura del **Dott. Umberto Fama** Pubblicato il 5 giugno 2024 · aggiornato il 30 novembre 2026
+## Fonti
+
+Per approfondire, alcune pubblicazioni scientifiche e linee guida sull’argomento:
+
+- Patient satisfaction and management of postoperative complications following ablative carbon dioxide laser resurfacing of the lower eyelids. *Ophthalmic Plastic and Reconstructive Surgery*, 2021. [PubMed](https://pubmed.ncbi.nlm.nih.gov/33481534/)
+- Ocular and periocular complications of laser surgery. [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC2884823/)
+- Laser Resurfacing of the Eyelids and Face. *EyeWiki*, American Academy of Ophthalmology. [EyeWiki](https://eyewiki.aao.org/Laser_Resurfacing_of_the_Eyelids_and_Face)
+
+Articolo a cura del **Dott. Umberto Fama** Pubblicato il 5 giugno 2024 · aggiornato il 21 dicembre 2026
 
 Il trattamento di cui si parla
 
