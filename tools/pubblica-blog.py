@@ -445,30 +445,42 @@ def scrivi_config(cat):
         "collections": [{
             "name": "blog", "label": "Articoli", "label_singular": "Articolo", "folder": "contenuti/blog", "extension": "md",
             "format": "frontmatter", "create": True, "delete": True, "slug": "{{slug}}", "identifier_field": "titolo",
-            "summary": "{{titolo}} · {{data}}", "preview_path": "{{slug}}/",
+            "summary": "{{bozza | ternary('BOZZA · ', '')}}{{titolo}} · {{data | date('DD/MM/YYYY')}}", "preview_path": "{{slug}}/",
             "sortable_fields": ["data", "titolo"],
             "view_filters": [{"label": "Bozze", "field": "bozza", "pattern": True}],
-            "description": "Ogni articolo salvato (non in bozza) viene pubblicato sul sito in 2–3 minuti: pagina, Blog, home, sitemap e ricerca si aggiornano da soli.",
+            "description": "Con «Pubblica» l'articolo va online in 2–3 minuti, insieme a Blog, home e ricerca del sito. Per salvare senza pubblicare, attivare «Bozza» prima di premere «Pubblica».",
             "fields": [
-                {"name": "titolo", "label": "Titolo", "widget": "string", "hint": "Titolo completo dell'articolo (H1). Determina anche l'indirizzo della pagina, che poi non cambia più."},
-                {"name": "titolo_breve", "label": "Titolo breve (Google e social)", "widget": "string", "hint": "Circa 40–60 caratteri, senza «Dott. Umberto Fama» (lo aggiunge il sito)."},
-                {"name": "descrizione", "label": "Descrizione per Google", "widget": "text", "hint": "Circa 140–160 caratteri."},
-                {"name": "estratto", "label": "Estratto", "widget": "text", "hint": "Due righe che compaiono nelle schede del blog e della home."},
-                {"name": "data", "label": "Data di pubblicazione", "widget": "datetime", "format": "YYYY-MM-DD", "date_format": "DD/MM/YYYY", "time_format": False, "picker_utc": True, "default": "{{now}}"},
+                {"name": "titolo", "label": "Titolo", "widget": "string",
+                 "hint": "Il titolo completo dell'articolo. Da qui nasce anche l'indirizzo della pagina, che dopo la prima pubblicazione non cambia più."},
+                {"name": "bozza", "label": "Bozza: non visibile sul sito", "widget": "boolean", "default": False, "required": False,
+                 "hint": "Attivo: «Pubblica» salva il testo ma l'articolo non va online (se lo era, viene tolto). Spento: con «Pubblica» l'articolo va online in 2–3 minuti."},
                 {"name": "categoria", "label": "Categoria", "widget": "select", "options": [{"label": v, "value": k} for k, v in CATEGORIE.items()]},
-                {"name": "immagine", "label": "Immagine principale", "widget": "image", "choose_url": False, "hint": "Foto orizzontale, almeno 1600 px di larghezza. Il sito crea da solo la versione per il web e la miniatura."},
-                {"name": "trattamenti", "label": "Trattamenti di cui si parla", "widget": "select", "multiple": True, "required": False, "options": opz_tr, "hint": "Collegano l'articolo alle schede dei trattamenti. Il primo decide l'invito alla visita in fondo."},
-                {"name": "correlati", "label": "Articoli correlati", "widget": "relation", "collection": "blog", "multiple": True, "max": 3, "required": False,
-                 "search_fields": ["titolo"], "display_fields": ["titolo"], "value_field": "{{slug}}", "hint": "Fino a 3. Se vuoto: i 3 più recenti della stessa categoria."},
-                {"name": "bozza", "label": "Bozza (non pubblicare)", "widget": "boolean", "default": False, "required": False, "hint": "Attivo: l'articolo resta salvato ma non compare sul sito (se era online, viene tolto)."},
-                {"name": "miniatura", "label": "Miniatura (avanzato)", "widget": "string", "required": False, "hint": "Lasciare vuoto: serve solo per gli articoli del vecchio sito."},
-                {"name": "immagine_social", "label": "Immagine per i social (avanzato)", "widget": "string", "required": False, "hint": "Lasciare vuoto per usare l'immagine principale."},
-                {"name": "body", "label": "Testo", "widget": "markdown", "modes": ["rich_text", "raw"],
+                {"name": "immagine", "label": "Immagine principale", "widget": "image", "choose_url": False,
+                 "hint": "Foto orizzontale, larga almeno 1600 px. Il sito prepara da solo la versione per il web e la miniatura."},
+                {"name": "body", "label": "Testo dell'articolo", "widget": "markdown", "modes": ["rich_text", "raw"],
                  "buttons": ["bold", "italic", "link", "heading-two", "heading-three", "bulleted-list", "numbered-list", "quote"],
                  "editor_components": ["image"],
-                 "hint": "Sottotitoli con «Titolo 2». Link interni: /pagina/. In fondo una sezione «Fonti» con le pubblicazioni."},
+                 "hint": "Per i sottotitoli usare il pulsante «H». Collegamenti alle pagine del sito: /nome-pagina/. In fondo, una sezione «Fonti» con le pubblicazioni citate."},
+                {"name": "titolo_breve", "label": "Titolo per Google e social", "widget": "contatore", "min": 30, "max": 60,
+                 "hint": "Versione breve del titolo, senza «Dott. Umberto Fama» (lo aggiunge il sito)."},
+                {"name": "descrizione", "label": "Descrizione per Google", "widget": "contatore", "multiline": True, "min": 120, "max": 160,
+                 "hint": "Una o due frasi che riassumono l'articolo: compaiono sotto il titolo nei risultati di Google."},
+                {"name": "estratto", "label": "Estratto per le schede", "widget": "contatore", "multiline": True, "min": 120, "max": 240,
+                 "hint": "Due o tre righe che compaiono nelle schede del Blog e della home."},
+                {"name": "trattamenti", "label": "Trattamenti di cui si parla", "widget": "select", "multiple": True, "required": False, "options": opz_tr,
+                 "hint": "Collegano l'articolo alle pagine dei trattamenti. Il primo determina l'invito alla visita in fondo all'articolo."},
+                {"name": "correlati", "label": "Articoli correlati", "widget": "relation", "collection": "blog", "multiple": True, "max": 3, "required": False,
+                 "search_fields": ["titolo"], "display_fields": ["titolo"], "value_field": "{{slug}}",
+                 "hint": "Fino a 3. Se il campo resta vuoto, compaiono i 3 articoli più recenti della stessa categoria."},
+                {"name": "data", "label": "Data di pubblicazione", "widget": "datetime", "format": "YYYY-MM-DD", "date_format": "DD/MM/YYYY", "time_format": False, "picker_utc": True, "default": "{{now}}"},
+                {"name": "immagine_social", "label": "Immagine per i social (facoltativa)", "widget": "string", "required": False,
+                 "hint": "Indirizzo di un'immagine diversa da usare nelle anteprime social. Di norma si lascia vuoto."},
+                {"name": "miniatura", "label": "Miniatura", "widget": "hidden", "required": False},
             ]}]}
     testo = "# Generato da tools/pubblica-blog.py: non modificare a mano.\n" + yaml.safe_dump(c, allow_unicode=True, sort_keys=False, width=200)
+    dati = "/* Generato da tools/pubblica-blog.py */\nwindow.FAMA = " + json.dumps({"categorie": CATEGORIE, "trattamenti": {k: v["nome"] for k, v in cat.items()}}, ensure_ascii=False) + ";\n"
+    pd = DIST / "admin/dati.js"
+    if not pd.exists() or leggi(pd) != dati: pd.write_text(dati, encoding="utf-8")
     p = DIST / "admin/config.yml"
     if not p.exists() or leggi(p) != testo: p.write_text(testo, encoding="utf-8")
 

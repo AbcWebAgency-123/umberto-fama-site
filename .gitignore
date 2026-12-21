@@ -19,3 +19,4 @@ Thumbs.db
 
 # Pannello del blog: token e utenti, scritti dal workflow di deploy
 dist/admin/segreti.php
+.impeccable/

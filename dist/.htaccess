@@ -17,7 +17,9 @@ AddDefaultCharset utf-8
   AddType image/webp .webp
   AddType font/woff2 .woff2
   AddType application/manifest+json .webmanifest
-  AddCharset utf-8 .html .md .txt .json .js .css .xml
+  AddType text/yaml .yml .yaml
+  AddType application/wasm .wasm
+  AddCharset utf-8 .html .md .txt .json .js .css .xml .yml
 </IfModule>
 
 <IfModule mod_rewrite.c>

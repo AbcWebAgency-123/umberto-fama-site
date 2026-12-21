@@ -6,39 +6,210 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Blog · Pannello · Dott. Umberto Fama</title>
 <link rel="icon" href="/static/img/favicon.svg" type="image/svg+xml">
-<!-- Pannello del blog: Decap CMS. Configurazione in config.yml (la genera tools/pubblica-blog.py).
-     Gli articoli salvati finiscono in contenuti/blog/ su GitHub; il workflow «Blog» li pubblica sul sito. -->
+<link rel="preload" href="/static/fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- Pannello del blog: Decap CMS 3.20 (in /admin/decap/). Configurazione in config.yml e dati.js, generati da
+     tools/pubblica-blog.py. Gli articoli salvati finiscono in contenuti/blog/ su GitHub; il workflow «Blog» li
+     pubblica sul sito. Lo stile sotto riveste l'interfaccia di Decap con i colori e i caratteri del sito:
+     i selettori usano le etichette stabili dei componenti Decap ([class*="-NomeComponente"]). -->
+<style>
+@font-face{font-family:"Figtree";font-style:normal;font-weight:300 900;font-display:swap;src:url(/static/fonts/figtree-latin-wght-normal.woff2) format("woff2")}
+@font-face{font-family:"Playfair Display";font-style:normal;font-weight:400 900;font-display:swap;src:url(/static/fonts/playfair-display-latin-wght-normal.woff2) format("woff2")}
+:root{
+  --ink:#173d37;--ink-2:#0f2824;--muted:#446e64;--line:#c9ddd4;--mint:#f7fff7;--mint-2:#eef6f1;--sand:#e3f0e8;
+  --accent:#49111c;--crit:#8c2230;--crit-bg:#f7e4e7;--ok:#1f6b4f;--focus:#a8c5ba;
+  --body:"Figtree","Segoe UI",system-ui,sans-serif;--serif:"Playfair Display",Georgia,serif;
+}
+html,body{background:var(--mint-2)}
+body,button,input,textarea,select{font-family:var(--body)!important}
+::selection{background:var(--sand);color:var(--ink-2)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+
+/* caricamento e avvisi */
+.fama-carica{position:fixed;inset:0;display:grid;place-items:center;background:var(--mint);color:var(--muted);font:500 15px/1.5 var(--body);text-align:center}
+.fama-carica b{display:block;font:600 1.4rem/1.2 var(--serif);color:var(--ink);margin-bottom:6px}
+.fama-mobile{display:none}
+@media (max-width:820px){
+  body.fama-editor .fama-mobile{display:block;position:fixed;left:0;right:0;bottom:0;z-index:400;background:var(--ink);color:#fff;font:500 14px/1.4 var(--body);padding:12px 16px calc(12px + env(safe-area-inset-bottom));text-align:center}
+}
+
+/* pagina di accesso di Decap */
+[class*="-StyledAuthenticationPage"]{background:var(--mint)!important}
+[class*="-StyledAuthenticationPage"] [class*="-CustomIconWrapper"]{width:auto!important;height:auto!important;margin-bottom:28px!important}
+[class*="-StyledAuthenticationPage"] [class*="-CustomIconWrapper"] img{width:88px!important;height:88px!important;border-radius:20px}
+[class*="-StyledAuthenticationPage"] [class*="-CustomIconWrapper"]{display:flex!important;flex-direction:column;align-items:center}
+[class*="-StyledAuthenticationPage"] [class*="-CustomIconWrapper"]::after{content:"Blog del Dott. Umberto Fama";display:block;margin-top:22px;font:600 26px/1.2 var(--serif);color:var(--ink);text-align:center}
+[class*="-LoginButton"]{background:var(--ink)!important;color:#fff!important;border-radius:999px!important;height:48px!important;padding:0 28px!important;font:600 15px var(--body)!important;box-shadow:0 8px 24px rgba(23,61,55,.18)!important}
+[class*="-LoginButton"]:hover{background:var(--ink-2)!important}
+[class*="-LoginButton"] [class*="-IconWrapper"]{display:none!important}
+.fama-login [class*="-ButtonText"]{font-size:0!important}
+.fama-login [class*="-ButtonText"]::after{content:"Accedi con email e password";font-size:15px}
+[class*="-GoBackButtonStyle"]{color:var(--muted)!important;font-size:14px!important}
+
+/* intestazione */
+header[class*="-AppHeader"]{background:#fff!important;box-shadow:0 1px 0 var(--line)!important}
+[class*="-AppHeaderNavLink"],[class*="-AppHeaderSiteLink"],[class*="-AppHeaderButton"]{color:var(--muted)!important;font-weight:600!important}
+[class*="-AppHeaderNavLink"]:hover,[class*="-AppHeaderSiteLink"]:hover,[class*="-AppHeaderNavLink"].header-link-active{color:var(--ink)!important}
+
+/* elenco degli articoli: una sola raccolta, quindi niente barra laterale */
+[class*="-SidebarContainer"]{display:none!important}
+[class*="-CollectionContainer"]{max-width:980px!important;margin:28px auto!important}
+[class*="-CollectionMain"]{padding-left:0!important;margin-left:0!important}
+[class*="-CollectionTopContainer"]{background:#fff!important;border:1px solid var(--line)!important;border-radius:16px!important;box-shadow:0 10px 30px rgba(15,40,36,.06)!important;padding:26px 28px!important}
+[class*="-CollectionTopHeading"]{font:600 30px/1.15 var(--serif)!important;color:var(--ink)!important;letter-spacing:-.01em}
+[class*="-CollectionTopDescription"]{color:var(--muted)!important;font-size:15px!important;line-height:1.5!important;max-width:64ch}
+[class*="-CollectionTopNewButton"]{background:var(--ink)!important;color:#fff!important;border-radius:999px!important;height:44px!important;padding:0 22px!important;font:600 15px var(--body)!important;line-height:44px!important}
+[class*="-CollectionTopNewButton"]:hover{background:var(--ink-2)!important}
+[class*="-CollectionControlsContainer"] [class*="-StyledDropdownButton"]{color:var(--ink)!important;font-weight:600!important;min-height:40px!important;background:#fff!important;border:1px solid var(--line)!important;border-radius:999px!important;padding:0 34px 0 16px!important}
+[class*="-ViewControlsSection"]{color:var(--muted)!important;font-weight:600!important}
+[class*="-ViewControlsButton"]{color:var(--muted)!important;min-width:40px;min-height:40px}
+[class*="-ViewControlsButton"]:hover{color:var(--ink)!important}
+[class*="-SearchInput"]{background:#fff!important;border:1px solid var(--line)!important;color:var(--ink)!important;min-height:42px}
+[class*="-SearchInput"]::placeholder{color:var(--muted)!important;opacity:1}
+[class*="-CollectionTopContainer"],[class*="-CollectionMain"]>*{width:100%!important;max-width:none!important;box-sizing:border-box}
+li[class*="-ListCard-card"]{background:#fff!important;border:1px solid var(--line)!important;border-radius:12px!important;margin-bottom:8px!important;box-shadow:none!important;width:100%!important;max-width:none!important}
+li[class*="-ListCard-card"]:hover{border-color:var(--ink)!important}
+a[class*="-ListCardLink"]{border:0!important;padding:16px 20px!important;display:block}
+[class*="-ListCardTitle"]{color:var(--ink)!important;font-weight:600!important;font-size:16px!important;margin:0!important;line-height:1.4!important}
+.fama-nascosto{display:none!important}
+
+/* editor */
+[class*="-ControlPaneContainer"]{background:var(--mint)!important}
+[class*="-ToolbarContainer"]{background:#fff!important;box-shadow:0 1px 0 var(--line)!important}
+[class*="-BackStatus"]{font-size:12.5px!important;letter-spacing:.03em;color:var(--crit)!important}
+[class*="-BackStatusUnchanged"]{color:var(--ok)!important}
+[class*="-ToolbarSectionMain"] [class*="-StyledDropdownButton"]{display:inline-flex!important;align-items:center}
+[class*="-PreviewLink"],[class*="-ButtonRound"]{color:var(--ink)!important}
+[class*="-ButtonRound"]{border-color:var(--line)!important}
+.Resizer,.Resizer::before,.Resizer::after{background:var(--line)!important;border-color:var(--line)!important}
+.Resizer:hover,.Resizer:hover::before{background:var(--focus)!important}
+[class*="-StyledSplitPane"] [class*="-PreviewPaneContainer"],[class*="-StyledSplitPane"]>div:first-child{border-color:var(--line)!important}
+[class*="-ToolbarToggle"] [class*="-ToggleBackground"]{background:var(--ink)!important}
+[class*="-AppHeaderNavLink"] svg,[class*="-AppHeaderNavLink"] [class*="-IconWrapper"]{color:currentColor!important;fill:currentColor}
+[class*="-BackCollection"]{color:var(--muted)!important}
+[class*="-BackArrow"]{color:var(--ink)!important}
+[class*="-ToolbarSectionMain"] [class*="-StyledDropdownButton"]{background:var(--ink)!important;color:#fff!important;border-radius:999px!important;height:42px!important;line-height:42px!important;padding:0 42px 0 22px!important;font:600 15px var(--body)!important}
+[class*="-ToolbarSectionMain"] [class*="-StyledDropdownButton"]:hover{background:var(--ink-2)!important}
+[class*="-ToolbarSectionMain"] [class*="-StyledDropdownButton"]::after{color:#fff!important;border-top-color:#fff!important}
+[class*="-ToolbarSectionMain"] [class*="-PublishedToolbarButton"]{background:var(--sand)!important;color:var(--ok)!important}
+[class*="-ToolbarSectionMain"] [class*="-PublishedToolbarButton"]::after{color:var(--ok)!important;border-top-color:var(--ok)!important}
+[class*="-DeleteButton"]{background:transparent!important;color:var(--crit)!important;border:1px solid #e6bcc3!important;border-radius:999px!important;height:42px!important;font:600 14px var(--body)!important}
+[class*="-DeleteButton"]:hover{background:var(--crit-bg)!important}
+
+/* campi */
+[class*="-ControlContainer"]{margin:0 0 26px!important}
+[class*="-FieldLabel"]{text-transform:none!important;letter-spacing:0!important;font:600 15px/1.3 var(--body)!important;color:var(--ink)!important;background:transparent!important;border:0!important;padding:0 0 8px!important;margin:0!important;position:static!important}
+label[for^="bozza-field"] span{display:none}
+[class*="-ControlHint"]{color:var(--muted)!important;font-size:13.5px!important;line-height:1.45!important;margin-top:8px!important}
+[class*="-multiValue"]{background:var(--sand)!important;border-radius:999px!important}
+[class*="-multiValue"] div{color:var(--ink)!important}
+[class*="-FileWidgetButton"]{background:var(--sand)!important;color:var(--ink)!important;border-radius:999px!important;min-height:40px;padding:0 18px!important;font-weight:600!important}
+[class*="-FileWidgetButtonRemove"]{background:var(--crit-bg)!important;color:var(--crit)!important}
+[class*="-DateTimeControl"] span{display:none!important}
+[class*="-DateTimeControl"] button{color:var(--ink)!important;min-height:32px}
+[class*="-ToolbarToggleLabel"]{color:var(--muted)!important;font-weight:600!important}
+[class*="-StyledToolbarButton"]{color:var(--ink)!important}
+/* gruppi: testi per Google e collegamenti dopo il testo dell'articolo */
+[class*="-ControlContainer"]:has(> [class*="-ControlTopbar"] > label[for^="titolo_breve-field"]),[class*="-ControlContainer"]:has(> [class*="-ControlTopbar"] > label[for^="trattamenti-field"]){margin-top:46px!important;padding-top:30px!important;border-top:1px solid var(--line)!important}
+[class*="-ControlContainer"]:has(> [class*="-ControlTopbar"] > label[for^="titolo_breve-field"])::before{content:"Per Google, social e schede";display:block;font:600 20px/1.2 var(--serif);color:var(--ink);margin-bottom:18px}
+[class*="-ControlContainer"]:has(> [class*="-ControlTopbar"] > label[for^="trattamenti-field"])::before{content:"Collegamenti e data";display:block;font:600 20px/1.2 var(--serif);color:var(--ink);margin-bottom:18px}
+/* «Bozza»: in rosso quando è attiva */
+[class*="-ControlContainer"]:has(> [class*="-ControlTopbar"] > label[for^="bozza-field"]):has([aria-checked="true"]) [class*="-ToggleContainer"]{outline:3px solid var(--crit-bg)}
+
+/* contatore di caratteri */
+.fama-campo{display:block;width:100%;box-sizing:border-box;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font:400 16px/1.5 var(--body);padding:12px 14px;resize:vertical}
+.fama-campo:focus{border-color:var(--ink);box-shadow:0 0 0 3px rgba(168,197,186,.55);outline:none}
+.fama-conta{display:flex;justify-content:flex-end;margin-top:6px;font:600 12.5px/1.2 var(--body);color:var(--muted);font-variant-numeric:tabular-nums}
+.fama-conta.fuori{color:var(--crit)}
+.fama-conta.ok{color:var(--ok)}
+</style>
 </head>
 <body>
+<div class="fama-carica" id="fama-carica" role="status"><div><b>Blog del Dott. Umberto Fama</b>Caricamento del pannello…</div></div>
+<div class="fama-mobile" role="note">Per scrivere gli articoli conviene usare un computer: su telefono l'editor non entra nello schermo.</div>
+<noscript><p style="font:16px system-ui;padding:24px">Per usare il pannello del blog serve JavaScript attivo nel browser.</p></noscript>
+<script src="/admin/dati.js"></script>
 <script src="/admin/decap/decap-cms.js"></script>
 <script>
-/* Anteprima con lo stile del sito: titolo, categoria, immagine e testo come nella pagina dell'articolo */
-CMS.registerPreviewStyle("/static/css/site.css");
-CMS.registerPreviewStyle(".prev{padding:32px 20px;max-width:760px;margin:0 auto}.prev .eye{margin-bottom:8px}.prev img.hero{width:100%;border-radius:12px;margin:20px 0}.prev .bozza{display:inline-block;background:#fbeaea;color:#7a1f1f;border-radius:999px;padding:2px 10px;font-size:.8rem;margin-bottom:10px}", { raw: true });
-var CAT = {"chirurgia-estetica":"Chirurgia estetica","medicina-estetica":"Medicina estetica","laser":"Trattamenti laser","chirurgia-dermatologica":"Chirurgia dermatologica ricostruttiva","medicina-rigenerativa":"Medicina rigenerativa"};
-var Anteprima = createClass({
-  render: function () {
-    var e = this.props.entry, d = e.getIn(["data"]);
-    var img = d.get("immagine") ? this.props.getAsset(d.get("immagine")) : null;
-    return h("div", { className: "prev" },
-      d.get("bozza") ? h("span", { className: "bozza" }, "Bozza: non pubblicato") : null,
-      h("p", { className: "eye" }, CAT[d.get("categoria")] || ""),
-      h("h1", {}, d.get("titolo") || "Titolo dell’articolo"),
-      img ? h("img", { className: "hero", src: img.toString(), alt: "" }) : null,
-      h("div", { className: "prose post-text" }, this.props.widgetFor("body")));
-  }
-});
-CMS.registerPreviewTemplate("blog", Anteprima);
-/* L'accesso è con email e password (accesso.php), non con un account GitHub: cambia il testo del pulsante
-   solo con una classe e il CSS, senza toccare il contenuto gestito da Decap */
-var st = document.createElement("style");
-st.textContent = ".fama-login{font-size:0!important}.fama-login svg{display:none!important}.fama-login::after{content:'Accedi con email e password';font-size:15px;font-weight:600}";
-document.head.appendChild(st);
-new MutationObserver(function () {
-  document.querySelectorAll("button").forEach(function (b) {
-    if (/GitHub/.test(b.textContent) && !b.classList.contains("fama-login")) { b.classList.add("fama-login"); b.setAttribute("aria-label", "Accedi con email e password"); }
+(function () {
+  var F = window.FAMA || { categorie: {}, trattamenti: {} };
+
+  /* ---------- contatore di caratteri per i testi di Google, social e schede ---------- */
+  var Contatore = createClass({
+    onChange: function (e) { this.props.onChange(e.target.value); },
+    render: function () {
+      var f = this.props.field, v = this.props.value || "", n = v.trim().length;
+      var min = f.get("min") || 0, max = f.get("max") || 0, multi = f.get("multiline");
+      var stato = !n ? "" : (n < min || (max && n > max)) ? " fuori" : " ok";
+      var campo = h(multi ? "textarea" : "input", {
+        id: this.props.forID, className: "fama-campo", value: v, rows: multi ? 3 : undefined, type: multi ? undefined : "text",
+        onChange: this.onChange, onFocus: this.props.setActiveStyle, onBlur: this.props.setInactiveStyle,
+        "aria-describedby": this.props.forID + "-conta"
+      });
+      return h("div", {}, campo, h("div", { className: "fama-conta" + stato, id: this.props.forID + "-conta" },
+        n + " caratteri" + (max ? " · consigliati " + min + "–" + max : "")));
+    }
   });
-}).observe(document.body, { childList: true, subtree: true });
+  CMS.registerWidget("contatore", Contatore, createClass({ render: function () { return h("p", {}, this.props.value || ""); } }));
+
+  /* ---------- anteprima con la stessa impaginazione della pagina dell'articolo ---------- */
+  CMS.registerPreviewStyle("/static/css/site.css");
+  CMS.registerPreviewStyle(
+    "body{background:#fff}.ph{padding:28px 0 36px}.ph h1{margin-top:10px}.ph .by{display:flex}" +
+    ".fama-url,.fama-bozza{display:inline-block;border-radius:999px;padding:5px 12px;margin:0 8px 14px 0;font:600 12px/1.4 Figtree,system-ui,sans-serif}" +
+    ".fama-url{color:#446e64;background:#eef6f1;border:1px solid #c9ddd4}.fama-bozza{color:#8c2230;background:#f7e4e7}" +
+    ".post-text>div>*+*{margin-top:1.1em}.post-text>div>h2{margin-top:1.6em}.post-img img{width:100%;height:100%;object-fit:cover}" +
+    ".fama-tr{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px 14px}.fama-vuoto{color:#446e64;font-style:italic}",
+    { raw: true });
+  function slug(t) {
+    return (t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  }
+  var MESI = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split(" ");
+  function dataIt(d) {
+    var m = String(d || "").match(/^(\d{4})-(\d{2})-(\d{2})/);
+    return m ? (+m[3]) + " " + MESI[+m[2] - 1] + " " + m[1] : "";
+  }
+  CMS.registerPreviewTemplate("blog", createClass({
+    render: function () {
+      var e = this.props.entry, d = e.get("data");
+      var titolo = d.get("titolo") || "", cat = d.get("categoria"), sl = e.get("slug") || slug(titolo);
+      var imm = d.get("immagine") ? this.props.getAsset(d.get("immagine")) : null;
+      var tr = d.get("trattamenti") && d.get("trattamenti").toJS ? d.get("trattamenti").toJS() : [];
+      return h("div", {},
+        h("header", { className: "ph ph-post" }, h("div", { className: "wrap wrap-n" },
+          h("span", { className: "fama-url" }, "dottorfamaumberto.it/" + (sl || "…") + "/"),
+          d.get("bozza") ? h("span", { className: "fama-bozza" }, "Bozza: non visibile sul sito") : null,
+          cat ? h("p", { className: "eye" }, h("a", {}, F.categorie[cat] || cat)) : null,
+          h("h1", {}, titolo || h("span", { className: "fama-vuoto" }, "Titolo dell'articolo")),
+          h("p", { className: "by" }, h("span", { className: "mono", "aria-hidden": "true" }, "F"),
+            h("span", {}, "di ", h("b", {}, "Dott. Umberto Fama"), h("small", {}, dataIt(d.get("data"))))),
+          tr.length ? h("p", { className: "fama-tr" }, tr.map(function (t) {
+            return h("a", { className: "link", key: t }, "Trattamento di cui si parla: " + (F.trattamenti[t] || t));
+          })) : null)),
+        h("div", { className: "wrap wrap-n" },
+          imm ? h("figure", { className: "post-img arch-wide" }, h("img", { src: imm.toString(), alt: "" })) : null,
+          h("article", { className: "prose post-text" },
+            d.get("body") ? this.props.widgetFor("body") : h("p", { className: "fama-vuoto" }, "Il testo dell'articolo comparirà qui."))));
+    }
+  }));
+
+  /* ---------- piccoli adattamenti dell'interfaccia ---------- */
+  function aggiorna() { document.body.classList.toggle("fama-editor", /\/(new|entries\/)/.test(location.hash)); }
+  window.addEventListener("hashchange", aggiorna); aggiorna();
+  new MutationObserver(function () {
+    var c = document.getElementById("fama-carica");
+    if (c && document.querySelector('[class*="-StyledAuthenticationPage"],[class*="-AppMainContainer"]')) c.remove();
+    /* «Aggiunta veloce» duplica «＋ Articolo» con una sola raccolta */
+    document.querySelectorAll('header [class*="-StyledDropdownButton"]').forEach(function (b) {
+      if (/Aggiunta veloce|Quick add/.test(b.textContent)) { var w = b.closest('[class*="-StyledWrapper"]') || b; w.classList.add("fama-nascosto"); }
+    });
+    /* l'accesso è con email e password (accesso.php), non con un account GitHub */
+    document.querySelectorAll('[class*="-LoginButton"]').forEach(function (b) {
+      if (/GitHub/.test(b.textContent) && !b.classList.contains("fama-login")) {
+        b.classList.add("fama-login"); b.setAttribute("aria-label", "Accedi con email e password");
+      }
+    });
+  }).observe(document.body, { childList: true, subtree: true });
+})();
 </script>
 </body>
 </html>
