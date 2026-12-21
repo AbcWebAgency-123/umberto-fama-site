@@ -51,6 +51,9 @@ Non serve nessuna build: `dist/` va caricata così com'è tramite il workflow `.
 - **Schede sintetiche** (1° dicembre 2026): dati nella testata delle pagine trattamento. `tools/schede-sintetiche.py`
   contiene i dati delle 5 pagine che ne erano prive (Mohs, lobo, labioplastica, smagliature, dietologia, forniti dal
   Dottore) e aggiunge a tutte le schede la nota sui dati indicativi. Fascicoli PDF: solo dove esiste il documento.
+- **IndexNow** (21 dicembre 2026): dopo ogni pubblicazione il workflow avvisa Bing (e gli altri motori IndexNow)
+  degli URL con `lastmod` cambiato o tolti dalla sitemap (`tools/indexnow.py`, chiave in `dist/<chiave>.txt`).
+  Gli aggiornamenti giornalieri delle recensioni non cambiano `lastmod`, quindi non generano avvisi.
 - **Sitemap** (1° dicembre 2026): `sitemap_index.xml` → `sitemap-pages.xml` (pagine) e `sitemap-blog.xml` (Blog e
   articoli), dichiarata in `robots.txt`; la vecchia `sitemap.xml` e le sitemap Yoast fanno redirect 301. Generate da
   `python3 tools/genera-sitemap.py`, da lanciare dopo ogni modifica alle pagine (`applica-blog.py` lo fa da solo).
