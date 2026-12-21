@@ -235,7 +235,7 @@ Durata: 10 minuti. Ripresa delle attività: immediata. Dispositivi: Lumenis M22,
 
 **Smagliature (laser): durata e ripresa?**
 
-Durata: 20 - 30 minuti. Ripresa delle attività: immediata. Dispositivi: Lumenis M22, Laser CO₂.
+Durata: 20–60 minuti. Ripresa delle attività: immediata. Dispositivi: Lumenis M22, Laser CO₂.
 
 [La scheda di Smagliature (laser)](https://www.dottorfamaumberto.it/trattamento-laser-smagliature-roma-aprilia/)
 

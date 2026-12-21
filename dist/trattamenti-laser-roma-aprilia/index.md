@@ -44,7 +44,7 @@ La comparsa di una macchia della pelle può dipendere da lentigo solari, discrom
 
 [Scheda del trattamento: Iperpigmentazioni e macchie](https://www.dottorfamaumberto.it/trattamento-laser-iperpigmentazioni-macchie-pelle-roma-aprilia/)
 
-- **Smagliature (laser) 20 - 30 minuti · ripresa immediata**
+- **Smagliature (laser) 20–60 minuti · ripresa immediata**
 
 Le smagliature sono alterazioni della struttura dermica che possono comparire in relazione a crescita, variazioni di peso e altri fattori. Le opzioni laser possono contribuire a migliorare alcuni aspetti della texture o del colore, ma non garantiscono la cancellazione delle strie.
 
