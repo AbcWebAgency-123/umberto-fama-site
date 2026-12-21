@@ -29,7 +29,7 @@ Durata intervento
 
 1 - 1,5 ore
 
-Ricovero in clinica
+Ricovero
 
 1 giorno
 
@@ -91,7 +91,7 @@ Si tratta di un elenco informativo non esaustivo: la frequenza e rilevanza del r
 
 Durante la visita vengono raccolte le informazioni cliniche pertinenti, esaminata la regione interessata e discusse le aspettative. Quando opportuno, vengono indicati approfondimenti diagnostici o consulenze. Se l’intervento è indicato, sede operatoria, modalità anestesiologica, preventivo, preparazione, controlli e calendario vengono definiti separatamente.
 
-Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 16 febbraio 2024
+Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 21 dicembre 2026
 
 Chirurgia estetica
 

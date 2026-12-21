@@ -83,7 +83,7 @@ Le visite preliminari per chirurgia plastica ed estetica, chirurgia dermatologic
 
 [Video su YouTube: Video: Biostimolazione e biorivitalizzazione (si apre in una nuova scheda)](https://www.youtube.com/watch?v=1OKztuzH1l0)
 
-Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 5 marzo 2024
+Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 2 dicembre 2026
 
 Medicina estetica
 

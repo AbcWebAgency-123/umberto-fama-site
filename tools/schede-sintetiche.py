@@ -28,17 +28,17 @@ DATI = {
   ("Anestesia", "Locale, eventualmente associata a sedazione"),
   ("Durata intervento", "60–120 minuti"),
   ("Ricovero", "Generalmente dimissione in giornata"),
-  ("Ripresa attività quotidiane e lavorative leggere", "7–14 giorni"),
+  ("Ripresa attività", "7–14 giorni"),
   ("Ripresa attività sportiva e sessuale", "4–6 settimane, previa valutazione clinica"),
   ("Numero di interventi", "Generalmente uno")],
  "trattamento-smagliature-roma": [
   ("Anestesia", "Topica con crema anestetica, quando necessaria"),
-  ("Durata seduta", "20–60 minuti, in base all’estensione dell’area"),
+  ("Durata procedura", "20–60 minuti, in base all’estensione dell’area"),
   ("Ricovero", "Non necessario: trattamento ambulatoriale"),
   ("Ripresa attività", "Immediata o entro 24–72 ore, in base alla tecnologia e all’intensità del trattamento"),
   ("Numero di sedute", "Indicativamente 3–6"),
   ("Intervallo tra le sedute", "Generalmente 4–8 settimane")],
- "dietologia-percorsi-detox-roma-aprilia": [
+ "dietologia-roma-aprilia": [
   ("Prima visita", "Indicativamente 30–60 minuti"),
   ("Visite di controllo", "15–30 minuti"),
   ("Prestazione", "Consulenza ambulatoriale"),

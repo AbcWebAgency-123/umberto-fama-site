@@ -87,7 +87,7 @@ Per approfondire la possibilità di un trattamento, può prenotare una visita de
 
 [Video su YouTube: Video: Angiomi e capillari (video 3) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=xdvyXVcGCQ0)
 
-Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 19 febbraio 2024
+Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 1 dicembre 2026
 
 Trattamenti laser
 

@@ -34,6 +34,7 @@ def contenuto(h):
     s = re.sub(r'<section class="cta".*?</section>', " ", s, flags=re.S)
     s = re.sub(r'<nav class="crumb".*?</nav>', " ", s, flags=re.S)
     s = re.sub(r'<p class="ph-cta">.*?</p>', " ", s, flags=re.S)
+    s = re.sub(r'(<p class="firma">.*?<small>).*?(</small>)', r"\1\2", s, flags=re.S)  # la data in firma deriva da lastmod
     s = re.sub(r'(<[^>]*data-md="[^"]*"[^>]*>)[^<]*', r"\1", s)
     s = re.sub(r'style="--v:[^"]*"|aria-label="Voto [^"]*"', "", s)
     keep = " ".join(re.findall(r'(?:href|src)="([^"]+)"', s))
@@ -109,6 +110,28 @@ def scrivi(nome, testo):
     if vecchio != testo: p.write_text(testo, encoding="utf-8")
     return vecchio != testo
 
+MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre",
+        "ottobre", "novembre", "dicembre"]
+
+def data_it(iso):
+    a, m, g = map(int, iso.split("-"))
+    return f"{g} {MESI[m-1]} {a}"
+
+def scrivi_data_firma(url, lastmod):
+    """Pagine trattamento e informative: «Ultimo aggiornamento» in firma = data dell'ultima modifica del contenuto."""
+    rel = url[len(SITO):].strip("/")
+    p = DIST / rel / "index.html" if rel else DIST / "index.html"
+    h = p.read_text(encoding="utf-8")
+    nuovo = re.sub(r'(<p class="firma"><span[^>]*>[^<]*</span><span>Testo a cura del <b>[^<]*</b><small>)[^<]*(</small>)',
+                   lambda m: m.group(1) + "Ultimo aggiornamento: " + data_it(lastmod) + m.group(2), h, count=1)
+    if nuovo != h:
+        p.write_text(nuovo, encoding="utf-8")
+        pm = p.with_name("index.md")
+        if pm.exists():
+            md = pm.read_text(encoding="utf-8")
+            md2 = re.sub(r"(Testo a cura del \*\*[^*]+\*\*[^\n]*?)Ultimo aggiornamento: [^\n*]+", lambda m: m.group(1) + "Ultimo aggiornamento: " + data_it(lastmod), md, count=1)
+            if md2 != md: pm.write_text(md2, encoding="utf-8")
+
 def main():
     stato = storico() if "--storico" in sys.argv else (json.loads(STATO.read_text()) if STATO.exists() else {})
     attuali = pagine(leggi_dist)
@@ -122,6 +145,8 @@ def main():
         (blog if è_blog else pag).append((url, d or s["lastmod"]))
     stato = {u: stato[u] for u in sorted(attuali)}
     STATO.write_text(json.dumps(stato, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    for url, (h, è_blog) in attuali.items():
+        if not è_blog: scrivi_data_firma(url, stato[url]["lastmod"])
     # la pagina Blog cambia quando cambia un articolo: data = il più recente tra pagina e articoli
     blog = [(u, max(d, *(x for _, x in blog)) if u == SITO + "/blog/" else d) for u, d in blog]
     ordina = lambda v: sorted(v, key=lambda x: (x[0] != SITO + "/" and x[0] != SITO + "/blog/", x[0]))

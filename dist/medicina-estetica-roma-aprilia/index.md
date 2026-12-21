@@ -84,11 +84,11 @@ L’iperidrosi è una sudorazione superiore alle esigenze fisiologiche, che può
 
 [Scheda del trattamento: Iperidrosi](https://www.dottorfamaumberto.it/trattamento-iperidrosi-roma-sudorazione-eccessiva/)
 
-- **Dietologia e percorsi detox prima visita 30-60 minuti**
+- **Dietologia prima visita 30-60 minuti**
 
 Un percorso alimentare può essere utile per migliorare la qualità dell’alimentazione, gestire il peso e affrontare esigenze individuali, nel rispetto delle…
 
-[Scheda del trattamento: Dietologia e percorsi detox](https://www.dottorfamaumberto.it/dietologia-percorsi-detox-roma-aprilia/)
+[Scheda del trattamento: Dietologia](https://www.dottorfamaumberto.it/dietologia-roma-aprilia/)
 
 - **Smagliature 20-60 minuti · ripresa entro 24-72 ore**
 

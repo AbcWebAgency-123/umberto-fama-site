@@ -69,7 +69,7 @@ Durante la visita si valuta l’appropriatezza, si discutono alternative, obiett
 
 [Video su YouTube: Video: PRP cuoio capelluto (alopecia) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=qxqe-lKAW2s)
 
-Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 16 febbraio 2024
+Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 1 dicembre 2026
 
 Dove
 

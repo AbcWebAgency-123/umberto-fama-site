@@ -97,7 +97,7 @@ La valutazione clinica può essere richiesta nelle sedi di Roma e Aprilia in bas
 
 Se ha una lesione cutanea che desidera far valutare, può richiedere un appuntamento selezionando la sede più comoda. Non invii fotografie cliniche o referti tramite WhatsApp o e-mail; la segreteria potrà indicare un canale appropriato qualora servano documenti. In presenza di un sospetto urgente già segnalato da un medico, segua prioritariamente le indicazioni cliniche ricevute.
 
-Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 5 marzo 2025
+Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 3 dicembre 2026
 
 Chirurgia dermatologica ricostruttiva
 

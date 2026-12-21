@@ -77,7 +77,7 @@ Se ha una lesione cutanea che desidera far valutare, può richiedere un appuntam
 
 [Video su YouTube: Video: Asportazione nevi (si apre in una nuova scheda)](https://www.youtube.com/watch?v=zF7zS4SG6hY)
 
-Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 19 febbraio 2024
+Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 3 dicembre 2026
 
 Chirurgia dermatologica ricostruttiva
 

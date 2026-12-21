@@ -45,91 +45,91 @@ No: la visita di medicina estetica è gratuita. Lo è anche la visita per la las
 
 **Mastoplastica additiva: anestesia, durata, ricovero e ripresa?**
 
-Anestesia: generale. Durata: 1 ora. Ricovero in clinica: 1 giorno. Ripresa delle attività: 14 - 21 giorni.
+Anestesia: generale. Durata: 1 ora. Ricovero: 1 giorno. Ripresa delle attività: 14 - 21 giorni.
 
 [La scheda di Mastoplastica additiva](https://www.dottorfamaumberto.it/mastoplastica-additiva-roma-parioli-aprilia/)
 
 **Mastoplastica riduttiva: anestesia, durata, ricovero e ripresa?**
 
-Anestesia: generale. Durata: 2 - 3 ore. Ricovero in clinica: 1 giorno. Ripresa delle attività: 21 - 28 giorni.
+Anestesia: generale. Durata: 2 - 3 ore. Ricovero: 1 giorno. Ripresa delle attività: 21 - 28 giorni.
 
 [La scheda di Mastoplastica riduttiva](https://www.dottorfamaumberto.it/mastoplastica-riduttiva-aprilia-roma/)
 
 **Mastopessi: anestesia, durata, ricovero e ripresa?**
 
-Anestesia: generale. Durata: 2 ore. Ricovero in clinica: 1 giorno. Ripresa delle attività: 14 giorni.
+Anestesia: generale. Durata: 2 ore. Ricovero: 1 giorno. Ripresa delle attività: 14 giorni.
 
 [La scheda di Mastopessi](https://www.dottorfamaumberto.it/specialista-mastopessi-roma-aprilia/)
 
 **Ginecomastia: anestesia, durata, ricovero e ripresa?**
 
-Anestesia: generale. Durata: 1 - 1,5 ore. Ricovero in clinica: 1 giorno. Ripresa delle attività: 7 - 10 giorni.
+Anestesia: generale. Durata: 1 - 1,5 ore. Ricovero: 1 giorno. Ripresa delle attività: 7 - 10 giorni.
 
 [La scheda di Ginecomastia](https://www.dottorfamaumberto.it/ginecomastia-roma-aprilia/)
 
 **Lifting facciale: anestesia, durata, ricovero e ripresa?**
 
-Anestesia: generale. Durata: 2 - 3 ore. Ricovero in clinica: 1 giorno. Ripresa delle attività: 7 - 10 giorni.
+Anestesia: generale. Durata: 2 - 3 ore. Ricovero: 1 giorno. Ripresa delle attività: 7 - 10 giorni.
 
 [La scheda di Lifting facciale](https://www.dottorfamaumberto.it/lifting-facciale-roma/)
 
 **Rinoplastica: anestesia, durata, ricovero e ripresa?**
 
-Anestesia: generale. Durata: 1 - 1,5 ore. Ricovero in clinica: 1 giorno. Ripresa delle attività: 7 giorni.
+Anestesia: generale. Durata: 1 - 1,5 ore. Ricovero: 1 giorno. Ripresa delle attività: 7 giorni.
 
 [La scheda di Rinoplastica](https://www.dottorfamaumberto.it/rinoplastica-aprilia-roma/)
 
 **Blefaroplastica: anestesia, durata, ricovero e ripresa?**
 
-Anestesia: locale. Durata: 30 - 60 minuti. Ricovero in clinica: 6 - 8 ore. Ripresa delle attività: 7 giorni.
+Anestesia: locale. Durata: 30 - 60 minuti. Ricovero: 6 - 8 ore. Ripresa delle attività: 7 giorni.
 
 [La scheda di Blefaroplastica](https://www.dottorfamaumberto.it/blefaroplastica-roma-aprilia/)
 
 **Otoplastica: anestesia, durata, ricovero e ripresa?**
 
-Anestesia: locale. Durata: 1 ora. Ricovero in clinica: 8 ore. Ripresa delle attività: 7 giorni.
+Anestesia: locale. Durata: 1 ora. Ricovero: 8 ore. Ripresa delle attività: 7 giorni.
 
 [La scheda di Otoplastica](https://www.dottorfamaumberto.it/specialista-otoplastica-roma-aprilia/)
 
 **Lipofilling: anestesia, durata, ricovero e ripresa?**
 
-Anestesia: locale. Durata: 1 ora. Ricovero in clinica: 8 ore. Ripresa delle attività: 24 ore.
+Anestesia: locale. Durata: 1 ora. Ricovero: 8 ore. Ripresa delle attività: 24 ore.
 
 [La scheda di Lipofilling](https://www.dottorfamaumberto.it/lipofilling/)
 
 **Cheiloplastica: anestesia, durata, ricovero e ripresa?**
 
-Anestesia: locale. Durata: 10 - 30 min. Ricovero in clinica: 8 ore. Ripresa delle attività: 24 - 72 ore.
+Anestesia: locale. Durata: 10 - 30 min. Ricovero: 8 ore. Ripresa delle attività: 24 - 72 ore.
 
 [La scheda di Cheiloplastica](https://www.dottorfamaumberto.it/cheiloplastica-roma/)
 
 **Addominoplastica: anestesia, durata, ricovero e ripresa?**
 
-Anestesia: generale. Durata: 2 - 3 ore. Ricovero in clinica: 1 giorno. Ripresa delle attività: 14 - 21 giorni.
+Anestesia: generale. Durata: 2 - 3 ore. Ricovero: 1 giorno. Ripresa delle attività: 14 - 21 giorni.
 
 [La scheda di Addominoplastica](https://www.dottorfamaumberto.it/specialista-addominoplastica-roma-aprilia/)
 
 **Miniaddominoplastica: anestesia, durata, ricovero e ripresa?**
 
-Anestesia: locale/generale. Durata: 1 ora. Ricovero in clinica: 8 ore. Ripresa delle attività: 7 giorni.
+Anestesia: locale/generale. Durata: 1 ora. Ricovero: 8 ore. Ripresa delle attività: 7 giorni.
 
 [La scheda di Miniaddominoplastica](https://www.dottorfamaumberto.it/miniaddominoplastica-roma/)
 
 **Liposuzione e liposcultura: anestesia, durata, ricovero e ripresa?**
 
-Anestesia: locale. Durata: 1 - 2 ore. Ricovero in clinica: 8 ore. Ripresa delle attività: 3 - 7 giorni.
+Anestesia: locale. Durata: 1 - 2 ore. Ricovero: 8 ore. Ripresa delle attività: 3 - 7 giorni.
 
 [La scheda di Liposuzione e liposcultura](https://www.dottorfamaumberto.it/liposuzione-specialista-trattamento-liposcultura-roma-aprilia/)
 
 **Lifting delle cosce: anestesia, durata, ricovero e ripresa?**
 
-Anestesia: generale. Durata: 2 ore. Ricovero in clinica: 1 giorno. Ripresa delle attività: 14 - 21 giorni.
+Anestesia: generale. Durata: 2 ore. Ricovero: 1 giorno. Ripresa delle attività: 14 - 21 giorni.
 
 [La scheda di Lifting delle cosce](https://www.dottorfamaumberto.it/lifting-cosce-braccia-aprilia-roma/)
 
 **Lifting delle braccia: anestesia, durata, ricovero e ripresa?**
 
-Anestesia: generale. Durata: 1 - 2 ore. Ricovero in clinica: 1 giorno. Ripresa delle attività: 14 - 21 giorni.
+Anestesia: generale. Durata: 1 - 2 ore. Ricovero: 1 giorno. Ripresa delle attività: 14 - 21 giorni.
 
 [La scheda di Lifting delle braccia](https://www.dottorfamaumberto.it/lifting-delle-braccia/)
 
@@ -195,11 +195,11 @@ Durata: 30 minuti. Ripresa delle attività: immediata.
 
 [La scheda di Iperidrosi](https://www.dottorfamaumberto.it/trattamento-iperidrosi-roma-sudorazione-eccessiva/)
 
-**Dietologia e percorsi detox: che cosa sapere?**
+**Dietologia: che cosa sapere?**
 
 Scegliendo data e sede sull’agenda online del Dottore (MioDottore), oppure telefonando al 320 5676353 o scrivendo dalla pagina Contatti. Il Dottore riceve a Roma (Flaminio/Parioli, Centocelle, EUR) e ad Aprilia.
 
-[La scheda di Dietologia e percorsi detox](https://www.dottorfamaumberto.it/dietologia-percorsi-detox-roma-aprilia/)
+[La scheda di Dietologia](https://www.dottorfamaumberto.it/dietologia-roma-aprilia/)
 
 **Smagliature: che cosa sapere?**
 

@@ -33,7 +33,7 @@ Ricovero
 
 Generalmente dimissione in giornata
 
-Ripresa attività quotidiane e lavorative leggere
+Ripresa attività
 
 7–14 giorni
 
@@ -161,7 +161,7 @@ La prima visita è gratuita e può essere prenotata in tutte e quattro le sedi; 
 
 La visita può avvenire a Roma (Flaminio/Parioli, Centocelle, EUR) o ad Aprilia.
 
-Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: novembre 2026
+Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 21 dicembre 2026
 
 Prima visita
 

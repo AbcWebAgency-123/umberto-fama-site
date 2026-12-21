@@ -111,7 +111,7 @@ const casi = [
   { q: "laser co2", contiene: ["tecnologie"] },
   { q: "lobo strappato", primo: "chirurgia-riparativa-lobo-auricolare-roma-aprilia" },
   { q: "labioplastica", primo: "chirurgia-genitali-esterni-femminili-roma-aprilia" },
-  { q: "dieta", primo: "dietologia-percorsi-detox-roma-aprilia" },
+  { q: "dieta", primo: "dietologia-roma-aprilia" },
   { q: "ginecomastia", primo: "ginecomastia-roma-aprilia" },
   { q: "addominoplastica", primo: "specialista-addominoplastica-roma-aprilia" },
   { q: "cellulite", primo: "specialista-trattamento-cellulite-roma-aprilia" },

@@ -79,7 +79,7 @@ Le valutazioni sono disponibili nelle sedi di Roma e Aprilia secondo l’agenda.
 
 Per approfondire la possibilità di un trattamento, può prenotare una visita dedicata a couperose e rosacea selezionando la sede di valutazione oppure chiedere un contatto con la segreteria. La consulenza serve a verificare l’appropriatezza clinica, non comporta l’automatica indicazione a una procedura.
 
-Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 5 marzo 2024
+Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 1 dicembre 2026
 
 Trattamenti laser
 

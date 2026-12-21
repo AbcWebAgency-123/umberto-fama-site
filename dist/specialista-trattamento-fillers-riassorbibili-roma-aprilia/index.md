@@ -86,7 +86,7 @@ Il Dott. Umberto Fama riceve nelle sedi di Roma (Centocelle/Prenestina, Flaminio
 
 Le visite preliminari per chirurgia plastica ed estetica, chirurgia dermatologica, medicina estetica, trattamenti laser e PRP sono gratuite. Fanno eccezione la visita nutrizionale e i percorsi clinici specifici per la cellulite: la segreteria fornisce le informazioni prima della prenotazione. La prima visita non comprende automaticamente un trattamento.
 
-Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 5 marzo 2024
+Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 2 dicembre 2026
 
 Medicina estetica
 

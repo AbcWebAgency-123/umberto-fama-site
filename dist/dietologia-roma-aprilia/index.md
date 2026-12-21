@@ -1,13 +1,13 @@
 ---
-title: "Dietologia e detox a Roma e Aprilia"
+title: "Dietologia a Roma e Aprilia"
 description: "Valutazione nutrizionale e percorsi alimentari personalizzati, nel rispetto delle condizioni cliniche individuali. Roma e Aprilia."
-url: "https://www.dottorfamaumberto.it/dietologia-percorsi-detox-roma-aprilia/"
-canonical: "https://www.dottorfamaumberto.it/dietologia-percorsi-detox-roma-aprilia/"
+url: "https://www.dottorfamaumberto.it/dietologia-roma-aprilia/"
+canonical: "https://www.dottorfamaumberto.it/dietologia-roma-aprilia/"
 ---
 
 - [Home](https://www.dottorfamaumberto.it/)
 - [Medicina estetica](https://www.dottorfamaumberto.it/medicina-estetica-roma-aprilia/)
-- Dietologia e percorsi detox
+- Dietologia
 
 Medicina estetica · Corpo
 
@@ -17,7 +17,7 @@ Un percorso alimentare può essere utile per migliorare la qualità dell’alime
 
 Sedi Visita in tutte le sedi: [Parioli](https://www.dottorfamaumberto.it/sedi/parioli/), [Centocelle](https://www.dottorfamaumberto.it/sedi/centocelle/), [EUR](https://www.dottorfamaumberto.it/sedi/eur/), [Aprilia](https://www.dottorfamaumberto.it/sedi/aprilia/)
 
-[Prenoti una visita](https://www.dottorfamaumberto.it/contatti/?trattamento=Dietologia%20e%20percorsi%20detox) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
+[Prenoti una visita](https://www.dottorfamaumberto.it/contatti/?trattamento=Dietologia) [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 
 Scheda sintetica
 
@@ -61,9 +61,9 @@ Un programma dovrebbe tenere conto di esigenze pratiche, contesto medico e obiet
 
 03
 
-## Perché evitiamo l’espressione detox
+## Nessuna promessa di «eliminare le tossine»
 
-Il termine non identifica di per sé un intervento clinico con effetto dimostrato di “eliminazione delle tossine”. Fegato, reni e altri sistemi fisiologici svolgono funzioni di eliminazione e trasformazione delle sostanze; le indicazioni dietetiche devono avere obiettivi specifici e verificabili.
+Il percorso non viene proposto come «eliminazione delle tossine»: non esiste un intervento clinico con questo effetto dimostrato. Fegato, reni e altri sistemi fisiologici svolgono funzioni di eliminazione e trasformazione delle sostanze; le indicazioni dietetiche devono avere obiettivi specifici e verificabili.
 
 04
 
@@ -94,7 +94,7 @@ Il Dott. Umberto Fama riceve nelle sedi di Roma (Centocelle/Prenestina, Flaminio
 
 Le visite preliminari per chirurgia plastica ed estetica, chirurgia dermatologica, medicina estetica, trattamenti laser e PRP sono gratuite. Fanno eccezione la visita nutrizionale e i percorsi clinici specifici per la cellulite: la segreteria fornisce le informazioni prima della prenotazione. La prima visita non comprende automaticamente un trattamento.
 
-Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 16 febbraio 2024
+Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 21 dicembre 2026
 
 Medicina estetica
 
@@ -114,13 +114,13 @@ Dove
 
 Domande frequenti
 
-## Dietologia e percorsi detox: le domande
+## Dietologia: le domande
 
 Risposte brevi ricavate dalla scheda e dal testo del Dottore. Per il Suo caso specifico serve una visita.
 
 Risposte del **Dott. Umberto Fama** Ultima revisione: ottobre 2026
 
-**Un percorso detox elimina le tossine?**
+**Un percorso alimentare elimina le tossine?**
 
 Non esiste una definizione clinica generale che giustifichi questa promessa.
 
@@ -144,13 +144,13 @@ Prenotazione
 
 ## Chieda una visita
 
-Il Dottore valuta il Suo caso e Le spiega indicazioni, tempi e limiti dei percorsi detox.
+Il Dottore valuta il Suo caso e Le spiega indicazioni, tempi e limiti del percorso alimentare.
 
 Segreteria · tutte le sedi
 
 [320 5676353](tel:+393205676353)
 
-[Richiesta di visita](https://www.dottorfamaumberto.it/contatti/?trattamento=Dietologia%20e%20percorsi%20detox)
+[Richiesta di visita](https://www.dottorfamaumberto.it/contatti/?trattamento=Dietologia)
 [Agenda MioDottore (si apre in una nuova scheda)](https://www.miodottore.it/umberto-fama-2/chirurgo-plastico-chirurgo-estetico-medico-estetico/roma)
 [WhatsApp (si apre in una nuova scheda)](https://wa.me/393205676353)
 

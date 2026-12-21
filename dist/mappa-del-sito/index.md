@@ -68,7 +68,7 @@ Mappa del sito
 - [Trattamento della cellulite e onde d’urto](https://www.dottorfamaumberto.it/specialista-trattamento-cellulite-roma-aprilia/)
 - [Liposcultura non chirurgica (intralipoterapia)](https://www.dottorfamaumberto.it/liposcultura-non-chirurgica-roma-aprilia/)
 - [Trattamento dell’iperidrosi (sudorazione eccessiva)](https://www.dottorfamaumberto.it/trattamento-iperidrosi-roma-sudorazione-eccessiva/)
-- [Dietologia e percorsi detox](https://www.dottorfamaumberto.it/dietologia-percorsi-detox-roma-aprilia/)
+- [Dietologia](https://www.dottorfamaumberto.it/dietologia-roma-aprilia/)
 - [Trattamento delle smagliature](https://www.dottorfamaumberto.it/trattamento-smagliature-roma/)
 
 ## [Trattamenti laser](https://www.dottorfamaumberto.it/trattamenti-laser-roma-aprilia/)

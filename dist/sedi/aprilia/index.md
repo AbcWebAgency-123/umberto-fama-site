@@ -101,7 +101,7 @@ In questa sede si prenotano le visite per le aree indicate di seguito. Il Dottor
 - [Cellulite e onde d’urto](https://www.dottorfamaumberto.it/specialista-trattamento-cellulite-roma-aprilia/)
 - [Liposcultura non chirurgica](https://www.dottorfamaumberto.it/liposcultura-non-chirurgica-roma-aprilia/)
 - [Iperidrosi](https://www.dottorfamaumberto.it/trattamento-iperidrosi-roma-sudorazione-eccessiva/)
-- [Dietologia e percorsi detox](https://www.dottorfamaumberto.it/dietologia-percorsi-detox-roma-aprilia/)
+- [Dietologia](https://www.dottorfamaumberto.it/dietologia-roma-aprilia/)
 - [Smagliature](https://www.dottorfamaumberto.it/trattamento-smagliature-roma/)
 
 ### [Trattamenti laser](https://www.dottorfamaumberto.it/trattamenti-laser-roma-aprilia/)

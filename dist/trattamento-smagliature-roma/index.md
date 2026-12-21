@@ -25,7 +25,7 @@ Anestesia
 
 Topica con crema anestetica, quando necessaria
 
-Durata seduta
+Durata procedura
 
 20–60 minuti, in base all’estensione dell’area
 
@@ -96,7 +96,7 @@ Il Dott. Umberto Fama riceve nelle sedi di Roma (Centocelle/Prenestina, Flaminio
 
 Le visite preliminari per chirurgia plastica ed estetica, chirurgia dermatologica, medicina estetica, trattamenti laser e PRP sono gratuite. Fanno eccezione la visita nutrizionale e i percorsi clinici specifici per la cellulite: la segreteria fornisce le informazioni prima della prenotazione. La prima visita non comprende automaticamente un trattamento.
 
-Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 7 febbraio 2024
+Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 21 dicembre 2026
 
 Trattamenti correlati
 
@@ -104,7 +104,7 @@ Trattamenti correlati
 - [Cellulite e onde d’urto](https://www.dottorfamaumberto.it/specialista-trattamento-cellulite-roma-aprilia/)
 - [Liposcultura non chirurgica](https://www.dottorfamaumberto.it/liposcultura-non-chirurgica-roma-aprilia/)
 - [Iperidrosi](https://www.dottorfamaumberto.it/trattamento-iperidrosi-roma-sudorazione-eccessiva/)
-- [Dietologia e percorsi detox](https://www.dottorfamaumberto.it/dietologia-percorsi-detox-roma-aprilia/)
+- [Dietologia](https://www.dottorfamaumberto.it/dietologia-roma-aprilia/)
 
 [Tutti i trattamenti dell’area](https://www.dottorfamaumberto.it/medicina-estetica-roma-aprilia/)
 

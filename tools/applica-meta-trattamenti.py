@@ -41,7 +41,7 @@ PAGINE = {
  # Pagine con meta description in seconda persona («Sei alla ricerca…? Contattami!»)
  "asportazione-cisti-roma-aprilia": dict(meta=f"Cisti cutanee: valutazione clinica, quando è indicata l’asportazione chirurgica, esame istologico, cicatrice e decorso. {R}"),
  "depilazione-laser-roma-aprilia": dict(meta=f"Epilazione laser: valutazione di fototipo e tipo di pelo, numero di sedute, riduzione duratura dei peli, limiti ed effetti indesiderati. {R}"),
- "dietologia-percorsi-detox-roma-aprilia": dict(meta="Valutazione nutrizionale e percorsi alimentari personalizzati, nel rispetto delle condizioni cliniche individuali. Roma e Aprilia."),
+ "dietologia-roma-aprilia": dict(meta="Valutazione nutrizionale e percorsi alimentari personalizzati, nel rispetto delle condizioni cliniche individuali. Roma e Aprilia."),
  "fotoringiovanimento-roma-aprilia": dict(meta=f"Fotoringiovanimento con luce pulsata: macchie solari, capillari superficiali e qualità della pelle, numero di sedute, limiti e cautele. {R}"),
  "rimozione-laser-tatuaggi-roma-aprilia": dict(meta=f"Rimozione laser dei tatuaggi: fattori che influenzano il risultato, numero di sedute, limiti ed effetti indesiderati. {R}"),
  "specialista-mastopessi-roma-aprilia": dict(meta=f"Mastopessi: indicazioni nel seno ptosico, tecniche, eventuale associazione con protesi, cicatrici, decorso e rischi. {R}"),

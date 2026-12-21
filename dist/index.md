@@ -83,7 +83,7 @@ Ogni percorso inizia con una visita: il Dottore valuta il Suo caso e Le spiega i
 - [08 Cellulite e onde d’urto](https://www.dottorfamaumberto.it/specialista-trattamento-cellulite-roma-aprilia/)
 - [09 Liposcultura non chirurgica](https://www.dottorfamaumberto.it/liposcultura-non-chirurgica-roma-aprilia/)
 - [10 Iperidrosi](https://www.dottorfamaumberto.it/trattamento-iperidrosi-roma-sudorazione-eccessiva/)
-- [11 Dietologia e percorsi detox](https://www.dottorfamaumberto.it/dietologia-percorsi-detox-roma-aprilia/)
+- [11 Dietologia](https://www.dottorfamaumberto.it/dietologia-roma-aprilia/)
 - [12 Smagliature](https://www.dottorfamaumberto.it/trattamento-smagliature-roma/)
 
 Ogni scheda riporta anestesia, durata, ricovero e ripresa delle attività, il testo completo del Dottore e, dove esiste, il fascicolo informativo in PDF.

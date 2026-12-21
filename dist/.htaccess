@@ -55,6 +55,9 @@ AddDefaultCharset utf-8
   RewriteRule ^rinofiller-roma-aprilia(?:/feed(?:/[a-z0-9]+)?)?/?$ https://www.dottorfamaumberto.it/rinofiller-roma/ [R=301,L]
   RewriteRule ^(project|servizi)(?:/feed(?:/[a-z0-9]+)?)?/?$ https://www.dottorfamaumberto.it/ [R=301,L]
 
+  # Dietologia: indirizzo senza «detox» (dicembre 2026)
+  RewriteRule ^dietologia-percorsi-detox-roma-aprilia(?:/feed(?:/[a-z0-9]+)?)?/?$ https://www.dottorfamaumberto.it/dietologia-roma-aprilia/ [R=301,L]
+
   # Feed RSS del vecchio WordPress (/feed/, /feed/rss2/, /comments/feed/, ?feed=rss2):
   # il feed di una pagina porta alla pagina stessa, il feed generale al Blog. Un solo redirect.
   # (I feed delle categorie e dei vecchi indirizzi sono gestiti dalle regole sopra.)

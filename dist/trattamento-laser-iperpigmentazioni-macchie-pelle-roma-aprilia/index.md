@@ -87,7 +87,7 @@ Per approfondire la possibilità di un trattamento, può prenotare una visita de
 
 [Video su YouTube: Video: Iperpigmentazioni e macchie (video 4) (si apre in una nuova scheda)](https://www.youtube.com/watch?v=BrmNMw1ARdw)
 
-Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 19 febbraio 2024
+Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 1 dicembre 2026
 
 Trattamenti laser
 
