@@ -59,7 +59,7 @@ Nella Mohs propriamente detta il tessuto viene orientato, mappato e processato p
 
 ## Il percorso organizzativo e il ruolo dei professionisti
 
-L’attività chirurgica è svolta dal chirurgo; il processo istopatologico richiede personale qualificato e un protocollo condiviso per orientamento, preparazione, lettura e comunicazione dei risultati.
+La chirurgia di Mohs è un lavoro di squadra. Il chirurgo asporta la lesione e ne orienta i margini; il personale di laboratorio prepara le sezioni seguendo un protocollo condiviso; l’esame istologico indica dove sono necessarie ulteriori asportazioni. Quando serve, il percorso coinvolge anche il dermatologo, l’anatomopatologo e, nei casi più complessi, l’oncologo, per l’inquadramento della malattia e i controlli successivi. Il Dott. Umberto Fama, chirurgo plastico, segue la persona dalla visita fino alla ricostruzione, così che controllo dei margini e risultato funzionale ed estetico vengano pianificati insieme.
 
 04
 
@@ -97,7 +97,7 @@ La valutazione clinica può essere richiesta nelle sedi di Roma e Aprilia in bas
 
 Se ha una lesione cutanea che desidera far valutare, può richiedere un appuntamento selezionando la sede più comoda. Non invii fotografie cliniche o referti tramite WhatsApp o e-mail; la segreteria potrà indicare un canale appropriato qualora servano documenti. In presenza di un sospetto urgente già segnalato da un medico, segua prioritariamente le indicazioni cliniche ricevute.
 
-Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 3 dicembre 2026
+Testo a cura del **Dott. Umberto Fama** Ultimo aggiornamento: 21 dicembre 2026
 
 Chirurgia dermatologica ricostruttiva
 

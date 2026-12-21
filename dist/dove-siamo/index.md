@@ -12,7 +12,7 @@ Le sedi
 
 # Le quattro sedi a Roma e Aprilia
 
-Richieda una prima visita in una qualsiasi delle quattro sedi, indipendentemente dalla prestazione di interesse. La disponibilità dipende dalle agende. La sede dell’eventuale trattamento viene concordata successivamente con il medico.
+Richieda una prima visita in una qualsiasi delle quattro sedi, indipendentemente dalla prestazione di interesse. La disponibilità dipende dalle agende. Anche i trattamenti si svolgono in queste quattro sedi: dopo la visita si concorda con il medico dove eseguirli.
 
 La prenotazione on-line dell’appuntamento avviene sull’agenda digitale di Mio Dottore.
 

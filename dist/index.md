@@ -312,7 +312,7 @@ Le visite preliminari per chirurgia plastica ed estetica, chirurgia dermatologic
 
 **Posso scegliere fra tutte e quattro le sedi?**
 
-Può richiedere una prima visita in una qualsiasi delle quattro sedi, indipendentemente dalla prestazione di interesse. La disponibilità dipende dalle agende. La sede dell’eventuale trattamento viene concordata successivamente con il medico.
+Può richiedere una prima visita in una qualsiasi delle quattro sedi, indipendentemente dalla prestazione di interesse. La disponibilità dipende dalle agende. Anche i trattamenti si svolgono in queste quattro sedi: dopo la visita si concorda con il medico dove eseguirli.
 
 **Posso eseguire un trattamento durante la prima visita?**
 
