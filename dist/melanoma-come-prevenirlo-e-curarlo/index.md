@@ -91,6 +91,12 @@ Articoli correlati
 
 [Tutti gli articoli](https://www.dottorfamaumberto.it/blog/)
 
+Trattamenti laser 5 febbraio 2025
+
+### [Capillari, couperose e macchie rosse del viso: come funziona il trattamento con laser KTP](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
+
+di **Dott. Umberto Fama**
+
 Chirurgia dermatologica ricostruttiva 14 febbraio 2024
 
 ### [Melanoma: riconoscere i segni sospetti e il ruolo della chirurgia](https://www.dottorfamaumberto.it/melanoma-riconoscerlo-curarlo-in-tempo/)
@@ -100,11 +106,5 @@ di **Dott. Umberto Fama**
 Chirurgia dermatologica ricostruttiva 26 gennaio 2024
 
 ### [Chirurgia di Mohs: il controllo dei margini nei tumori cutanei del volto](https://www.dottorfamaumberto.it/chirurgia-mohs-soluzione-tumori-cutanei-roma/)
-
-di **Dott. Umberto Fama**
-
-Trattamenti laser 5 febbraio 2025
-
-### [Capillari, couperose e macchie rosse del viso: come funziona il trattamento con laser KTP](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
 
 di **Dott. Umberto Fama**

@@ -100,6 +100,7 @@ Mappa del sito
 
 ## [Blog](https://www.dottorfamaumberto.it/blog/)
 
+- [Carcinoma basocellulare metatipico: una revisione clinica su 240 pazienti](https://www.dottorfamaumberto.it/carcinoma-basocellulare-metatipico-revisione-clinica/) 12 novembre 2026
 - [Capillari, couperose e macchie rosse del viso: come funziona il trattamento con laser KTP](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/) 5 febbraio 2025
 - [Cicatrici da acne: indicazioni e trattamento con il laser CO₂ Ultrapulse Lumenis®](https://www.dottorfamaumberto.it/come-eliminare-cicatrici-acne-laser-ultrapulse-lumenis/) 22 gennaio 2025
 - [Neoformazioni cutanee benigne: rimozione mirata con i laser chirurgici](https://www.dottorfamaumberto.it/come-eliminare-imperfezioni-pelle-laser-chirurgici/) 8 gennaio 2025

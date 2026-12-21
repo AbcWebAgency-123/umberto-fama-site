@@ -1,0 +1,234 @@
+# Generato da tools/pubblica-blog.py: non modificare a mano.
+backend:
+  name: github
+  repo: AbcWebAgency-123/umberto-fama-site
+  branch: main
+  base_url: https://www.dottorfamaumberto.it
+  auth_endpoint: admin/accesso.php
+  commit_messages:
+    create: 'Blog: nuovo articolo «{{slug}}» (dal pannello)'
+    update: 'Blog: modifica «{{slug}}» (dal pannello)'
+    delete: 'Blog: eliminato «{{slug}}» (dal pannello)'
+    uploadMedia: 'Blog: immagine {{path}} (dal pannello)'
+    deleteMedia: 'Blog: tolta immagine {{path}} (dal pannello)'
+locale: it
+site_url: https://www.dottorfamaumberto.it
+display_url: https://www.dottorfamaumberto.it
+logo_url: /static/img/favicon.svg
+media_folder: contenuti/blog/immagini
+public_folder: immagini
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: '-'
+collections:
+- name: blog
+  label: Articoli
+  label_singular: Articolo
+  folder: contenuti/blog
+  extension: md
+  format: frontmatter
+  create: true
+  delete: true
+  slug: '{{slug}}'
+  identifier_field: titolo
+  summary: '{{titolo}} · {{data}}'
+  preview_path: '{{slug}}/'
+  sortable_fields:
+  - data
+  - titolo
+  view_filters:
+  - label: Bozze
+    field: bozza
+    pattern: true
+  description: 'Ogni articolo salvato (non in bozza) viene pubblicato sul sito in 2–3 minuti: pagina, Blog, home, sitemap e ricerca si aggiornano da soli.'
+  fields:
+  - name: titolo
+    label: Titolo
+    widget: string
+    hint: Titolo completo dell'articolo (H1). Determina anche l'indirizzo della pagina, che poi non cambia più.
+  - name: titolo_breve
+    label: Titolo breve (Google e social)
+    widget: string
+    hint: Circa 40–60 caratteri, senza «Dott. Umberto Fama» (lo aggiunge il sito).
+  - name: descrizione
+    label: Descrizione per Google
+    widget: text
+    hint: Circa 140–160 caratteri.
+  - name: estratto
+    label: Estratto
+    widget: text
+    hint: Due righe che compaiono nelle schede del blog e della home.
+  - name: data
+    label: Data di pubblicazione
+    widget: datetime
+    format: YYYY-MM-DD
+    date_format: DD/MM/YYYY
+    time_format: false
+    picker_utc: true
+    default: '{{now}}'
+  - name: categoria
+    label: Categoria
+    widget: select
+    options:
+    - label: Chirurgia estetica
+      value: chirurgia-estetica
+    - label: Medicina estetica
+      value: medicina-estetica
+    - label: Trattamenti laser
+      value: laser
+    - label: Chirurgia dermatologica ricostruttiva
+      value: chirurgia-dermatologica
+    - label: Medicina rigenerativa
+      value: medicina-rigenerativa
+  - name: immagine
+    label: Immagine principale
+    widget: image
+    choose_url: false
+    hint: Foto orizzontale, almeno 1600 px di larghezza. Il sito crea da solo la versione per il web e la miniatura.
+  - name: trattamenti
+    label: Trattamenti di cui si parla
+    widget: select
+    multiple: true
+    required: false
+    options:
+    - label: Seno · Mastoplastica additiva
+      value: mastoplastica-additiva-roma-parioli-aprilia
+    - label: Seno · Mastoplastica riduttiva
+      value: mastoplastica-riduttiva-aprilia-roma
+    - label: Seno · Mastopessi
+      value: specialista-mastopessi-roma-aprilia
+    - label: Seno · Ginecomastia
+      value: ginecomastia-roma-aprilia
+    - label: Viso · Lifting facciale
+      value: lifting-facciale-roma
+    - label: Viso · Rinoplastica
+      value: rinoplastica-aprilia-roma
+    - label: Viso · Blefaroplastica
+      value: blefaroplastica-roma-aprilia
+    - label: Viso · Lipofilling
+      value: lipofilling
+    - label: Viso · Cheiloplastica
+      value: cheiloplastica-roma
+    - label: Viso · Otoplastica
+      value: specialista-otoplastica-roma-aprilia
+    - label: Viso · Chirurgia riparativa del lobo auricolare
+      value: chirurgia-riparativa-lobo-auricolare-roma-aprilia
+    - label: Corpo · Addominoplastica
+      value: specialista-addominoplastica-roma-aprilia
+    - label: Corpo · Miniaddominoplastica
+      value: miniaddominoplastica-roma
+    - label: Corpo · Liposuzione e liposcultura
+      value: liposuzione-specialista-trattamento-liposcultura-roma-aprilia
+    - label: Corpo · Lifting delle cosce
+      value: lifting-cosce-braccia-aprilia-roma
+    - label: Corpo · Lifting delle braccia
+      value: lifting-delle-braccia
+    - label: Genitali esterni femminili · Labioplastica e chirurgia dei genitali esterni femminili
+      value: chirurgia-genitali-esterni-femminili-roma-aprilia
+    - label: Viso · Tossina botulinica
+      value: tossina-botulinica-roma-aprilia
+    - label: Viso · Filler riassorbibili
+      value: specialista-trattamento-fillers-riassorbibili-roma-aprilia
+    - label: Viso · Rinofiller
+      value: rinofiller-roma
+    - label: Viso · Rimodellamento labbra
+      value: rimodellamento-labbra-roma
+    - label: Viso · Biostimolazione e biorivitalizzazione
+      value: trattamento-biostimolazione-biorivitalizzazione-roma-aprilia
+    - label: Viso · Fotoringiovanimento
+      value: fotoringiovanimento-roma-aprilia
+    - label: Viso · PRP crono e fotoaging
+      value: prp-per-la-prevenzione-e-il-trattamento-del-crono-e-fotoaging
+    - label: Corpo · Cellulite e onde d’urto
+      value: specialista-trattamento-cellulite-roma-aprilia
+    - label: Corpo · Liposcultura non chirurgica
+      value: liposcultura-non-chirurgica-roma-aprilia
+    - label: Corpo · Iperidrosi
+      value: trattamento-iperidrosi-roma-sudorazione-eccessiva
+    - label: Corpo · Dietologia
+      value: dietologia-roma-aprilia
+    - label: Corpo · Smagliature
+      value: trattamento-smagliature-roma
+    - label: Pelle e laser · Laser frazionato
+      value: laser-frazionato-roma-aprilia
+    - label: Pelle e laser · Rughe e skin resurfacing
+      value: rughe-ringiovanimento-cutaneo-laser-skin-resurfacing-roma-aprilia
+    - label: Pelle e laser · Cicatrici, cheloidi, esiti acne
+      value: cicatrici-cheloidi-esiti-acne-roma-aprilia
+    - label: Pelle e laser · Iperpigmentazioni e macchie
+      value: trattamento-laser-iperpigmentazioni-macchie-pelle-roma-aprilia
+    - label: Pelle e laser · Smagliature (laser)
+      value: trattamento-laser-smagliature-roma-aprilia
+    - label: Pelle e laser · Rimozione tatuaggi
+      value: rimozione-laser-tatuaggi-roma-aprilia
+    - label: Pelle e laser · Depilazione laser
+      value: depilazione-laser-roma-aprilia
+    - label: Pelle e laser · Couperose e rosacea
+      value: couperose-rosacea-roma-aprilia
+    - label: Pelle e laser · Teleangectasie e varici
+      value: teleangectasie-varici-roma-aprilia
+    - label: Pelle e laser · Angiomi e capillari
+      value: angiomi-capillari-roma-aprilia
+    - label: Pelle e laser · Nevi, verruche, cisti, fibromi
+      value: nevi-verruche-cisti-fibromi-condilomi-roma-aprilia
+    - label: Nei e chirurgia dermatologica · Asportazione cisti
+      value: asportazione-cisti-roma-aprilia
+    - label: Nei e chirurgia dermatologica · Asportazione nevi
+      value: asportazione-nevi-roma-aprilia
+    - label: Nei e chirurgia dermatologica · Tumori cutanei
+      value: asportazione-tumori-cutanei-roma-aprilia
+    - label: Nei e chirurgia dermatologica · Chirurgia micrografica di Mohs
+      value: chirurgia-micrografica-di-mohs
+    - label: Nei e chirurgia dermatologica · Chirurgia del melanoma
+      value: chirurgia-del-melanoma
+    - label: PRP · PRP cuoio capelluto (alopecia)
+      value: trattamento-prp-roma-cuoio-capelluto-terapia-alopecia
+    hint: Collegano l'articolo alle schede dei trattamenti. Il primo decide l'invito alla visita in fondo.
+  - name: correlati
+    label: Articoli correlati
+    widget: relation
+    collection: blog
+    multiple: true
+    max: 3
+    required: false
+    search_fields:
+    - titolo
+    display_fields:
+    - titolo
+    value_field: '{{slug}}'
+    hint: 'Fino a 3. Se vuoto: i 3 più recenti della stessa categoria.'
+  - name: bozza
+    label: Bozza (non pubblicare)
+    widget: boolean
+    default: false
+    required: false
+    hint: 'Attivo: l''articolo resta salvato ma non compare sul sito (se era online, viene tolto).'
+  - name: miniatura
+    label: Miniatura (avanzato)
+    widget: string
+    required: false
+    hint: 'Lasciare vuoto: serve solo per gli articoli del vecchio sito.'
+  - name: immagine_social
+    label: Immagine per i social (avanzato)
+    widget: string
+    required: false
+    hint: Lasciare vuoto per usare l'immagine principale.
+  - name: body
+    label: Testo
+    widget: markdown
+    modes:
+    - rich_text
+    - raw
+    buttons:
+    - bold
+    - italic
+    - link
+    - heading-two
+    - heading-three
+    - bulleted-list
+    - numbered-list
+    - quote
+    editor_components:
+    - image
+    hint: 'Sottotitoli con «Titolo 2». Link interni: /pagina/. In fondo una sezione «Fonti» con le pubblicazioni.'

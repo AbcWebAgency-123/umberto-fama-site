@@ -9,6 +9,8 @@
 #   FTP_SERVER    es. ftp.dottorfamaumberto.it
 #   FTP_USERNAME  utente FTP del pannello Aruba
 #   FTP_PASSWORD  password FTP
+#   BLOG_GITHUB_TOKEN  token fine-grained del repository (Contents: read and write) per il pannello /admin/
+#   BLOG_UTENTI        accessi al pannello, una riga per persona: email:password (min. 10 caratteri)
 # Variabili facoltative (scheda "Variables"):
 #   FTP_SERVER_DIR  cartella di destinazione sul server (predefinita: ./ cioè la radice FTP)
 #   FTP_PROTOCOL    ftps (predefinito) oppure ftp se Aruba rifiuta la connessione cifrata
@@ -80,6 +82,18 @@ jobs:
           test -f dist/index.html || { echo "::error::dist/index.html non trovato"; exit 1; }
           test -f dist/.htaccess  || { echo "::error::dist/.htaccess non trovato"; exit 1; }
           echo "File da pubblicare: $(find dist -type f | wc -l)"
+
+      - name: Prepara l'accesso al pannello del blog
+        env:
+          BLOG_GITHUB_TOKEN: ${{ secrets.BLOG_GITHUB_TOKEN }}
+          BLOG_UTENTI: ${{ secrets.BLOG_UTENTI }}
+        run: |
+          # dist/admin/segreti.php non è nel repository: si crea qui dai segreti e va solo sul server
+          if [ -z "$BLOG_GITHUB_TOKEN" ] || [ -z "$BLOG_UTENTI" ]; then
+            echo "::warning::Segreti BLOG_GITHUB_TOKEN / BLOG_UTENTI non impostati: il pannello /admin/ resta senza accesso."
+          else
+            php tools/segreti-pannello.php > dist/admin/segreti.php
+          fi
 
       - name: Carica su Aruba
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5

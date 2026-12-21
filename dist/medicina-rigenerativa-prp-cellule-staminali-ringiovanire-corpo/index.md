@@ -95,6 +95,12 @@ Articoli correlati
 
 [Tutti gli articoli](https://www.dottorfamaumberto.it/blog/)
 
+Trattamenti laser 5 febbraio 2025
+
+### [Capillari, couperose e macchie rosse del viso: come funziona il trattamento con laser KTP](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
+
+di **Dott. Umberto Fama**
+
 Medicina rigenerativa 22 giugno 2024
 
 ### [PRP nella calvizie androgenetica: come funziona e quali requisiti verificare](https://www.dottorfamaumberto.it/come-scegliere-centro-giusto-trattamento-prp-calvizie/)
@@ -104,11 +110,5 @@ di **Dott. Umberto Fama**
 Medicina rigenerativa 26 gennaio 2024
 
 ### [PRP e alopecia: per quali forme può essere indicato, risultati e limiti](https://www.dottorfamaumberto.it/trattamento-prp-roma-soluzione-alopecia/)
-
-di **Dott. Umberto Fama**
-
-Trattamenti laser 5 febbraio 2025
-
-### [Capillari, couperose e macchie rosse del viso: come funziona il trattamento con laser KTP](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
 
 di **Dott. Umberto Fama**

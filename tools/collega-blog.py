@@ -1,9 +1,9 @@
-"""Aggiunge link interni contestuali nei testi del blog (tools/blog-revisione/*.txt).
+"""Aggiunge link interni contestuali nei testi del blog (contenuti/blog/*.md, solo nel testo, non nell'intestazione).
 Per ogni articolo collega la PRIMA occorrenza della frase indicata (fuori dai titoli e
 dai link già presenti) alla pagina di destinazione. Idempotente: se il link a quella
-destinazione esiste già, non fa nulla. Poi lanciare tools/applica-blog.py."""
+destinazione esiste già, non fa nulla. Poi lanciare tools/pubblica-blog.py."""
 import re, sys, pathlib
-D = pathlib.Path(__file__).parent / "blog-revisione"
+D = pathlib.Path(__file__).resolve().parent.parent / "contenuti" / "blog"
 L = {
  "brachioplastica-rimodellare-braccia-dopo-dimagrimento": [
    (r"lifting delle braccia", "/lifting-delle-braccia/"),
@@ -114,7 +114,7 @@ ANCORA = {"iperidrosi è una condizione": "iperidrosi", "tossina botulinica, pro
           "asportazione per l’esame istologico": "asportazione per l’esame istologico"}
 mancanti = []
 for slug, voci in L.items():
-    p = D / f"{slug}.txt"; testo = p.read_text(encoding="utf-8")
+    p = D / f"{slug}.md"; testo = p.read_text(encoding="utf-8")
     testa, corpo = testo.split("\n---\n", 1)
     righe = corpo.split("\n")
     for rx, dest in voci:

@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Applica le revisioni degli articoli del blog scritte in tools/blog-revisione/<slug>.txt.
+"""SOSTITUITO da tools/pubblica-blog.py (testi in contenuti/blog/). Resta solo come libreria di funzioni
+usata da applica-meta-trattamenti.py; lanciato da solo si ferma.
+
+Vecchia descrizione: applicava le revisioni degli articoli scritte in tools/blog-revisione/<slug>.txt.
 
 Formato del file:
     titolo: titolo completo (H1, schede, link interni, dati strutturati)
@@ -163,6 +166,7 @@ def aggiorna_firma(slug):
     scrivi(pm, md)
 
 if __name__ == "__main__":
+    raise SystemExit("Gli articoli ora si pubblicano con: python3 tools/pubblica-blog.py (testi in contenuti/blog/)")
     slugs = sys.argv[1:] or sorted(p.stem for p in REV.glob("*.txt"))
     for s in slugs:
         applica(s)

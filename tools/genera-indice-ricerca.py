@@ -38,7 +38,7 @@ def stems(s: str):
     return [stem(w) for w in norm(s).split() if w not in STOP and len(w) > 1]
 
 # ---- pagine escluse e tipi ----
-ESCLUSE = {"grazie", "privacy", "web-policy-privacy", "mappa-del-sito", "blog"}
+ESCLUSE = {"grazie", "privacy", "web-policy-privacy", "mappa-del-sito", "blog", "admin"}
 TIPO_EXTRA = {  # pagine assenti dal vecchio indice
     "/carcinoma-basocellulare-metatipico-revisione-clinica/": ("Carcinoma basocellulare metatipico", "Articolo", "Chirurgia dermatologica"),
     "/chirurgia-genitali-esterni-femminili-roma-aprilia/": ("Chirurgia dei genitali esterni femminili (labioplastica)", "Trattamento", "Chirurgia estetica"),

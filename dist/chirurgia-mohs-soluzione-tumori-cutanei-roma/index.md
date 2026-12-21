@@ -78,6 +78,12 @@ Articoli correlati
 
 [Tutti gli articoli](https://www.dottorfamaumberto.it/blog/)
 
+Trattamenti laser 5 febbraio 2025
+
+### [Capillari, couperose e macchie rosse del viso: come funziona il trattamento con laser KTP](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
+
+di **Dott. Umberto Fama**
+
 Chirurgia dermatologica ricostruttiva 27 marzo 2024
 
 ### [Melanoma: fattori di rischio, prevenzione e percorso di cura](https://www.dottorfamaumberto.it/melanoma-come-prevenirlo-e-curarlo/)
@@ -87,11 +93,5 @@ di **Dott. Umberto Fama**
 Chirurgia dermatologica ricostruttiva 14 febbraio 2024
 
 ### [Melanoma: riconoscere i segni sospetti e il ruolo della chirurgia](https://www.dottorfamaumberto.it/melanoma-riconoscerlo-curarlo-in-tempo/)
-
-di **Dott. Umberto Fama**
-
-Trattamenti laser 5 febbraio 2025
-
-### [Capillari, couperose e macchie rosse del viso: come funziona il trattamento con laser KTP](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
 
 di **Dott. Umberto Fama**

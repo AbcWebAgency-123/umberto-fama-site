@@ -28,15 +28,30 @@ Non serve nessuna build: `dist/` va caricata così com'è tramite il workflow `.
   dopo ogni modifica alle pagine o al dizionario dei sinonimi `tools/ricerca/dizionario.json` (espressioni dei pazienti →
   pagine in ordine di pertinenza); poi `node tools/ricerca/verifica.js` controlla i 12 esempi della home e le altre
   ricerche di prova. Riconosce plurali, piccoli refusi, inizio di parola e sinonimi.
-- **Revisione del blog** (30 novembre 2026): titoli, estratti e testi degli articoli rivisti in forma di cortesia o
-  impersonale, senza toni promozionali né promesse di risultato (Legge 145/2018, art. 1, comma 525). Gli URL non
-  cambiano. Il testo di ogni articolo è in `tools/blog-revisione/<slug>.txt` (intestazione `titolo` / `breve` per il
-  title tag / `meta` / `estratto`, poi `---` e il testo con `##`, `- `, `**grassetto**`, link e tabelle con `|`).
-  `python3 tools/applica-blog.py [slug ...]` aggiorna pagina HTML e .md, title, meta, Open Graph, JSON-LD,
-  anteprime del blog e della home, link interni, `llms.txt`, `ai-catalog.json` e le sitemap; poi rigenerare
-  l'indice di ricerca. Lo script si può rilanciare: se non c'è nulla da cambiare non modifica niente.
-  La data di revisione (JSON-LD `dateModified`, «aggiornato il …» sotto l'articolo, `lastmod` della sitemap) cambia
-  solo se cambia il testo dell'articolo: link e formattazione non contano.
+- **Blog** (dal 21 dicembre 2026): ogni articolo è un file `contenuti/blog/<slug>.md` (intestazione YAML con
+  `titolo`, `titolo_breve`, `descrizione`, `estratto`, `data`, `categoria`, `immagine`, `trattamenti`, `correlati`,
+  `bozza`; poi il testo in Markdown: `##`, `###`, `- `, `1. `, `**grassetto**`, `*corsivo*`, link, tabelle, immagini).
+  **Un solo modo di pubblicare**: `python3 tools/pubblica-blog.py` crea o aggiorna pagina HTML e .md (title, meta,
+  Open Graph, JSON-LD, briciole, categoria, trattamenti, immagine, testo, firma, schede trattamento, invito alla visita,
+  articoli correlati), pagina Blog e filtri, «Dal blog» in home, «Per approfondire» nelle pagine trattamento, mappa del
+  sito, sitemap, `llms.txt`, `ai-catalog.json`, `llms-full.txt`, indice della ricerca e `dist/admin/config.yml`.
+  Rilanciabile; `--verifica` controlla su una copia che non cambi nulla. La data «aggiornato il» cambia solo se cambia
+  il testo. `bozza: true` o file cancellato = l'articolo esce dal sito. Le immagini caricate (`contenuti/blog/immagini/`)
+  diventano `dist/static/img/blog/<nome>.jpg` (max 1600 px) e `<nome>-400x250.jpg`.
+  - **Pannello** `/admin/` (Decap CMS 3.20, ospitato in `dist/admin/decap/`): scrive i file in `contenuti/blog/` su
+    GitHub; il workflow **Blog** (`.github/workflows/blog.yml`) lancia `pubblica-blog.py`, salva `dist/` e richiama
+    «Deploy su Aruba» (con IndexNow). Accesso con email e password tramite `dist/admin/accesso.php`, che dopo il login
+    consegna al pannello il token del repository; blocco di 15 minuti dopo 5 tentativi sbagliati.
+    Segreti GitHub: `BLOG_GITHUB_TOKEN` (token fine-grained solo su questo repository, *Contents: read and write*,
+    da rinnovare alla scadenza) e `BLOG_UTENTI` (una riga per persona `email:password`, minimo 10 caratteri).
+    Il deploy li trasforma in `dist/admin/segreti.php` (password come hash bcrypt), che non è nel repository e non è
+    leggibile dal web.
+  - **Da qui (repository)**: modificare o creare `contenuti/blog/<slug>.md`, lanciare `tools/pubblica-blog.py`,
+    fare commit e push. Il risultato è identico a quello del pannello (stesso script); se `dist/` è già aggiornato il
+    workflow Blog non ripubblica.
+  - Regole di contenuto: forma di cortesia o impersonale, niente toni promozionali né promesse di risultato
+    (Legge 145/2018, art. 1, comma 525); in fondo una sezione «Fonti». Sostituisce `tools/blog-revisione/` e
+    `applica-blog.py` (resta solo come libreria per `applica-meta-trattamenti.py`).
 - **Forma di cortesia** (30 novembre 2026): il sito si rivolge al visitatore con il «Lei» o con etichette neutre, mai con
   il «tu». `tools/forma-lei.py` contiene tutte le sostituzioni delle etichette (pulsanti, barra mobile, ricerca, menu,
   banner dei cookie: «Rifiuto · Accetto tutti · Preferenze») ed è rilanciabile dopo qualunque script che rigeneri pagine.
@@ -56,7 +71,7 @@ Non serve nessuna build: `dist/` va caricata così com'è tramite il workflow `.
   Gli aggiornamenti giornalieri delle recensioni non cambiano `lastmod`, quindi non generano avvisi.
 - **Sitemap** (1° dicembre 2026): `sitemap_index.xml` → `sitemap-pages.xml` (pagine) e `sitemap-blog.xml` (Blog e
   articoli), dichiarata in `robots.txt`; la vecchia `sitemap.xml` e le sitemap Yoast fanno redirect 301. Generate da
-  `python3 tools/genera-sitemap.py`, da lanciare dopo ogni modifica alle pagine (`applica-blog.py` lo fa da solo).
+  `python3 tools/genera-sitemap.py`, da lanciare dopo ogni modifica alle pagine (`pubblica-blog.py` lo fa da solo).
   Lo stesso comando aggiorna anche `llms.txt` e `ai-catalog.json` (`tools/genera-indici-ai.py`: stesse pagine della
   sitemap, titolo e descrizione dal front matter di `index.md`; una pagina nuova va in fondo alla sezione della sua
   pagina madre nel percorso di navigazione, un articolo in Blog, le pagine tolte spariscono) e rigenera
@@ -66,7 +81,7 @@ Non serve nessuna build: `dist/` va caricata così com'è tramite il workflow `.
   principale, riconosciuta da un'impronta salvata in `tools/sitemap-stato.json` (menu, footer, CSS, meta tag e dati
   giornalieri di MioDottore non la cambiano). `--storico` ricostruisce le date dalla cronologia git. Niente
   `changefreq`/`priority`.
-- **Collegamenti interni del blog**: `tools/collega-blog.py` inserisce nei testi di `tools/blog-revisione/` i link
+- **Collegamenti interni del blog**: `tools/collega-blog.py` inserisce nei testi di `contenuti/blog/` i link
   contestuali verso le pagine trattamento e gli articoli affini (prima occorrenza della frase indicata);
   `tools/correlati-trattamenti.py` aggiunge le schede degli articoli nella sezione «Per approfondire» delle pagine
   trattamento. Entrambi si possono rilanciare.

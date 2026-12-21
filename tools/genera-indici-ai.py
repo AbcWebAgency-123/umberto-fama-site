@@ -11,7 +11,7 @@
 - Intestazione di llms.txt e campi generali di ai-catalog.json non vengono toccati.
 
 Uso: python3 tools/genera-indici-ai.py
-Viene lanciato da tools/genera-sitemap.py (quindi anche da applica-blog.py) prima di genera-llms-full.py.
+Viene lanciato da tools/genera-sitemap.py (quindi anche da pubblica-blog.py) prima di genera-llms-full.py.
 """
 import importlib.util, json, pathlib, re
 

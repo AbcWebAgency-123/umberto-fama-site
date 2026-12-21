@@ -1,0 +1,69 @@
+# Pubblica il blog quando cambia un articolo in contenuti/blog/ (dal pannello /admin/ o da un commit).
+#
+# Lancia tools/pubblica-blog.py, che genera pagine, schede, home, sitemap, llms e ricerca, salva il risultato
+# in dist/ con un commit e poi richiama «Deploy su Aruba» (che avvisa anche Bing con IndexNow).
+# Se dist/ è già aggiornato (articolo pubblicato e generato da chi lavora sul repository) non fa nulla:
+# in quel caso pubblica già il deploy partito dal push.
+
+name: Blog
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "contenuti/blog/**"
+  workflow_dispatch:
+
+concurrency:
+  group: blog
+  cancel-in-progress: false
+
+jobs:
+  genera:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      cambiato: ${{ steps.salva.outputs.cambiato }}
+      commit: ${{ steps.salva.outputs.commit }}
+    steps:
+      - name: Scarica il repository
+        uses: actions/checkout@v4
+
+      - name: Prepara Python
+        run: pip install --quiet pyyaml pillow
+
+      - name: Genera il blog
+        run: python3 tools/pubblica-blog.py
+
+      - name: Salva le pagine se sono cambiate
+        id: salva
+        env:
+          ORIGINE: ${{ github.event.head_commit.message || 'pubblicazione manuale' }}
+        run: |
+          if git status --porcelain -- dist contenuti tools | grep -q .; then
+            git status --short -- dist contenuti tools
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add dist contenuti tools
+            git commit -m "Blog: pagine aggiornate ($(printf '%s' "$ORIGINE" | head -1 | cut -c1-120))"
+            for i in 1 2 3; do
+              git pull --rebase -q origin main && git push -q origin HEAD:main && break
+              sleep 5
+            done
+            echo "cambiato=true" >> "$GITHUB_OUTPUT"
+            echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          else
+            echo "Pagine già aggiornate: niente da pubblicare."
+            echo "cambiato=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  pubblica:
+    needs: genera
+    if: needs.genera.outputs.cambiato == 'true'
+    permissions:
+      contents: read
+    uses: ./.github/workflows/deploy-aruba.yml
+    with:
+      ref: ${{ needs.genera.outputs.commit }}
+    secrets: inherit

@@ -20,5 +20,6 @@ Disallow: /
 User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
+Disallow: /admin/
 
 Sitemap: https://www.dottorfamaumberto.it/sitemap_index.xml

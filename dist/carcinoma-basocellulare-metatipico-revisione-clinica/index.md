@@ -35,7 +35,6 @@ Gli autori hanno analizzato in modo retrospettivo le cartelle cliniche di 240 pa
 
 - Il tumore ha interessato più spesso gli uomini (62,5%) che le donne (37,5%).
 - La sede più colpita è stata l’area cervico-facciale (71,7% dei casi), seguita da tronco (10%), arti (9,6%), cuoio capelluto (3,7%) e altre regioni (5%).
-
 - Una recidiva si è verificata in 24 casi (10%), soprattutto nell’area della testa e del collo.
 
 ## Le conclusioni
@@ -44,9 +43,9 @@ Gli autori sottolineano l’importanza di una corretta diagnosi differenziale e 
 
 ## La pubblicazione
 
-Tarallo M, Cigna E, Frati R, Delfino S, Innocenzi D, Fama U, Corbianco A, Scuderi N. Metatypical basal cell carcinoma: a clinical review. *J Exp Clin Cancer Res*. 2008;27(1):65. DOI: [10.1186/1756-9966-27-65 (si apre in una nuova scheda)](https://doi.org/10.1186/1756-9966-27-65).
+Tarallo M, Cigna E, Frati R, Delfino S, Innocenzi D, Fama U, Corbianco A, Scuderi N. Metatypical basal cell carcinoma: a clinical review. *J Exp Clin Cancer Res*. 2008;27(1):65. DOI: [10.1186/1756-9966-27-65](https://doi.org/10.1186/1756-9966-27-65).
 
-[Scheda della pubblicazione su PubMed (si apre in una nuova scheda)](https://pubmed.ncbi.nlm.nih.gov/18992138/)
+[Scheda della pubblicazione su PubMed](https://pubmed.ncbi.nlm.nih.gov/18992138/)
 
 Questa pagina riassume, a scopo informativo, l’abstract della pubblicazione: non sostituisce la valutazione medica del singolo caso.
 
@@ -78,6 +77,12 @@ Articoli correlati
 
 [Tutti gli articoli](https://www.dottorfamaumberto.it/blog/)
 
+Trattamenti laser 5 febbraio 2025
+
+### [Capillari, couperose e macchie rosse del viso: come funziona il trattamento con laser KTP](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
+
+di **Dott. Umberto Fama**
+
 Chirurgia dermatologica ricostruttiva 27 marzo 2024
 
 ### [Melanoma: fattori di rischio, prevenzione e percorso di cura](https://www.dottorfamaumberto.it/melanoma-come-prevenirlo-e-curarlo/)
@@ -87,11 +92,5 @@ di **Dott. Umberto Fama**
 Chirurgia dermatologica ricostruttiva 14 febbraio 2024
 
 ### [Melanoma: riconoscere i segni sospetti e il ruolo della chirurgia](https://www.dottorfamaumberto.it/melanoma-riconoscerlo-curarlo-in-tempo/)
-
-di **Dott. Umberto Fama**
-
-Trattamenti laser 5 febbraio 2025
-
-### [Capillari, couperose e macchie rosse del viso: come funziona il trattamento con laser KTP](https://www.dottorfamaumberto.it/come-eliminare-capillari-macchie-rosse-viso-laser-ktp/)
 
 di **Dott. Umberto Fama**

@@ -1,0 +1,1 @@
+Decap CMS 3.20.0 (MIT) da npm: decap-cms/dist. Aggiornare con: npm pack decap-cms@3 e copiare decap-cms.js, *.decap-cms.js, *.wasm

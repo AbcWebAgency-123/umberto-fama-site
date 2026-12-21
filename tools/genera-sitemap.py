@@ -6,7 +6,7 @@
 
 Regole:
 - Sono incluse solo le pagine indicizzabili: niente meta robots noindex e canonical uguale all'URL.
-- <lastmod> degli articoli = dateModified del JSON-LD (lo aggiorna tools/applica-blog.py solo per
+- <lastmod> degli articoli = dateModified del JSON-LD (lo aggiorna tools/pubblica-blog.py solo per
   modifiche sostanziali del testo).
 - <lastmod> delle altre pagine = data dell'ultima modifica del contenuto principale (<main>, senza
   invito finale alla prenotazione, briciole di pane e dati di MioDottore che cambiano ogni giorno).
@@ -33,6 +33,7 @@ def contenuto(h):
     s = re.sub(r"<script\b.*?</script>|<style\b.*?</style>", " ", s, flags=re.S)
     s = re.sub(r'<section class="cta".*?</section>', " ", s, flags=re.S)
     s = re.sub(r'<nav class="crumb".*?</nav>', " ", s, flags=re.S)
+    s = re.sub(r'<section class="sec blog-sec blog-rel".*?</section>', " ", s, flags=re.S)  # schede «Dal blog»: le aggiorna pubblica-blog.py
     s = re.sub(r'<p class="ph-cta">.*?</p>', " ", s, flags=re.S)
     s = re.sub(r'(<p class="firma">.*?<small>).*?(</small>)', r"\1\2", s, flags=re.S)  # la data in firma deriva da lastmod
     s = re.sub(r'(<[^>]*data-md="[^"]*"[^>]*>)[^<]*', r"\1", s)
