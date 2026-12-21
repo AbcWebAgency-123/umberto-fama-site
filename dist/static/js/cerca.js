@@ -178,7 +178,7 @@
       if (sug) sug.hidden = true;
       var r = cerca(v);
       if (!r.length) { res.innerHTML = '<li class="srch-0">Nessun risultato per “' + esc(v) + '”. Provi con un’altra parola, oppure <a href="/contatti/">chieda alla segreteria</a>.</li>'; return; }
-      var tutti = r.length > 10 ? '<li class="srch-all"><a href="/?cerca=' + encodeURIComponent(v) + '#cerca-home">Tutti i ' + r.length + " risultati</a></li>" : "";
+      var tutti = r.length > 10 ? '<li class="srch-all"><a href="/#cerca=' + encodeURIComponent(v) + '">Tutti i ' + r.length + " risultati</a></li>" : "";
       res.innerHTML = r.slice(0, 10).map(voce).join("") + tutti;
     }
     inp.addEventListener("input", function () { pronto().then(run); });
@@ -208,7 +208,19 @@
     chips.forEach(function (c) { c.addEventListener("click", function () { inp.value = c.textContent; pronto().then(function () { run(); vedi(); }); }); });
     hd.addEventListener("click", function (e) { if (e.target.closest(".hc-x")) { inp.value = ""; run(); inp.focus(); } });
     frecce(inp, res);
-    var q = new URLSearchParams(location.search).get("cerca");
-    if (q) { inp.value = q; pronto().then(function () { run(); vedi(); }); }
+    /* La frase cercata viaggia dopo il «#» (#cerca=…): quella parte dell'indirizzo non arriva mai
+       ad Analytics né al server, quindi eventuali dati personali scritti nella ricerca restano nel browser.
+       ?cerca=… resta leggibile solo per i vecchi link, e viene tolto subito dall'indirizzo. */
+    function daIndirizzo() {
+      var q = null, h = location.hash.match(/^#cerca=(.*)$/);
+      if (h) { try { q = decodeURIComponent(h[1].replace(/\+/g, " ")); } catch (e) { q = h[1]; } }
+      else if (location.search.indexOf("cerca=") > -1) {
+        q = new URLSearchParams(location.search).get("cerca");
+        try { history.replaceState(null, "", location.pathname + "#cerca-home"); } catch (e) {}
+      }
+      if (q) { inp.value = q; pronto().then(function () { run(); vedi(); }); }
+    }
+    daIndirizzo();
+    window.addEventListener("hashchange", daIndirizzo);
   })();
 })(typeof window !== "undefined" ? window : globalThis);
